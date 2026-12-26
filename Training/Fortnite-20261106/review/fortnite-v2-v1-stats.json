@@ -1,0 +1,26 @@
+{
+  "images": 404,
+  "splits": {
+    "test": 26,
+    "train": 325,
+    "valid": 53
+  },
+  "prefixes": [
+    [
+      "fortnite",
+      404
+    ]
+  ],
+  "source": {
+    "workspace": "fortnite-e1zay",
+    "project": "fortnite-v2",
+    "version": 1,
+    "license": "CC BY 4.0",
+    "url": "https://universe.roboflow.com/fortnite-e1zay/fortnite-v2/dataset/1"
+  },
+  "classes": [
+    "Enemy",
+    "Player"
+  ],
+  "archive_sha256": "59873cdc9cae243e33237bf07372f743134ffa5e3f97001e52e6d3e632fb2ebc"
+}

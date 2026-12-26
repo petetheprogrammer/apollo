@@ -1,0 +1,28 @@
+{
+  "schema": "apollo.aim-model/1",
+  "model": "green-meter-locator-fp16.onnx",
+  "sha256": "5a1709c94237ac1941a76ff869e6a2d23ae29ccbb0daf3229706569eac065575",
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "input_size": 640,
+  "classes": [
+    "meter"
+  ],
+  "preprocessing": "letterbox",
+  "target_classes": [
+    "meter"
+  ],
+  "dataset_url": "https://universe.roboflow.com/peter-nguyen/vision-ngrbq-3ynmn/dataset/1",
+  "dataset_sources": [
+    {
+      "workspace": "peter-nguyen",
+      "project": "vision-ngrbq-3ynmn",
+      "version": 1,
+      "license": "CC BY 4.0",
+      "url": "https://universe.roboflow.com/peter-nguyen/vision-ngrbq-3ynmn/dataset/1"
+    }
+  ],
+  "training_receipt": "training-receipt.json",
+  "model_version": 1,
+  "precision": "float16"
+}

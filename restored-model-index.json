@@ -1,0 +1,162 @@
+[
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\bo2\\detector-20260910-131432-42238c\\detector.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\bo2\\detector-20260910-131432-42238c\\detector.onnx",
+    "classes": [
+      "enemy"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\green-meter-v1\\run-20260920-112526\\green-meter-locator-fp16.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\green-meter-v1\\run-20260920-112526\\green-meter-locator-fp16.onnx",
+    "classes": [
+      "meter"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\green-meter-v1\\run-20260920-112526\\green-meter-locator.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\green-meter-v1\\run-20260920-112526\\green-meter-locator.onnx",
+    "classes": [
+      "meter"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\minecraft-bobber-v2\\minecraft-bobber.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\minecraft-bobber-v2\\minecraft-bobber.onnx",
+    "classes": [
+      "bobber"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\minecraft-fishing-v1\\minecraft-fishing.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\minecraft-fishing-v1\\minecraft-fishing.onnx",
+    "classes": [
+      "on_water",
+      "under_water"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-ball-v1\\run-20260922-042322\\mlb-ball.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-ball-v1\\run-20260922-042322\\mlb-ball.onnx",
+    "classes": [
+      "ball",
+      "pitch_marker"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-retro-ball-v2\\run-20260922-220206\\mlb-retro-ball-fp16.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-retro-ball-v2\\run-20260922-220206\\mlb-retro-ball-fp16.onnx",
+    "classes": [
+      "ball"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-retro-ball-v2\\run-20260922-220206\\mlb-retro-ball.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-retro-ball-v2\\run-20260922-220206\\mlb-retro-ball.onnx",
+    "classes": [
+      "ball"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-20260923-124315-b27a5b\\mlb-retro-reviewed-v3.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-20260923-124315-b27a5b\\mlb-retro-reviewed-v3.onnx",
+    "classes": [
+      "ball"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-v2-20260924-215508-075a4d\\mlb-retro-reviewed-v3.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-v2-20260924-215508-075a4d\\mlb-retro-reviewed-v3.onnx",
+    "classes": [
+      "ball"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-v3-20260925-125606-7ce9d3\\mlb-retro-reviewed-v3.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-v3-20260925-125606-7ce9d3\\mlb-retro-reviewed-v3.onnx",
+    "classes": [
+      "ball"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-v4-20260925-180715-a73fab\\mlb-retro-reviewed-v3.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-v4-20260925-180715-a73fab\\mlb-retro-reviewed-v3.onnx",
+    "classes": [
+      "ball"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-v5-20260926-183432-22e12a\\mlb-retro-reviewed-v3.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-v5-20260926-183432-22e12a\\mlb-retro-reviewed-v3.onnx",
+    "classes": [
+      "ball"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-reviewed-ball-v1\\run-20260922-151136\\mlb-reviewed-ball.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\mlb-reviewed-ball-v1\\run-20260922-151136\\mlb-reviewed-ball.onnx",
+    "classes": [
+      "ball"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\overatch pink\\30k heros\\overwatch30k\\detector-20260911-100124-5d26dc\\detector.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\overatch pink\\30k heros\\overwatch30k\\detector-20260911-100124-5d26dc\\detector.onnx",
+    "classes": [
+      "Hero",
+      "Mega",
+      "Pack"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\overwatch-enemy-v2\\run-20260919-182707\\overwatch-enemy.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\overwatch-enemy-v2\\run-20260919-182707\\overwatch-enemy.onnx",
+    "classes": [
+      "enemy_nameplate",
+      "enemy"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\overwatch-recent-only-v1\\overwatch-recent-only-20260922-024210-0b687d\\overwatch-recent-only.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\overwatch-recent-only-v1\\overwatch-recent-only-20260922-024210-0b687d\\overwatch-recent-only.onnx",
+    "classes": [
+      "ally",
+      "enemy"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\overwatch-red-blue-v4\\run-20260921-121253\\overwatch-red-blue.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\overwatch-red-blue-v4\\run-20260921-121253\\overwatch-red-blue.onnx",
+    "classes": [
+      "ally",
+      "enemy"
+    ],
+    "hash_matches_manifest": true
+  },
+  {
+    "manifest": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\overwatch-teams-v3\\run-20260920-095707\\overwatch-teams.json",
+    "weights": "C:\\Users\\proxs\\Documents\\Apollo\\Models\\overwatch-teams-v3\\run-20260920-095707\\overwatch-teams.onnx",
+    "classes": [
+      "ally",
+      "enemy"
+    ],
+    "hash_matches_manifest": true
+  }
+]

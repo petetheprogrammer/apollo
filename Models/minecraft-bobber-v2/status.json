@@ -1,0 +1,16 @@
+{
+  "state": "complete",
+  "pid": 24212,
+  "epochs": 100,
+  "started_unix": 1790056217.5867553,
+  "elapsed_seconds": 120.48502612113953,
+  "model": "C:\\Users\\Peter\\Desktop\\models\\minecraft-bobber-v2\\minecraft-bobber.onnx",
+  "manifest": "C:\\Users\\Peter\\Desktop\\models\\minecraft-bobber-v2\\minecraft-bobber.json",
+  "metrics": {
+    "metrics/precision(B)": 0.9086359036627748,
+    "metrics/recall(B)": 0.9625754222353782,
+    "metrics/mAP50(B)": 0.9473517614260953,
+    "metrics/mAP50-95(B)": 0.48447146606180186,
+    "fitness": 0.48447146606180186
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "apollo.aim-model/1",
+  "model": "detector.onnx",
+  "sha256": "56b5cc57e98f2a19c95c33390dc925ede8232577e095ba834b8a089b470496bd",
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "input_size": 640,
+  "classes": [
+    "Hero",
+    "Mega",
+    "Pack"
+  ],
+  "preprocessing": "letterbox",
+  "target_classes": [
+    "Hero"
+  ],
+  "dataset_url": "https://universe.roboflow.com/diyworld-wmwku/overwatch-9b1j2/dataset/2",
+  "dataset_sources": [
+    {
+      "workspace": "diyworld-wmwku",
+      "project": "overwatch-9b1j2",
+      "version": 2,
+      "license": "BY-NC-SA 4.0",
+      "url": "https://universe.roboflow.com/diyworld-wmwku/overwatch-9b1j2/dataset/2"
+    }
+  ],
+  "training_receipt": "training-receipt.json",
+  "model_version": 1
+}

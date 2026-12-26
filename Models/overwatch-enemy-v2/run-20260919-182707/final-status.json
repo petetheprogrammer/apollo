@@ -1,0 +1,16 @@
+{
+  "state": "complete",
+  "pid": 9548,
+  "epochs": 60,
+  "started_unix": 1789856827.6267266,
+  "elapsed_seconds": 2126.721040248871,
+  "model": "C:\\Users\\Peter\\Desktop\\models\\overwatch-enemy-v2\\run-20260919-182707\\overwatch-enemy.onnx",
+  "manifest": "C:\\Users\\Peter\\Desktop\\models\\overwatch-enemy-v2\\run-20260919-182707\\overwatch-enemy.json",
+  "metrics": {
+    "metrics/precision(B)": 0.6723028384381311,
+    "metrics/recall(B)": 0.6422559986117496,
+    "metrics/mAP50(B)": 0.6796701382725789,
+    "metrics/mAP50-95(B)": 0.26288780307121595,
+    "fitness": 0.26288780307121595
+  }
+}

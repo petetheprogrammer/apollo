@@ -1,0 +1,15 @@
+{
+  "baseline_checkpoint": "C:\\Users\\Peter\\Desktop\\models\\overatch pink\\30k heros\\overwatch30k\\detector-20260911-100124-5d26dc\\training\\weights\\best.pt",
+  "baseline_sha256": "25ea41478dfd9a6803e58344b2adc92c6c2580028ecf20acf9a2d27203c4271c",
+  "baseline_exposure": "C:\\Users\\Peter\\Desktop\\models\\overatch pink\\30k heros\\overwatch30k\\detector-20260911-100124-5d26dc\\training-exposure.jsonl",
+  "baseline_exposure_sha256": "0d5d7f8e20109c0ed1022e4d6ce1a7bfd7fd58874cdda59510f14c87235dbddb",
+  "test_images": 44,
+  "test_boxes_by_class": {
+    "enemy": 45,
+    "ally": 25
+  },
+  "matches_against_baseline_train_val": [],
+  "matches_against_any_baseline_split": [],
+  "eligible_test_images": 44,
+  "limitations": "Exact file, decoded-pixel and original-frame identities only; adjacent or re-encoded frames can remain related. This test set was already used for v4 comparisons. 30k Hero predictions require explicit candidate-player mapping; ignore Mega/Pack, report teammates wrongly targeted separately, and do not claim direct comparable class mAP."
+}

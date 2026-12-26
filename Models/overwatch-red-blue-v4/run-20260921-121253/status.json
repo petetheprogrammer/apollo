@@ -1,0 +1,16 @@
+{
+  "state": "complete",
+  "pid": 24456,
+  "epochs": 100,
+  "started_unix": 1790007173.1465268,
+  "elapsed_seconds": 2351.706588745117,
+  "model": "C:\\Users\\Peter\\Desktop\\models\\overwatch-red-blue-v4\\run-20260921-121253\\overwatch-red-blue.onnx",
+  "manifest": "C:\\Users\\Peter\\Desktop\\models\\overwatch-red-blue-v4\\run-20260921-121253\\overwatch-red-blue.json",
+  "metrics": {
+    "metrics/precision(B)": 0.783243740450342,
+    "metrics/recall(B)": 0.7660055347273729,
+    "metrics/mAP50(B)": 0.7577477201415561,
+    "metrics/mAP50-95(B)": 0.39800130428163116,
+    "fitness": 0.39800130428163116
+  }
+}

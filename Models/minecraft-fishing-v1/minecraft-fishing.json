@@ -1,0 +1,23 @@
+{
+  "schema": "apollo.aim-model/1",
+  "model": "minecraft-fishing.onnx",
+  "sha256": "55319a59d743c789bd16be1923241a8c5ed8a1a2b9343e559341d3c782dfb832",
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "input_size": 640,
+  "classes": [
+    "on_water",
+    "under_water"
+  ],
+  "preprocessing": "stretch",
+  "target_classes": [
+    "on_water",
+    "under_water"
+  ],
+  "dataset_url": "",
+  "dataset_sources": [
+    {}
+  ],
+  "training_receipt": "training-receipt.json",
+  "model_version": 1
+}

@@ -1,0 +1,30 @@
+{
+  "run_id": "a703b3ebf0214d07b1e260a180288f52",
+  "state": "complete",
+  "started": "2026-09-22T14:29:38.528017+00:00",
+  "prompt": "baseball",
+  "threshold": 0.2,
+  "include_skipped": false,
+  "ignore_top_right": true,
+  "ignore_region": [
+    0.0,
+    0.0,
+    0.18058733791,
+    1.0
+  ],
+  "speed": 83.0,
+  "model": {
+    "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+    "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+    "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774",
+    "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411"
+  },
+  "total": 217,
+  "done": 217,
+  "boxes": 76,
+  "ignored_boxes": 6,
+  "frames_with_boxes": 43,
+  "elapsed_seconds": 89.56200000000172,
+  "finished": "2026-09-22T14:31:08.412731+00:00",
+  "message": "SAM 3 finished: 217 frames, 76 proposed boxes in 43 frames. Review the results before export."
+}

@@ -1,0 +1,1141 @@
+{
+  "data": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\data.yaml",
+  "counts": {
+    "train": {
+      "pitches": 18,
+      "images": 45,
+      "boxes": 41,
+      "negatives": 4
+    },
+    "val": {
+      "pitches": 3,
+      "images": 5,
+      "boxes": 5,
+      "negatives": 0
+    },
+    "test": {
+      "pitches": 3,
+      "images": 10,
+      "boxes": 9,
+      "negatives": 1
+    }
+  },
+  "project_review_counts": {
+    "skipped": 1127,
+    "approved": 60,
+    "pending": 13
+  },
+  "removed_boxes": 5,
+  "corrections": [
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000001648",
+      "time_seconds": 27.494133333333334,
+      "removed_boxes": [
+        [
+          1129.3104248046875,
+          589.0269775390625,
+          1198.7139892578125,
+          657.8987426757812
+        ]
+      ],
+      "reason": "Result marker / batter arm, not a flight ball",
+      "action": "Retain frame as a reviewed negative; original annotation unchanged"
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000006474",
+      "time_seconds": 108.0079,
+      "removed_boxes": [
+        [
+          1173.260498046875,
+          620.5346069335938,
+          1246.2259521484375,
+          692.0753173828125
+        ]
+      ],
+      "reason": "Result marker / batter arm, not a flight ball",
+      "action": "Retain frame as a reviewed negative; original annotation unchanged"
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000009710",
+      "time_seconds": 161.99516666666668,
+      "removed_boxes": [
+        [
+          1671.8162841796875,
+          0,
+          1747.5185546875,
+          32.22877502441406
+        ],
+        [
+          1047.8260498046875,
+          744.7421875,
+          1120.8707275390625,
+          816.475830078125
+        ]
+      ],
+      "reason": "Result marker / batter arm, not a flight ball",
+      "action": "Retain frame as a reviewed negative; original annotation unchanged"
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000010370",
+      "time_seconds": 173.00616666666667,
+      "removed_boxes": [
+        [
+          706.65478515625,
+          346.6397705078125,
+          778.983642578125,
+          419.36639404296875
+        ]
+      ],
+      "reason": "Result marker / batter arm, not a flight ball",
+      "action": "Retain frame as a reviewed negative; original annotation unchanged"
+    }
+  ],
+  "split_policy": "Group approved frames by video and gaps >2 seconds (24 reviewed pitches). Zero-based group index modulo 8: 3 validation, 7 test, otherwise training. All frames of each pitch stay together. Same recording across splits, not independent sessions.",
+  "records": [
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000001618",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 1618,
+      "time_seconds": 26.993633333333335,
+      "pitch_group": 1,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000001618.jpg",
+      "annotation_sha256": "61795a44473b3e4cd4b7a6467042d0dcde405188ea578b5dc099a36539cf99fc",
+      "boxes": [
+        [
+          904.5970458984375,
+          337.30657958984375,
+          917.7696533203125,
+          349.7314453125
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000001633",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 1633,
+      "time_seconds": 27.243883333333333,
+      "pitch_group": 1,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000001633.jpg",
+      "annotation_sha256": "89f32db31c36a73cfbe0cd4b2a2021690c340da394b5d165905e1b3b2a49573f",
+      "boxes": [
+        [
+          978.9999999999998,
+          378.99999999999994,
+          1006,
+          414.99999999999994
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000001648",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 1648,
+      "time_seconds": 27.494133333333334,
+      "pitch_group": 1,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000001648.jpg",
+      "annotation_sha256": "d3fba722e9e3aa6a9438741ef75b9210c4e48b1103378c6d715486d304c09c66",
+      "boxes": []
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000002278",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 2278,
+      "time_seconds": 38.00463333333333,
+      "pitch_group": 2,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000002278.jpg",
+      "annotation_sha256": "08cc512dc1fbff066f6e0bb4d391477f6a383de1aab40b221d7aaa437536a2e3",
+      "boxes": [
+        [
+          874.3494873046875,
+          347.03839111328125,
+          887.3635864257812,
+          359.8888854980469
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000002293",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 2293,
+      "time_seconds": 38.25488333333333,
+      "pitch_group": 2,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000002293.jpg",
+      "annotation_sha256": "9ae861d44f5f47a32ace4685345cc610b6d8e2edded606b19cd2654eb24cb9b5",
+      "boxes": [
+        [
+          875.2015380859375,
+          414.7677917480469,
+          898.0401611328125,
+          437.5758056640625
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000002997",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 2997,
+      "time_seconds": 49.99995,
+      "pitch_group": 3,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000002997.jpg",
+      "annotation_sha256": "7d3564c031da62198a856928a6a68fa1c1da5049898f6c8b7af1c341dab4428e",
+      "boxes": [
+        [
+          877.0401611328125,
+          338.8417053222656,
+          892.4077758789062,
+          353.3495178222656
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000003012",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 3012,
+      "time_seconds": 50.2502,
+      "pitch_group": 3,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000003012.jpg",
+      "annotation_sha256": "d9dc5e917320d3b58e7a8c18a957f203f1b46a1767ee03376264926e2fc3b090",
+      "boxes": [
+        [
+          808.8386840820312,
+          416.00054931640625,
+          850.1094360351562,
+          456.0904235839844
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000003701",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 3701,
+      "time_seconds": 61.745016666666665,
+      "pitch_group": 4,
+      "split": "val",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\val\\images\\84040a8aaca07bd6a9da_000003701.jpg",
+      "annotation_sha256": "9a734f15003042a0f6cd0785847b5feb99fe7185811975f64e36be9c03501426",
+      "boxes": [
+        [
+          882.0385131835938,
+          352.7721252441406,
+          892.7452392578125,
+          363.5954284667969
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000003716",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 3716,
+      "time_seconds": 61.995266666666666,
+      "pitch_group": 4,
+      "split": "val",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\val\\images\\84040a8aaca07bd6a9da_000003716.jpg",
+      "annotation_sha256": "df21b69a29c648d501c0a48222606c65c4a4fa353742ab9065af48025bdc6fce",
+      "boxes": [
+        [
+          887.0247802734375,
+          411.4468688964844,
+          905.674560546875,
+          429.5603942871094
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000004421",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 4421,
+      "time_seconds": 73.75701666666667,
+      "pitch_group": 5,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000004421.jpg",
+      "annotation_sha256": "b43676644702fcbf611c1609716dadabd9cc4071af88389b0e70f07a6172f605",
+      "boxes": [
+        [
+          881.2406616210938,
+          347.8185119628906,
+          890.8294677734375,
+          357.8637390136719
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000004436",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 4436,
+      "time_seconds": 74.00726666666667,
+      "pitch_group": 5,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000004436.jpg",
+      "annotation_sha256": "2e7e80d252d520414c22e7bec0a48e88833e78975bbc7492fa40ff30e70401c9",
+      "boxes": [
+        [
+          879.814697265625,
+          343.73046875,
+          894.7203979492188,
+          358.252197265625
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000004451",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 4451,
+      "time_seconds": 74.25751666666667,
+      "pitch_group": 5,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000004451.jpg",
+      "annotation_sha256": "e41c785e86e0385c2af2481c7a0942a33fa49fa7f9700a5f228c87df4088360d",
+      "boxes": [
+        [
+          835.8914184570312,
+          479.1694641113281,
+          874.0960083007812,
+          516.9568481445312
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000005080",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 5080,
+      "time_seconds": 84.75133333333333,
+      "pitch_group": 6,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000005080.jpg",
+      "annotation_sha256": "f57250dbb15cc2e8e6f0435191bd7b8b80cff195ca01f8bff73e560db8d2e0a2",
+      "boxes": [
+        [
+          882.0000000000001,
+          345.8,
+          889.2,
+          354.20000000000005
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000005095",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 5095,
+      "time_seconds": 85.00158333333333,
+      "pitch_group": 6,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000005095.jpg",
+      "annotation_sha256": "aa8f419b182957358a182826edb7ac5e120a290639a02e94d406f022d78b52ba",
+      "boxes": [
+        [
+          892.0317993164062,
+          332.0227966308594,
+          908.4664306640625,
+          347.81427001953125
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000005110",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 5110,
+      "time_seconds": 85.25183333333334,
+      "pitch_group": 6,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000005110.jpg",
+      "annotation_sha256": "b14136825f1bd033651c82ad052df7a7c4304de7b28b7776ce911134622e4395",
+      "boxes": [
+        [
+          906.052001953125,
+          452.021728515625,
+          952.0488891601562,
+          496.2681884765625
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000005724",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 5724,
+      "time_seconds": 95.4954,
+      "pitch_group": 7,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000005724.jpg",
+      "annotation_sha256": "7f16bbe7256cfa674fec9cdbed3a90ff4baa0768217ad8157210b57e67fdc081",
+      "boxes": [
+        [
+          902.3510131835938,
+          304.30340576171875,
+          915.3321533203125,
+          316.87548828125
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000005739",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 5739,
+      "time_seconds": 95.74565,
+      "pitch_group": 7,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000005739.jpg",
+      "annotation_sha256": "dfd871de47dc081900183b6f3c6ffaf5991e52e3a624b0371143466a001df70d",
+      "boxes": [
+        [
+          973.21826171875,
+          253.26698303222656,
+          995.7645263671875,
+          275.6970520019531
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000006429",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 6429,
+      "time_seconds": 107.25715,
+      "pitch_group": 8,
+      "split": "test",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\test\\images\\84040a8aaca07bd6a9da_000006429.jpg",
+      "annotation_sha256": "a319d0798cba068e03e5993a71c7a7cf10bdfbc2cbee2a3b29695b63ab1839c3",
+      "boxes": [
+        [
+          882.5060240963857,
+          326.766265060241,
+          901.8795180722893,
+          350.01445783132533
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000006444",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 6444,
+      "time_seconds": 107.5074,
+      "pitch_group": 8,
+      "split": "test",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\test\\images\\84040a8aaca07bd6a9da_000006444.jpg",
+      "annotation_sha256": "fc21088c2c218894d562de57bafe962ad89ee61147b3f03cc46cf5cf74d25c9e",
+      "boxes": [
+        [
+          911.390869140625,
+          310.7308349609375,
+          928.6608276367188,
+          327.5660095214844
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000006459",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 6459,
+      "time_seconds": 107.75765,
+      "pitch_group": 8,
+      "split": "test",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\test\\images\\84040a8aaca07bd6a9da_000006459.jpg",
+      "annotation_sha256": "e129cf24f608a8c07972419a7de8dbe5809ba56e8fa94d95914215479d757727",
+      "boxes": [
+        [
+          1065.380615234375,
+          471.83648681640625,
+          1115.074951171875,
+          519.8124389648438
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000006474",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 6474,
+      "time_seconds": 108.0079,
+      "pitch_group": 8,
+      "split": "test",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\test\\images\\84040a8aaca07bd6a9da_000006474.jpg",
+      "annotation_sha256": "61a9b0187f98ee81287a627b740c105fecb39192ad42bc8e8d8d586fbf359e23",
+      "boxes": []
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000007088",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 7088,
+      "time_seconds": 118.25146666666667,
+      "pitch_group": 9,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000007088.jpg",
+      "annotation_sha256": "7bda05e290ac5571756cc04db13baa2fbfaa533b1cb4ca86e62f6d72efc80fb6",
+      "boxes": [
+        [
+          874.470703125,
+          354.2668151855469,
+          895.5287475585938,
+          375.2820129394531
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000007747",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 7747,
+      "time_seconds": 129.24578333333335,
+      "pitch_group": 10,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000007747.jpg",
+      "annotation_sha256": "d83139f76372f46c8c11dff15c3288cb4cb8dbdebd02b9782c016aaaa1a74a7b",
+      "boxes": [
+        [
+          886.3807228915664,
+          319.01686746987957,
+          901.8795180722893,
+          350.01445783132533
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000007762",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 7762,
+      "time_seconds": 129.49603333333334,
+      "pitch_group": 10,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000007762.jpg",
+      "annotation_sha256": "43d81296a9c7a4313eba78bda5396e7ed8895259b0bfe0bc490c021a37a30b36",
+      "boxes": [
+        [
+          922.9362182617188,
+          331.6197814941406,
+          943.90625,
+          352.7331237792969
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000007777",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 7777,
+      "time_seconds": 129.74628333333334,
+      "pitch_group": 10,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000007777.jpg",
+      "annotation_sha256": "28d8c7047f19ac941073c1815ee9078bd9521a160aa7a7312ca467fd53067eed",
+      "boxes": []
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000008347",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 8347,
+      "time_seconds": 139.25578333333334,
+      "pitch_group": 11,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000008347.jpg",
+      "annotation_sha256": "414e6c35f5707ab114e682decea14edc176bc14fcb8b3c16e579d74235b55fdb",
+      "boxes": [
+        [
+          866.8143920898438,
+          351.449951171875,
+          879.269287109375,
+          363.4512939453125
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000008362",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 8362,
+      "time_seconds": 139.50603333333333,
+      "pitch_group": 11,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000008362.jpg",
+      "annotation_sha256": "927673e4ab756ae4f22b0ad486558a96526597973819eec3bed003d053d9a559",
+      "boxes": [
+        [
+          839.9119262695312,
+          422.3796691894531,
+          865.4868774414062,
+          444.6190490722656
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000008976",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 8976,
+      "time_seconds": 149.74960000000002,
+      "pitch_group": 12,
+      "split": "val",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\val\\images\\84040a8aaca07bd6a9da_000008976.jpg",
+      "annotation_sha256": "2713b47079fb35613f6b990d8b9957c5b8de199a37b1db37eaa8b14cb6f4c382",
+      "boxes": [
+        [
+          884.0944213867188,
+          359.9115905761719,
+          899.15625,
+          374.3673400878906
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000008991",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 8991,
+      "time_seconds": 149.99985,
+      "pitch_group": 12,
+      "split": "val",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\val\\images\\84040a8aaca07bd6a9da_000008991.jpg",
+      "annotation_sha256": "c3f36e14d81e702863e7f3256ebc7ef1f5101965972b3ca9d0e9ef1eb6ede858",
+      "boxes": [
+        [
+          866.0665283203125,
+          555.8541259765625,
+          902.6610717773438,
+          591.1735229492188
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000009665",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 9665,
+      "time_seconds": 161.24441666666667,
+      "pitch_group": 13,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000009665.jpg",
+      "annotation_sha256": "1efe10e7be7bcb8aa64eeca6de013c4a0f2f65111a8deb1727161827d58f046a",
+      "boxes": [
+        [
+          882.169921875,
+          349.3601989746094,
+          891.4744262695312,
+          358.7712707519531
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000009680",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 9680,
+      "time_seconds": 161.49466666666666,
+      "pitch_group": 13,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000009680.jpg",
+      "annotation_sha256": "d1b6f6178d624c96fc3897acd7d02bbfb0aeab5698085c745b17d14bd9b309a5",
+      "boxes": [
+        [
+          896.4259643554688,
+          364.0895080566406,
+          912.078369140625,
+          378.7087707519531
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000009695",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 9695,
+      "time_seconds": 161.74491666666668,
+      "pitch_group": 13,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000009695.jpg",
+      "annotation_sha256": "35e104d94382a7cf1b6f7c05130bf7fcc868c5c2e4ab01f3e801cbcaeb484a9c",
+      "boxes": [
+        [
+          983.146484375,
+          573.1117553710938,
+          1032.2158203125,
+          620.6614990234375
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000009710",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 9710,
+      "time_seconds": 161.99516666666668,
+      "pitch_group": 13,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000009710.jpg",
+      "annotation_sha256": "042b063ae6f353202efedcc9e81ccce48ce52673527a18a96fb5ad03f7b10720",
+      "boxes": []
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000010325",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 10325,
+      "time_seconds": 172.25541666666666,
+      "pitch_group": 14,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000010325.jpg",
+      "annotation_sha256": "9cd880605f50926440a71d97c2a4b833fe40d1c58664517edc597fd460932fd7",
+      "boxes": [
+        [
+          882.4319030060822,
+          349.76323329902544,
+          893.9046369424501,
+          360.1929914229962
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000010340",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 10340,
+      "time_seconds": 172.50566666666666,
+      "pitch_group": 14,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000010340.jpg",
+      "annotation_sha256": "50fb3517dd4a3d3ae07f4113bd01c772a1f602d8b46af1dd1c18f93f53c9a70e",
+      "boxes": [
+        [
+          859.4869384765625,
+          320.2938537597656,
+          873.4437255859375,
+          334.469482421875
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000010355",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 10355,
+      "time_seconds": 172.75591666666668,
+      "pitch_group": 14,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000010355.jpg",
+      "annotation_sha256": "9fd104911fcc63b03f93a747dbdfb5e9adbe586b4adce0a23c8059ca6542497e",
+      "boxes": [
+        [
+          801.9420166015625,
+          309.0021667480469,
+          836.2969970703125,
+          342.8975830078125
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000010370",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 10370,
+      "time_seconds": 173.00616666666667,
+      "pitch_group": 14,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000010370.jpg",
+      "annotation_sha256": "c4ccb3a5f8428bfb88f46ef06fb0ebb69f14a805aefc70a06cd0719871806358",
+      "boxes": []
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000010954",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 10954,
+      "time_seconds": 182.74923333333334,
+      "pitch_group": 15,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000010954.jpg",
+      "annotation_sha256": "39db68c73f269645a3854d35fb996cd55f10a9877160da373ffa207277a7a22d",
+      "boxes": [
+        [
+          886.6926687219766,
+          340.1989674838084,
+          896.1084225838946,
+          351.7875876215537
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000010969",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 10969,
+      "time_seconds": 182.99948333333333,
+      "pitch_group": 15,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000010969.jpg",
+      "annotation_sha256": "f3bc2e62076e1bbdaf2ca7d4ab963c2083edb783b2d68d4a40e3265dae936173",
+      "boxes": [
+        [
+          906.858642578125,
+          338.61871337890625,
+          923.91259765625,
+          355.2668762207031
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000010984",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 10984,
+      "time_seconds": 183.24973333333332,
+      "pitch_group": 15,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000010984.jpg",
+      "annotation_sha256": "a02557a3260d3894c2122242f0c7f1c9129d1fe94fb2714c4dd73003777d4920",
+      "boxes": [
+        [
+          987.00634765625,
+          560.1218872070312,
+          1046.55126953125,
+          618.2650146484375
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000011568",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 11568,
+      "time_seconds": 192.99280000000002,
+      "pitch_group": 16,
+      "split": "test",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\test\\images\\84040a8aaca07bd6a9da_000011568.jpg",
+      "annotation_sha256": "9158483d952c73b25d02bc2a3c9917194f06adf9b4939b2bcf85636f5d0123b1",
+      "boxes": [
+        [
+          879.9447144143558,
+          344.9505943297654,
+          894.2126235279478,
+          357.7166182735056
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000011583",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 11583,
+      "time_seconds": 193.24305,
+      "pitch_group": 16,
+      "split": "test",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\test\\images\\84040a8aaca07bd6a9da_000011583.jpg",
+      "annotation_sha256": "854e594ff7da1e86a971f55472a15dd279f0f29c76d3a6858e85d50e7970431a",
+      "boxes": [
+        [
+          893.5967407226562,
+          350.23992919921875,
+          911.2665405273438,
+          367.2567138671875
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000011598",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 11598,
+      "time_seconds": 193.4933,
+      "pitch_group": 16,
+      "split": "test",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\test\\images\\84040a8aaca07bd6a9da_000011598.jpg",
+      "annotation_sha256": "c78d829375a48b396d5e7fcbe15727fb68e409876a402e95820b5c98748b071a",
+      "boxes": [
+        [
+          1011.9454345703125,
+          623.712646484375,
+          1102.246337890625,
+          711.556884765625
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000012213",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 12213,
+      "time_seconds": 203.75355,
+      "pitch_group": 17,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000012213.jpg",
+      "annotation_sha256": "3879b20a3e084b4446121f4707bf34b18f4d3f48d3ef6a52542d4a40bcf8c772",
+      "boxes": [
+        [
+          880.9375606373059,
+          339.25120043694034,
+          900.4019924385851,
+          356.55291759363297
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000012228",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 12228,
+      "time_seconds": 204.0038,
+      "pitch_group": 17,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000012228.jpg",
+      "annotation_sha256": "b39400913299110a9e72f976dd5c90466b72f4bc28dc2c07d5467524d6c6df43",
+      "boxes": [
+        [
+          887.5114135742188,
+          360.18304443359375,
+          908.651611328125,
+          379.8406982421875
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000012902",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 12902,
+      "time_seconds": 215.24836666666667,
+      "pitch_group": 18,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000012902.jpg",
+      "annotation_sha256": "b711febb3cd63c1f1a88b89004e857c662b53ba5bd17d44299ad8a56d8733d38",
+      "boxes": [
+        [
+          874.0537200241293,
+          347.0178419439073,
+          883.785935924769,
+          362.1568444560133
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000012917",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 12917,
+      "time_seconds": 215.49861666666666,
+      "pitch_group": 18,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000012917.jpg",
+      "annotation_sha256": "69700de44ec0849cb33bd3a218acc55111ce410b3d2e47bc53cb064d271aed1c",
+      "boxes": [
+        [
+          846.0677490234375,
+          380.76385498046875,
+          865.2435913085938,
+          398.75177001953125
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000013561",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 13561,
+      "time_seconds": 226.24268333333333,
+      "pitch_group": 19,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000013561.jpg",
+      "annotation_sha256": "564089354ca651710edb95a0475532c9ab533bcd96ae0ab499ce0b4812ec34cd",
+      "boxes": [
+        [
+          886.5681762695312,
+          341.2260437011719,
+          900.2030029296875,
+          354.1127014160156
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000013576",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 13576,
+      "time_seconds": 226.49293333333333,
+      "pitch_group": 19,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000013576.jpg",
+      "annotation_sha256": "b70eb6e44ebd6e4b2f11ec4f8d8178892f78b5ee8b403ea88e3e4c1d37b7a143",
+      "boxes": [
+        [
+          885.2565818830878,
+          399.5932619366354,
+          915.1539491298528,
+          436.9649709950914
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000014161",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 14161,
+      "time_seconds": 236.25268333333335,
+      "pitch_group": 20,
+      "split": "val",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\val\\images\\84040a8aaca07bd6a9da_000014161.jpg",
+      "annotation_sha256": "541ed639004657d426b4f33403324492e7100c2e1f8e2346cd4f174fd12489e7",
+      "boxes": [
+        [
+          921.9497680664062,
+          410.5298156738281,
+          957.7823486328125,
+          446.7735900878906
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000014820",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 14820,
+      "time_seconds": 247.247,
+      "pitch_group": 21,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000014820.jpg",
+      "annotation_sha256": "7703d16bdadf753cc8b81b5a28e8ffe9a57008c9c1f5fcce7e6c78ce968a0ec8",
+      "boxes": [
+        [
+          882.3762878274067,
+          348.4611478219288,
+          892.2845580451789,
+          357.32644222730397
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000014835",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 14835,
+      "time_seconds": 247.49725,
+      "pitch_group": 21,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000014835.jpg",
+      "annotation_sha256": "e45d090b6304a57f204ba09770fc0f9e10e455e019008cabdbb209e2c0ecc6af",
+      "boxes": [
+        [
+          872.1661376953125,
+          336.9585266113281,
+          886.7660522460938,
+          351.0536804199219
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000014850",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 14850,
+      "time_seconds": 247.7475,
+      "pitch_group": 21,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000014850.jpg",
+      "annotation_sha256": "6ad46e8e794b498846c70f12c1720678c05c4e75f8825aec8789d14b2fc453ea",
+      "boxes": [
+        [
+          812.5108032226562,
+          408.4864807128906,
+          845.4888916015625,
+          441.1618347167969
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000015554",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 15554,
+      "time_seconds": 259.4925666666667,
+      "pitch_group": 22,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000015554.jpg",
+      "annotation_sha256": "e51b75390fbfac51c82affd397c218c92dfe1c7d1298eb1671f39d1fab6e4b8c",
+      "boxes": [
+        [
+          874.7038026760927,
+          341.97208903614097,
+          885.655048706262,
+          353.4448229725088
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000015569",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 15569,
+      "time_seconds": 259.74281666666667,
+      "pitch_group": 22,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000015569.jpg",
+      "annotation_sha256": "9e630f564398561a6ed793ae657b75a7d03eee1256035143a8ca0ba1c7cef1df",
+      "boxes": [
+        [
+          866.5655517578125,
+          377.11669921875,
+          889.8068237304688,
+          399.410888671875
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000016274",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 16274,
+      "time_seconds": 271.5045666666667,
+      "pitch_group": 23,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000016274.jpg",
+      "annotation_sha256": "4a09ccd442d24d91c7a347c317aeb0ab674d74c7fa85bd95251c10292081b3df",
+      "boxes": [
+        [
+          844.3678588867188,
+          314.5030212402344,
+          857.741455078125,
+          327.0805358886719
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000016289",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 16289,
+      "time_seconds": 271.75481666666667,
+      "pitch_group": 23,
+      "split": "train",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\train\\images\\84040a8aaca07bd6a9da_000016289.jpg",
+      "annotation_sha256": "5a9c83143fb2dc1b92ba50b8fd684a2860b7d01f3491d742053176aa417b4fa5",
+      "boxes": [
+        [
+          731.0604248046875,
+          324.524169921875,
+          754.844482421875,
+          347.1419372558594
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000016933",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 16933,
+      "time_seconds": 282.4988833333333,
+      "pitch_group": 24,
+      "split": "test",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\test\\images\\84040a8aaca07bd6a9da_000016933.jpg",
+      "annotation_sha256": "ac7c0a6e31c6e5ee005d3fcbdb30a625a1c65086618f198fbf6394fe47e7fc9f",
+      "boxes": [
+        [
+          882.2734985351562,
+          348.9356689453125,
+          891.5267333984375,
+          358.6220703125
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000016948",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 16948,
+      "time_seconds": 282.74913333333336,
+      "pitch_group": 24,
+      "split": "test",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\test\\images\\84040a8aaca07bd6a9da_000016948.jpg",
+      "annotation_sha256": "e5f2038afb2bf6b47151506069399254baf227a329ce4f56390a48f459750b74",
+      "boxes": [
+        [
+          889.5546875,
+          358.31927490234375,
+          904.5181884765625,
+          372.1056213378906
+        ]
+      ]
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000016963",
+      "video_id": "84040a8aaca07bd6a9da",
+      "source_frame": 16963,
+      "time_seconds": 282.99938333333336,
+      "pitch_group": 24,
+      "split": "test",
+      "output_image": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\test\\images\\84040a8aaca07bd6a9da_000016963.jpg",
+      "annotation_sha256": "8dfbcd4d1e5df1f56b5d90e8f73faacddc4ef78e6efa11f18295f45253e05727",
+      "boxes": [
+        [
+          902.93115234375,
+          534.2349243164062,
+          938.0032958984375,
+          569.082763671875
+        ]
+      ]
+    }
+  ]
+}

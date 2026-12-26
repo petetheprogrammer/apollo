@@ -1,0 +1,112 @@
+{
+  "dataset": "C:\\Users\\Peter\\Desktop\\codex\\artifacts\\minecraft-fishing\\bobber-dataset\\data.yaml",
+  "classes": [
+    "on_water",
+    "under_water"
+  ],
+  "target_classes": [
+    "on_water",
+    "under_water"
+  ],
+  "images": {
+    "train": 176,
+    "val": 50,
+    "test": 31
+  },
+  "dataset_sources": [
+    {}
+  ],
+  "dataset_url": "",
+  "epochs": 100,
+  "input_size": 640,
+  "batch": 16,
+  "seed": 0,
+  "mosaic": 0.0,
+  "preprocessing": "stretch",
+  "patience": 20,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "initial_weights": "C:\\Users\\Peter\\Desktop\\codex\\yolo11n.pt",
+  "initial_weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "model_name": "minecraft-fishing",
+  "workers": 2,
+  "reset_classifier": false,
+  "preserve_team_colors": false,
+  "color_augmentation_overrides": {},
+  "model_data": {
+    "schema": "apollo.model-data/1",
+    "version": 1,
+    "parent": null,
+    "ancestors": [],
+    "sources": [
+      {
+        "data": "C:\\Users\\Peter\\Desktop\\codex\\artifacts\\minecraft-fishing\\bobber-dataset\\data.yaml",
+        "name": "bobber-dataset",
+        "classes": [
+          "on_water",
+          "under_water"
+        ],
+        "source_classes": [
+          "on_water",
+          "under_water"
+        ],
+        "images": {
+          "train": 176,
+          "val": 50,
+          "test": 31
+        },
+        "provenance": [
+          {}
+        ],
+        "imported_from": "",
+        "components": []
+      }
+    ],
+    "inventory_sha256": "21b770a87880dd603f8f80878478b8f0e6660ffdf31a1a002546ce02b236e398",
+    "duplicates_removed": 0,
+    "overlap_removed": 0,
+    "exposure_sha256": "21b770a87880dd603f8f80878478b8f0e6660ffdf31a1a002546ce02b236e398"
+  },
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "augmentation_settings": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.7,
+    "hsv_v": 0.4,
+    "bgr": 0.0,
+    "degrees": 0.0,
+    "translate": 0.1,
+    "scale": 0.5,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "flipud": 0.0,
+    "fliplr": 0.5,
+    "mosaic": 0.0,
+    "close_mosaic": 10,
+    "mixup": 0.0,
+    "cutmix": 0.0,
+    "copy_paste": 0.0,
+    "copy_paste_mode": "flip"
+  },
+  "output_shape": [
+    1,
+    6,
+    8400
+  ],
+  "torch": "2.7.1+cu128",
+  "ultralytics": "8.3.221",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "metrics": {
+    "metrics/precision(B)": 0.9731729540050944,
+    "metrics/recall(B)": 0.9177370112142842,
+    "metrics/mAP50(B)": 0.995,
+    "metrics/mAP50-95(B)": 0.5496131712354476,
+    "fitness": 0.5496131712354476
+  },
+  "model_sha256": "55319a59d743c789bd16be1923241a8c5ed8a1a2b9343e559341d3c782dfb832",
+  "checkpoint_hashes": {
+    "best.pt": "e6178296850282edf1a1ab9e5f48743f81c22ef306e032af7ed2d2125bcb617d",
+    "last.pt": "cfc50b7c40d9f9241bfabdbce7de1deb44a5e188f3b51553a5eedd2d11ac78ff"
+  }
+}

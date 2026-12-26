@@ -1,0 +1,24 @@
+{
+  "candidates": [
+    {
+      "box": [
+        863.7515258789062,
+        741.863525390625,
+        894.7468872070312,
+        772.09765625
+      ],
+      "score": 0.02365964651107788,
+      "label": 0
+    }
+  ],
+  "engine": "model",
+  "model": {
+    "path": "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-v4-20260925-180715-a73fab\\mlb-retro-reviewed-v3.json",
+    "manifest_sha256": "10aa965adbc797ff2c06ad907f7ea3a44e4103494e69611bddb494151a91bb95",
+    "weights": [
+      "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-v4-20260925-180715-a73fab\\mlb-retro-reviewed-v3.onnx",
+      10774848,
+      1790375811923589900
+    ]
+  }
+}

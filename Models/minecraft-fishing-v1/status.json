@@ -1,0 +1,16 @@
+{
+  "state": "complete",
+  "pid": 9456,
+  "epochs": 100,
+  "started_unix": 1790051746.4173858,
+  "elapsed_seconds": 114.4274091720581,
+  "model": "C:\\Users\\Peter\\Desktop\\models\\minecraft-fishing-v1\\minecraft-fishing.onnx",
+  "manifest": "C:\\Users\\Peter\\Desktop\\models\\minecraft-fishing-v1\\minecraft-fishing.json",
+  "metrics": {
+    "metrics/precision(B)": 0.9731729540050944,
+    "metrics/recall(B)": 0.9177370112142842,
+    "metrics/mAP50(B)": 0.995,
+    "metrics/mAP50-95(B)": 0.5496131712354476,
+    "fitness": 0.5496131712354476
+  }
+}

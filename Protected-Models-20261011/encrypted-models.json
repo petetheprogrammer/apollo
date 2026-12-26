@@ -1,0 +1,679 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "keyId": "aaaf52bfce634ec98e02f8278f54ed6d",
+      "product": "auto-green",
+      "kind": "onnx",
+      "file": "green-meter-v1/run-20260920-112526/green-meter-locator-fp16.ennx",
+      "source": "green-meter-v1/run-20260920-112526/green-meter-locator-fp16.onnx",
+      "sha256": "5a1709c94237ac1941a76ff869e6a2d23ae29ccbb0daf3229706569eac065575",
+      "containerSha256": "3b1302c40a62ac558ee095b48e7024cfa36d51ea22282a66182ea3778f1b6306",
+      "manifestHashes": [
+        "2d9cd248b3b56cadac7bddf6b0b8ae3df14e7be165c170738a0bd244ab088bf5"
+      ]
+    },
+    {
+      "keyId": "78fdbbd54da344538d4599d78c8f573d",
+      "product": "auto-green",
+      "kind": "onnx",
+      "file": "green-meter-v1/run-20260920-112526/green-meter-locator.ennx",
+      "source": "green-meter-v1/run-20260920-112526/green-meter-locator.onnx",
+      "sha256": "ea96dea6bbac0393238a09b8861b9da932260035913d32289c9a72ef3d4b3edd",
+      "containerSha256": "ba9c0a3d67273f6a73db7ca589c2d8ef432de21bdea8bcb8a7208d853a15ae3e",
+      "manifestHashes": [
+        "c94163f7b6103e8e794c677f94e6d52947d6e912551f6ca1a260e98fafc00e17"
+      ]
+    },
+    {
+      "keyId": "1b8a197ab45f4f5ba3e1519686a43afe",
+      "product": "private",
+      "kind": "onnx",
+      "file": "green-meter-v1/run-20260920-112526/training/weights/best.ennx",
+      "source": "green-meter-v1/run-20260920-112526/training/weights/best.onnx",
+      "sha256": "5a1709c94237ac1941a76ff869e6a2d23ae29ccbb0daf3229706569eac065575",
+      "containerSha256": "268aab2083e6a1b74353c9782271f56300e80b79cc921d0d59a14db6331ea3ae",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "74e7f74d851c4eeda2271ff2fcc4fc9e",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "green-meter-v1/run-20260920-112526/training/weights/best.pt.ennx",
+      "source": "green-meter-v1/run-20260920-112526/training/weights/best.pt",
+      "sha256": "427b9998f74250c9b483a910e5638e870b7a6c8dab8b1d023bc8d51682046758",
+      "containerSha256": "cfe0d1fe37c86317d2c954ad40ed96e1ebf18966ef865da4fdea5696ef213c2c",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "841a4c2efb9e45399d76b5e896eb1fa5",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "green-meter-v1/run-20260920-112526/training/weights/last.pt.ennx",
+      "source": "green-meter-v1/run-20260920-112526/training/weights/last.pt",
+      "sha256": "03a1b38ef1e144036e326d6ffe1dc476715df444a9b401be048bd42ac0a41a56",
+      "containerSha256": "6bd005e8ee7ac06a5e040b446bc2a671c2fcbf040a20e6c90d2aa00278255404",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "ad138407a44c45b1a4660539265ef467",
+      "product": "private",
+      "kind": "onnx",
+      "file": "minecraft-bobber-v2/minecraft-bobber.ennx",
+      "source": "minecraft-bobber-v2/minecraft-bobber.onnx",
+      "sha256": "bb33c17926dff4a07590d63bd8b024b0d638ae7327386cabacf6ea0ab1b07613",
+      "containerSha256": "258e9e8ab43d75a3b9394068760bc9f9ceb4bf1c8a114febdd1dcc9137a7f873",
+      "manifestHashes": [
+        "5ba70ed66eafd67e21be6b65a11afa6bd9259a57b8d4338942af82caa89e1c89"
+      ]
+    },
+    {
+      "keyId": "1c320b960d82476c8c7134fddb25e4d4",
+      "product": "private",
+      "kind": "onnx",
+      "file": "minecraft-bobber-v2/training/weights/best.ennx",
+      "source": "minecraft-bobber-v2/training/weights/best.onnx",
+      "sha256": "bb33c17926dff4a07590d63bd8b024b0d638ae7327386cabacf6ea0ab1b07613",
+      "containerSha256": "1b245259182576eaadcec49161f212c9b331036b92ba65519dab5c7679b20566",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "58bf42dd6d8644babd28b318ea6765c1",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "minecraft-bobber-v2/training/weights/best.pt.ennx",
+      "source": "minecraft-bobber-v2/training/weights/best.pt",
+      "sha256": "a2f0cc2748c27ef716cbf2edd10f1fb8ecdfae26b5eb56cefc6831a0fb63e667",
+      "containerSha256": "f0dab205929541fdd860de5ac80eeb7b23eaf39b03dfd7776398c75f7a0f25b1",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "8cdd930e216e44899fc7282fc3425e2e",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "minecraft-bobber-v2/training/weights/last.pt.ennx",
+      "source": "minecraft-bobber-v2/training/weights/last.pt",
+      "sha256": "9d5f54365423c1320132ad69365182dd539240e1798a27b56107722247297057",
+      "containerSha256": "5306b5f04523de3ab2e7545f913155ca5b69a525a2d4e4dd307c61704ca46efa",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "7dc93827d9a64753b6f0391095f506c5",
+      "product": "private",
+      "kind": "onnx",
+      "file": "minecraft-fishing-v1/minecraft-fishing.ennx",
+      "source": "minecraft-fishing-v1/minecraft-fishing.onnx",
+      "sha256": "55319a59d743c789bd16be1923241a8c5ed8a1a2b9343e559341d3c782dfb832",
+      "containerSha256": "1a1f5eceb151c4cd188ecd3dc8b12e49732e4bedd7ca881bbacbeffcc1cc636d",
+      "manifestHashes": [
+        "3e45f7df817928b35af1680ab2a79a54e90d7530b2807a4259aa04102057a160"
+      ]
+    },
+    {
+      "keyId": "ae7e3e425b604ca895f88a85bf05f3ca",
+      "product": "private",
+      "kind": "onnx",
+      "file": "minecraft-fishing-v1/training/weights/best.ennx",
+      "source": "minecraft-fishing-v1/training/weights/best.onnx",
+      "sha256": "55319a59d743c789bd16be1923241a8c5ed8a1a2b9343e559341d3c782dfb832",
+      "containerSha256": "44d04e71e0a08e08fa97406d2694811adf9c642517d900bab5546766a52b22fd",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "452b8b31af8e40c686e9e8289f8f2c19",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "minecraft-fishing-v1/training/weights/best.pt.ennx",
+      "source": "minecraft-fishing-v1/training/weights/best.pt",
+      "sha256": "e6178296850282edf1a1ab9e5f48743f81c22ef306e032af7ed2d2125bcb617d",
+      "containerSha256": "888f107f0dcb1022db9182ea17751fa57e82f6c39e0c37bbdae7b8ddc401bbf6",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "7bb1678a07234c23a03e1f4594aad6d8",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "minecraft-fishing-v1/training/weights/last.pt.ennx",
+      "source": "minecraft-fishing-v1/training/weights/last.pt",
+      "sha256": "cfc50b7c40d9f9241bfabdbce7de1deb44a5e188f3b51553a5eedd2d11ac78ff",
+      "containerSha256": "e96b27fd4a290e67df96392fe427bdeb69779a9471e8a40e9f7bb3830aa7857f",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "a7a466f6154440e2aa6d3497b211e1f0",
+      "product": "auto-swing",
+      "kind": "onnx",
+      "file": "mlb-ball-v1/run-20260922-042322/mlb-ball.ennx",
+      "source": "mlb-ball-v1/run-20260922-042322/mlb-ball.onnx",
+      "sha256": "f837ecc08ecc0d54f87d942ddc6f30af85d25c568335a35877933a49635b06be",
+      "containerSha256": "4c40273fb6df382d6a76f34b1e580d9fc78e9f666e16de30f50765edcf9bedd1",
+      "manifestHashes": [
+        "6027f0a8888313a36589e47629d4eee7661151198e2055a4c730468dd7de4cfd"
+      ]
+    },
+    {
+      "keyId": "afb037a52f174d4f85a916cdcbbafceb",
+      "product": "private",
+      "kind": "onnx",
+      "file": "mlb-ball-v1/run-20260922-042322/training/weights/best.ennx",
+      "source": "mlb-ball-v1/run-20260922-042322/training/weights/best.onnx",
+      "sha256": "f837ecc08ecc0d54f87d942ddc6f30af85d25c568335a35877933a49635b06be",
+      "containerSha256": "28de096c9d76f2ef8838160189ddd73abadeb0b20dee07a233233c6d4436dca1",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "5736530e86a24614a9b7675f8363818c",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "mlb-ball-v1/run-20260922-042322/training/weights/best.pt.ennx",
+      "source": "mlb-ball-v1/run-20260922-042322/training/weights/best.pt",
+      "sha256": "e92f3a52683a51cdc685d41c701b30a2d1d4bed58d648d7dd70bd9cc5073184b",
+      "containerSha256": "15fae33f01b8d807f089908f931ace018e1f7d101b0ac499772d64fb6b85481f",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "5c1c2232adbb4419acecd96f2ed1ffaa",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "mlb-ball-v1/run-20260922-042322/training/weights/last.pt.ennx",
+      "source": "mlb-ball-v1/run-20260922-042322/training/weights/last.pt",
+      "sha256": "c7cee988f9417cf4a1bc6a22872fa1856e9fceed151c432976ab3d31d1e21e01",
+      "containerSha256": "faaac49574d833e57ef69ec2e76eed783f22c9fb66d6b4b5c737de251ba5cff0",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "8a1a64441e1c43cb98a3dee5321c4597",
+      "product": "auto-swing",
+      "kind": "onnx",
+      "file": "mlb-retro-ball-v2/run-20260922-220206/mlb-retro-ball-fp16.ennx",
+      "source": "mlb-retro-ball-v2/run-20260922-220206/mlb-retro-ball-fp16.onnx",
+      "sha256": "616243a5d082bc0abe8c829f36678ede93454899cba74bbb74e479685d30b39f",
+      "containerSha256": "a316b86ad7817f60ecee1d32a5f7740633a587bb6b267800ce212fda9140c755",
+      "manifestHashes": [
+        "9f4ef900bdb354583f7549a2c1107f02060d2e3397473e2385a0b5bfd0e61406"
+      ]
+    },
+    {
+      "keyId": "3b173518d9d640bf8f2be5a624f179c7",
+      "product": "auto-swing",
+      "kind": "onnx",
+      "file": "mlb-retro-ball-v2/run-20260922-220206/mlb-retro-ball.ennx",
+      "source": "mlb-retro-ball-v2/run-20260922-220206/mlb-retro-ball.onnx",
+      "sha256": "0a3bb1d6a3a4bbc4730044fe6c37b346ef1e96d8d28acaebc8dd570913ef6f8b",
+      "containerSha256": "0f278606123dd473cdcc93c27163611b6efe85a044a55101b42a371c0f126a0a",
+      "manifestHashes": [
+        "9e4206941c5f1b4809974e06f558f5b01c7a16e2f1c6b49ca8c741dfe01d4398"
+      ]
+    },
+    {
+      "keyId": "d8d61f751f4a4bad9a2f20369419bd9b",
+      "product": "private",
+      "kind": "onnx",
+      "file": "mlb-retro-ball-v2/run-20260922-220206/training/weights/best.ennx",
+      "source": "mlb-retro-ball-v2/run-20260922-220206/training/weights/best.onnx",
+      "sha256": "0a3bb1d6a3a4bbc4730044fe6c37b346ef1e96d8d28acaebc8dd570913ef6f8b",
+      "containerSha256": "23f0d28d4432cc26b62a845fd60ef99f0e21b204c6a1d52d832b465755fb73b3",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "470d894fecc846c8a6cd4c9ba32af08b",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "mlb-retro-ball-v2/run-20260922-220206/training/weights/best.pt.ennx",
+      "source": "mlb-retro-ball-v2/run-20260922-220206/training/weights/best.pt",
+      "sha256": "e5cd1dbaf5d8d32ddb6d7da40cb7381828ed8fdb55de102a3c9813d631d086c2",
+      "containerSha256": "cd89d394d7fba74ab50635f9fac7ca4c1864731276dfee5ad1c09293e0dbe328",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "a19f5c5e3e3745e99bf6e1a09dc1cb1e",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "mlb-retro-ball-v2/run-20260922-220206/training/weights/last.pt.ennx",
+      "source": "mlb-retro-ball-v2/run-20260922-220206/training/weights/last.pt",
+      "sha256": "d261b8544e59560058d0406832b7d06f807a844e76bddd295a8a87c8f99e40c1",
+      "containerSha256": "d5d16d5b74ec4c935b60b151943df4a129fbf25e476640e81fe4815a9f27bf78",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "66c47553cba54dafb7351297046cc93b",
+      "product": "auto-swing",
+      "kind": "onnx",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-20260923-124315-b27a5b/mlb-retro-reviewed-v3.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-20260923-124315-b27a5b/mlb-retro-reviewed-v3.onnx",
+      "sha256": "d97423caa8a4ddc116110c3a82e19870136adca8bbc14a4c0e44f67e09608aef",
+      "containerSha256": "aa77692547179776cb0f0d1581b7fff31deabe5c4684b86cf6ca751bf282f69f",
+      "manifestHashes": [
+        "fc942f21dbef6da1a843802006b03aea0b57820a9ff73e68589cbd0a1a975366"
+      ]
+    },
+    {
+      "keyId": "d90e4ace337c48ebb8f7bab4b336925a",
+      "product": "private",
+      "kind": "onnx",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-20260923-124315-b27a5b/training/weights/best.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-20260923-124315-b27a5b/training/weights/best.onnx",
+      "sha256": "d97423caa8a4ddc116110c3a82e19870136adca8bbc14a4c0e44f67e09608aef",
+      "containerSha256": "5a678a964b0a88fdf05093651ad773412e370b7c9e0c00ad061fcf62546b02c6",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "1f81293fbf3047b99f1aab0301895285",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-20260923-124315-b27a5b/training/weights/best.pt.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-20260923-124315-b27a5b/training/weights/best.pt",
+      "sha256": "fb3a8f074b06cf2f1f8323b4e8414d58975b9b7421d53d024d9270807d7dd79e",
+      "containerSha256": "1910afaf72454ef700c7c70a19832e2a5713c1cbbb92e5c07c2bcd6019591db6",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "75e2bfdba380474fa9ebab22dbb8576b",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-20260923-124315-b27a5b/training/weights/last.pt.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-20260923-124315-b27a5b/training/weights/last.pt",
+      "sha256": "a5fc0e5f4413739361fa521fc99304b218c4fd264e8eb6e1877aad596b18bea3",
+      "containerSha256": "a0bc8b544d5b5ca3449564742481310d4368618cdf80283fc2da7967d51c0cb5",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "1bd58920e2c84306b7f13b89dddfbb11",
+      "product": "auto-swing",
+      "kind": "onnx",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v2-20260924-215508-075a4d/mlb-retro-reviewed-v3.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v2-20260924-215508-075a4d/mlb-retro-reviewed-v3.onnx",
+      "sha256": "a29fcd98646aa03d10b1b047a717625b7532fe465596ec69855a8887d3256be6",
+      "containerSha256": "5bee3b43a33075afd24d7c418a1e88a43efa2d1c93f7cc1126d768e66b2af8b6",
+      "manifestHashes": [
+        "92db0280334f611cf653d731214996c7f0f7aaac4923797179edf03725ddaa71"
+      ]
+    },
+    {
+      "keyId": "e76ab53a996f410a9062dff8d9b0c6a6",
+      "product": "private",
+      "kind": "onnx",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v2-20260924-215508-075a4d/training/weights/best.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v2-20260924-215508-075a4d/training/weights/best.onnx",
+      "sha256": "a29fcd98646aa03d10b1b047a717625b7532fe465596ec69855a8887d3256be6",
+      "containerSha256": "0180213ed10d659651b077c050783fd9bc15e141f7500855dea6be42005c92f4",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "e9357379d434452fbd20c26d94c9135d",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v2-20260924-215508-075a4d/training/weights/best.pt.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v2-20260924-215508-075a4d/training/weights/best.pt",
+      "sha256": "7ad6f34c49c6f74e9f6ecacc7b913ee190a215e94427371fb317b2003023a607",
+      "containerSha256": "4f6aedd7300df94623801400d2d5502e7eb56799e2b32fdbd73d3601e6dc60ad",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "ce60fc7867db468d89ab1da6e89b7ee7",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v2-20260924-215508-075a4d/training/weights/last.pt.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v2-20260924-215508-075a4d/training/weights/last.pt",
+      "sha256": "e6f511cff10d8d2b0cb426003d85ec8dc5b1aa50867179e11a291610836fb328",
+      "containerSha256": "958bf7b5af55f6cb3aafdb9b493e02dce98eafd04224ae87696b7cd0dc2d8819",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "b1cbc49efbcf4c5cb33976e12b4919f4",
+      "product": "auto-swing",
+      "kind": "onnx",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v3-20260925-125606-7ce9d3/mlb-retro-reviewed-v3.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v3-20260925-125606-7ce9d3/mlb-retro-reviewed-v3.onnx",
+      "sha256": "a922e7c39d8f773f305b3a28729729cd1107af471ed04cf2463e81e874d6e1e9",
+      "containerSha256": "1335a09d99721c3cb62133c85c3b6751b9cffe3326ece8725da3e4a8d4a8fae5",
+      "manifestHashes": [
+        "170eb10fd206a5b58b7ba161fa598591e1e7ffdd8f6f6dc7c3387b5ab5f70122"
+      ]
+    },
+    {
+      "keyId": "0f387f1d2f5042aa9cb4f87975584d2b",
+      "product": "private",
+      "kind": "onnx",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v3-20260925-125606-7ce9d3/training/weights/best.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v3-20260925-125606-7ce9d3/training/weights/best.onnx",
+      "sha256": "a922e7c39d8f773f305b3a28729729cd1107af471ed04cf2463e81e874d6e1e9",
+      "containerSha256": "713c2f0d663429a105c6b6797e85e057851ed0c9c1568ba746d0e1a1ed45f10e",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "9022334c14ab456cb4bf8704ed7e35f1",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v3-20260925-125606-7ce9d3/training/weights/best.pt.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v3-20260925-125606-7ce9d3/training/weights/best.pt",
+      "sha256": "9d707f03f77ec46d2a2c3b4c219e1c884741bcb932604322fbfcbee4474080ab",
+      "containerSha256": "aa407b7efc077d29c412a6b30989fe14e814df545cd47cff1149051efe18a891",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "93a9a90023014219aad702fe40f6c7e6",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v3-20260925-125606-7ce9d3/training/weights/last.pt.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v3-20260925-125606-7ce9d3/training/weights/last.pt",
+      "sha256": "11936cc1b6a2586103fef5b19577f92456cb5e732359b5f5e5500e1beeffdf29",
+      "containerSha256": "3acd0f39777feda71ff126d19dccd0d2d2a4466173430c335c82747e2e0534f6",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "f723e5974b8b4fb29746b26c76c434ab",
+      "product": "auto-swing",
+      "kind": "onnx",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v4-20260925-180715-a73fab/mlb-retro-reviewed-v3.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v4-20260925-180715-a73fab/mlb-retro-reviewed-v3.onnx",
+      "sha256": "baadc281bda25600eefd52554dbc198b79339659b2af1dd979494b31ae3c9cf7",
+      "containerSha256": "c57bb34d3c9e562f87fe1c112481625794dc614266dd746e16cb7541cae9d542",
+      "manifestHashes": [
+        "10aa965adbc797ff2c06ad907f7ea3a44e4103494e69611bddb494151a91bb95"
+      ]
+    },
+    {
+      "keyId": "0873c504da89418e9537ee3154de9496",
+      "product": "private",
+      "kind": "onnx",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v4-20260925-180715-a73fab/training/weights/best.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v4-20260925-180715-a73fab/training/weights/best.onnx",
+      "sha256": "baadc281bda25600eefd52554dbc198b79339659b2af1dd979494b31ae3c9cf7",
+      "containerSha256": "45d842924d5649af000cb8ceb3edbc1b1d6ba057078d9bd02435a3f343a21e1a",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "82bdbffb4e594d52a6993e307f0cc226",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v4-20260925-180715-a73fab/training/weights/best.pt.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v4-20260925-180715-a73fab/training/weights/best.pt",
+      "sha256": "12e462faf564819409c9d8dc859e94abbeab993b9be7da1452db586ebd2b7f66",
+      "containerSha256": "d0d71d9d89968ce5abea89e071d75932975c685e2ee4413a8ce2972ce157201e",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "46950767fd7546a7ae6e367f0b0b0903",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v4-20260925-180715-a73fab/training/weights/last.pt.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v4-20260925-180715-a73fab/training/weights/last.pt",
+      "sha256": "2a20eb568455967b7f0064839b009b4c99c11b9cecae2b30aa5753c21610c5f2",
+      "containerSha256": "c67750825a46177802cb0f5d0c5b9daa4ccec84beda91ec53b933d9fc92912cb",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "1aed5c3e13164e2ba3a9f83f13079191",
+      "product": "auto-swing",
+      "kind": "onnx",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v5-20260926-183432-22e12a/mlb-retro-reviewed-v3.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v5-20260926-183432-22e12a/mlb-retro-reviewed-v3.onnx",
+      "sha256": "76d01e22797bd56d13f314df7095be1714552433c14148bbdab6bdc3d3a30bea",
+      "containerSha256": "f768569f7f84dd40968b24edcf3769c7b9137414109dc1e75ebe9dc8667fa7a0",
+      "manifestHashes": [
+        "445d960bac0203865dff946c497fde54cec9263cd4a24a7ee5c1419dd181b37b"
+      ]
+    },
+    {
+      "keyId": "fca8bed63c964bf7b1a122a8e3f0520a",
+      "product": "private",
+      "kind": "onnx",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v5-20260926-183432-22e12a/training/weights/best.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v5-20260926-183432-22e12a/training/weights/best.onnx",
+      "sha256": "76d01e22797bd56d13f314df7095be1714552433c14148bbdab6bdc3d3a30bea",
+      "containerSha256": "8b3901e1b0126b3e652c0ddefa064d5f6aa57935860650f330a0126f91f35ff5",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "b6807a343000497f888a7f95521cab99",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v5-20260926-183432-22e12a/training/weights/best.pt.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v5-20260926-183432-22e12a/training/weights/best.pt",
+      "sha256": "fb4ac4f26f8190b932ca76293ceace7d189b56618d7de3cb3fefc702406a9510",
+      "containerSha256": "56c9dc41fc916934c9485086ed95e5bd1546a629b1335ff309b5622eca63b8f7",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "7388974a1a794748abf156e115783441",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v5-20260926-183432-22e12a/training/weights/last.pt.ennx",
+      "source": "mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v5-20260926-183432-22e12a/training/weights/last.pt",
+      "sha256": "b5bac7f8c2e2fd681f6b65fd6f7faac2718833e5ad6062f7bf1890962858c903",
+      "containerSha256": "423192fbe47396600b0c682dfd5601d534192b18f738cf26b9b154f6e266d6f1",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "f693335edd424ba993572840d5c474ec",
+      "product": "auto-swing",
+      "kind": "onnx",
+      "file": "mlb-reviewed-ball-v1/run-20260922-151136/mlb-reviewed-ball.ennx",
+      "source": "mlb-reviewed-ball-v1/run-20260922-151136/mlb-reviewed-ball.onnx",
+      "sha256": "e196ff402bdeb67d1b7a044cfd8a7e7bfd0b4ae95a586d6d03bcdcc4cea78f65",
+      "containerSha256": "bb292f29b160ef8e44b39e896e7ba9178537ac0d27ba6f909c8602efb451d17e",
+      "manifestHashes": [
+        "9b0e7b12b6c482ff52945f2ef35ef0081b595c82218831e434382f0ac55a5f21"
+      ]
+    },
+    {
+      "keyId": "4f4c1d8926cf4f0ea417249956b8e8a9",
+      "product": "private",
+      "kind": "onnx",
+      "file": "mlb-reviewed-ball-v1/run-20260922-151136/training/weights/best.ennx",
+      "source": "mlb-reviewed-ball-v1/run-20260922-151136/training/weights/best.onnx",
+      "sha256": "e196ff402bdeb67d1b7a044cfd8a7e7bfd0b4ae95a586d6d03bcdcc4cea78f65",
+      "containerSha256": "c333dbd07331905b4d897543d966d29d2f47995cd9b3f7a4589ffbbc08cae1e0",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "2ed49f3296e24fa2a7472e07b839119a",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "mlb-reviewed-ball-v1/run-20260922-151136/training/weights/best.pt.ennx",
+      "source": "mlb-reviewed-ball-v1/run-20260922-151136/training/weights/best.pt",
+      "sha256": "e5295cad2d0490cd5e844212865bc33e2779bfaed80fae83d957f2cf1722af9f",
+      "containerSha256": "0c97a76ed9615f1c4456b859a7a3d9c0fd2134546eba81abad090b008a7fb1d1",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "24d0a44adf4a45dcafe41d42f4bddb2d",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "mlb-reviewed-ball-v1/run-20260922-151136/training/weights/last.pt.ennx",
+      "source": "mlb-reviewed-ball-v1/run-20260922-151136/training/weights/last.pt",
+      "sha256": "21cc413b291733d82b77037d649fe0ace8caf2d8cdadfa714f6e335ae6d585e1",
+      "containerSha256": "88f0cefaa99f8595d924b2978e97fdd482eb1458af6420b48c82bb22b8046b48",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "6be6136ebf054c1baadb84fef35979b5",
+      "product": "aim-engine",
+      "kind": "onnx",
+      "file": "overatch pink/30k heros/overwatch30k/detector-20260911-100124-5d26dc/detector.ennx",
+      "source": "overatch pink/30k heros/overwatch30k/detector-20260911-100124-5d26dc/detector.onnx",
+      "sha256": "56b5cc57e98f2a19c95c33390dc925ede8232577e095ba834b8a089b470496bd",
+      "containerSha256": "2f53921ea30971a839ba986df0631f2bef4eae7e8296ca43621ca94a7fd00cc7",
+      "manifestHashes": [
+        "95d3252399cf77bbd1f0c925f4f9822a3382e87774d550d843f1c5dc726c5de5"
+      ]
+    },
+    {
+      "keyId": "de36f6cfd68148149df1fe44770a6151",
+      "product": "private",
+      "kind": "onnx",
+      "file": "overatch pink/30k heros/overwatch30k/detector-20260911-100124-5d26dc/training/weights/best.ennx",
+      "source": "overatch pink/30k heros/overwatch30k/detector-20260911-100124-5d26dc/training/weights/best.onnx",
+      "sha256": "56b5cc57e98f2a19c95c33390dc925ede8232577e095ba834b8a089b470496bd",
+      "containerSha256": "e42c050706b1b3f14cb16b3ea51c9f0643cc16c3d59a95dea78a53679720cdba",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "e1b4822c388744f4b4a5426cc12a2f17",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "overatch pink/30k heros/overwatch30k/detector-20260911-100124-5d26dc/training/weights/best.pt.ennx",
+      "source": "overatch pink/30k heros/overwatch30k/detector-20260911-100124-5d26dc/training/weights/best.pt",
+      "sha256": "25ea41478dfd9a6803e58344b2adc92c6c2580028ecf20acf9a2d27203c4271c",
+      "containerSha256": "015d4761704968380f6e1e4ed45b8bf2213992a79a2ad3ef1a650bcc4622bdb5",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "aaaca7d9c9c0488d8854962d578f4e2c",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "overatch pink/30k heros/overwatch30k/detector-20260911-100124-5d26dc/training/weights/last.pt.ennx",
+      "source": "overatch pink/30k heros/overwatch30k/detector-20260911-100124-5d26dc/training/weights/last.pt",
+      "sha256": "de2e4ce9e9118a238ef64db8aad7ea0b1d000b54a2d26e0a0ad6ccc9ad2736e4",
+      "containerSha256": "5b4bc24e43f522af90ed78a68de8061c5cc571b52bdfb5c3ad4fbed3e5cda61d",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "9e473fd7a81945d0a943e55a325fddc1",
+      "product": "aim-engine",
+      "kind": "onnx",
+      "file": "overwatch-enemy-v2/run-20260919-182707/overwatch-enemy.ennx",
+      "source": "overwatch-enemy-v2/run-20260919-182707/overwatch-enemy.onnx",
+      "sha256": "ad96126b47896a28893848ecb74d5d451cdd31527b389d087ff9c80192c1423b",
+      "containerSha256": "0b855d116622eb1f1baabe1e7b6a820fb3f81dc88e2f659b8d8df08c8774b81c",
+      "manifestHashes": [
+        "041ee79038d6bbcfaa09cf64350a34a45f0981094f50481cb53c6b5dc1f856ab"
+      ]
+    },
+    {
+      "keyId": "47e90cf5ed514c989142b9f792090b37",
+      "product": "private",
+      "kind": "onnx",
+      "file": "overwatch-enemy-v2/run-20260919-182707/training/weights/best.ennx",
+      "source": "overwatch-enemy-v2/run-20260919-182707/training/weights/best.onnx",
+      "sha256": "ad96126b47896a28893848ecb74d5d451cdd31527b389d087ff9c80192c1423b",
+      "containerSha256": "60c3bcfcba2826c86050e0749d3eb3a21a9480b2d22886ec95ef56034ffac360",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "7f543d73684f451a877f464860b5d74e",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "overwatch-enemy-v2/run-20260919-182707/training/weights/best.pt.ennx",
+      "source": "overwatch-enemy-v2/run-20260919-182707/training/weights/best.pt",
+      "sha256": "e6536fa92a26d886176e9d3ca8fc5d38eb4e7e216543b41b55b840e136532147",
+      "containerSha256": "2a29ef1592fa7171500b0dab99e9f70fe382d28f2fff54d0ff33f61c87359e94",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "e34fda4093c94ca0867bfa7ca1e197a8",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "overwatch-enemy-v2/run-20260919-182707/training/weights/last.pt.ennx",
+      "source": "overwatch-enemy-v2/run-20260919-182707/training/weights/last.pt",
+      "sha256": "45a232ea45eea11800e112826062a2e648b79427c7cd58337dd2a30a3de40204",
+      "containerSha256": "98a3b5fa3dcfa72c3a66ab4750f5ef4446d2159bd15fc84c2f1fee1316bc90e8",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "776a1ab7f7fd4d32843ce833c30a38d4",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "overwatch-recent-only-v1/mlb-ball-v2-20260923-123426-2a1d32/training/weights/best.pt.ennx",
+      "source": "overwatch-recent-only-v1/mlb-ball-v2-20260923-123426-2a1d32/training/weights/best.pt",
+      "sha256": "595b78f3182a96c23a170ffe6ab2f8f0b3332bb8543845585a7431c8f4a43855",
+      "containerSha256": "f6bbdf44d6a32416e56a852873bd0b9e0223eb67a9445c1e60805d6505f46315",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "e77cad6297754feeb9df3fe1e39f1654",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "overwatch-recent-only-v1/mlb-ball-v2-20260923-123426-2a1d32/training/weights/last.pt.ennx",
+      "source": "overwatch-recent-only-v1/mlb-ball-v2-20260923-123426-2a1d32/training/weights/last.pt",
+      "sha256": "cd779c1f4de839c6a96a4893e362eaab72066e2042e55d0deb521c6e91b2d518",
+      "containerSha256": "cbf979b5e254da283748c6969ab806a93695400311a1f63778830a0d3d2f6926",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "85030405df514d90988929a10d9dce3b",
+      "product": "aim-engine",
+      "kind": "onnx",
+      "file": "overwatch-recent-only-v1/overwatch-recent-only-20260922-024210-0b687d/overwatch-recent-only.ennx",
+      "source": "overwatch-recent-only-v1/overwatch-recent-only-20260922-024210-0b687d/overwatch-recent-only.onnx",
+      "sha256": "019808567a51b18d79423f513cb0a4bfbc7f8079202186bd09cef3423661595d",
+      "containerSha256": "7092d8616a6073ac86f2710fd520a9e367d9728c2ce576d0b349eaab59ea4059",
+      "manifestHashes": [
+        "a93229fd2a1ca12b44f75bd368d0ae3dbbbd05d0977189c65f9ead8bb8f59bf6"
+      ]
+    },
+    {
+      "keyId": "911b03ab3dd24a92a151358ec1311001",
+      "product": "private",
+      "kind": "onnx",
+      "file": "overwatch-recent-only-v1/overwatch-recent-only-20260922-024210-0b687d/training/weights/best.ennx",
+      "source": "overwatch-recent-only-v1/overwatch-recent-only-20260922-024210-0b687d/training/weights/best.onnx",
+      "sha256": "019808567a51b18d79423f513cb0a4bfbc7f8079202186bd09cef3423661595d",
+      "containerSha256": "672f4264da96af9f1ce9aa251a983d1676123b90003b8599e9f3caf80f827c95",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "edd4ada520f5485ea10d2d4c7c4b6088",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "overwatch-recent-only-v1/overwatch-recent-only-20260922-024210-0b687d/training/weights/best.pt.ennx",
+      "source": "overwatch-recent-only-v1/overwatch-recent-only-20260922-024210-0b687d/training/weights/best.pt",
+      "sha256": "7dea495735ec79357d5470b6c183133ccbd84efed37b13b98f67dcac0299c4fe",
+      "containerSha256": "a8dea669a10f45c55262bc010a75d88686901f2fda445906ab3eea78f4579928",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "f666e6a88fe542ff85094245cca8c64f",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "overwatch-recent-only-v1/overwatch-recent-only-20260922-024210-0b687d/training/weights/last.pt.ennx",
+      "source": "overwatch-recent-only-v1/overwatch-recent-only-20260922-024210-0b687d/training/weights/last.pt",
+      "sha256": "f347c7357a108355c73aad052ba188120d40db356ff8ad2f2e184073d18b7383",
+      "containerSha256": "eb5bfdd5c7ec1a03bbb3e31c2eb42087cb7f5d58e0d80db3888be287bb548c55",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "06c6670a27b945c9b807c422114bdafc",
+      "product": "aim-engine",
+      "kind": "onnx",
+      "file": "overwatch-red-blue-v4/run-20260921-121253/overwatch-red-blue.ennx",
+      "source": "overwatch-red-blue-v4/run-20260921-121253/overwatch-red-blue.onnx",
+      "sha256": "b66f67513b87b02efff0e8b5f0793afa747d1be10e1d4fe17d6fed4680778b7f",
+      "containerSha256": "52aaa4664c8211b909d5223dabdf7682d5a82745d4b6e1f95d42f5a441afa894",
+      "manifestHashes": [
+        "dc6d4bc4aea12df9dd6769de0479c351ecdbbbe0fa941d520f89cfa705f44066"
+      ]
+    },
+    {
+      "keyId": "ec0b242fd32f4b5a91db373c457d15fa",
+      "product": "private",
+      "kind": "onnx",
+      "file": "overwatch-red-blue-v4/run-20260921-121253/training/weights/best.ennx",
+      "source": "overwatch-red-blue-v4/run-20260921-121253/training/weights/best.onnx",
+      "sha256": "b66f67513b87b02efff0e8b5f0793afa747d1be10e1d4fe17d6fed4680778b7f",
+      "containerSha256": "97f2c4213dc804a44e593cb669a8218bce1d968485da5ccea1b74e7bb3f1fd45",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "be92cb954bd945098c1107b37a10d497",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "overwatch-red-blue-v4/run-20260921-121253/training/weights/best.pt.ennx",
+      "source": "overwatch-red-blue-v4/run-20260921-121253/training/weights/best.pt",
+      "sha256": "470f40170e6f109aa4e01656f09c9e9565481c0c9d3f7c49029885ce8640edea",
+      "containerSha256": "2aa30bf6abc048e6bc51873a48d05de2d14f74c660ad11d90fee7bb1b251649d",
+      "manifestHashes": []
+    },
+    {
+      "keyId": "6ba993559e6144fb88d36c287b2ca92f",
+      "product": "private",
+      "kind": "checkpoint",
+      "file": "overwatch-red-blue-v4/run-20260921-121253/training/weights/last.pt.ennx",
+      "source": "overwatch-red-blue-v4/run-20260921-121253/training/weights/last.pt",
+      "sha256": "968a037676a3801514dce97bb7b5109d48a03c78cc5f74af15da427c53066992",
+      "containerSha256": "8ebb7fbce3d3d50d7914e0b9d68e6cccf60d7c4d01835ba045cb3d7693c9f9ab",
+      "manifestHashes": []
+    }
+  ]
+}

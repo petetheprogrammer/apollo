@@ -1,0 +1,55 @@
+{
+  "candidates": [
+    {
+      "box": [
+        867.2209854125977,
+        630.297981262207,
+        991.9337463378906,
+        794.11328125
+      ],
+      "score": 0.02685546875,
+      "label": 0
+    }
+  ],
+  "engine": "sam3",
+  "model": {
+    "identity": {
+      "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+      "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+      "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774",
+      "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411"
+    },
+    "files": [
+      [
+        "apollo-download.json",
+        4484,
+        1789004247857141400
+      ],
+      [
+        "config.json",
+        3538,
+        1789004243497157200
+      ],
+      [
+        "model.safetensors",
+        3361687608,
+        1789004244848103600
+      ],
+      [
+        "processor_config.json",
+        608,
+        1789004245922385800
+      ],
+      [
+        "tokenizer.json",
+        3642073,
+        1789004245921386200
+      ],
+      [
+        "tokenizer_config.json",
+        425,
+        1789004245905386500
+      ]
+    ]
+  }
+}

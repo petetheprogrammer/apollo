@@ -1,0 +1,64 @@
+{
+  "schema": "apollo.pitch-training-batch/1",
+  "id": "e3322dcb1de440dc8ddcd9649946d04f",
+  "project": "C:\\Users\\Peter\\Desktop\\Apollo pitch batches\\MLB pitches",
+  "export": "C:\\Users\\Peter\\Desktop\\Apollo pitch batches\\MLB pitches\\exports\\batch-20260925-180532-273dfb",
+  "run": "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-v4-20260925-180715-a73fab",
+  "state": "trained",
+  "submitted_unix": 1790374069.7166135,
+  "started_unix": 1790374036.0698647,
+  "pid": 8204,
+  "pitches": [
+    {
+      "id": "0bcdd25a3b044e60b3af47697cdd6eac",
+      "first": 408,
+      "last": 477,
+      "labels_sha256": "9618209129234726d37a6461ea816702205eb62376953664b8167c4b41413807",
+      "pitch_sha256": "b71403e01707d4efbf77daa1bf42d15a6e7af67946772efaa6e1101725ac4ca8"
+    },
+    {
+      "id": "26fa9ed4905849449575b14f5a84cfdf",
+      "first": 393,
+      "last": 486,
+      "labels_sha256": "57d7c0efd47eb284eadf7e8c3a61dd63e68113019b25cae91f252e064cb961c2",
+      "pitch_sha256": "4ae4fc39ceade6f35579ff33c3f3f0a716ae11523258419bfb9150e123d5d823"
+    },
+    {
+      "id": "416e8d7878b64f0bafc170a32af7ad08",
+      "first": 399,
+      "last": 480,
+      "labels_sha256": "e587d1a1327f2d234b6178e6aec25d89a7c8191218aadc6171e59e088d056b32",
+      "pitch_sha256": "c2c8acceef4cd5515f0b41c3c178cf99f5298f109792f66a1d01775b88ecb01f"
+    },
+    {
+      "id": "aea6aba37b5e4df8b0cd9610371b2142",
+      "first": 401,
+      "last": 484,
+      "labels_sha256": "742ba4e7d82ca52044d52980a455853239d3491ce1fa4f40fdaddc7b44e31841",
+      "pitch_sha256": "895a303b151bc973b0c01a182ecca92f90104022d857ef64fe7493eddde9b0a8"
+    },
+    {
+      "id": "c6d7fa2eccb8487cbc0639c7a34beae3",
+      "first": 405,
+      "last": 492,
+      "labels_sha256": "e156248faef5fa210b2b222f31edd7faa103a3d13d662f63b8d941bf66b0ae79",
+      "pitch_sha256": "c9aefbf77e992cbb92cc54e11c361b98bcef7b1b8127d04d91d8f4a881f4f41d"
+    },
+    {
+      "id": "c92de6545c194dc0bfc6011a467adc35",
+      "first": 401,
+      "last": 480,
+      "labels_sha256": "9ed2af92a6550cbd0e8115444e4ace5a0e6a897b725b5b2354998238fe07839c",
+      "pitch_sha256": "269feea7f1692b463303fd0987957ce95537fd6eb8f01effe49dba8edc2026b6"
+    },
+    {
+      "id": "eed526ad380a4db6b094f73997757a5c",
+      "first": 510,
+      "last": 576,
+      "labels_sha256": "c101c7d307d8f0eac78663036c8eda69cd1a1539eb804d04a101befe60d935c5",
+      "pitch_sha256": "09384dd469d381756c94336884859c64ffea74bab9c2734e80d4606ac261069a"
+    }
+  ],
+  "finished_unix": 1790375811.9637742,
+  "manifest": "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-v4-20260925-180715-a73fab\\mlb-retro-reviewed-v3.json"
+}

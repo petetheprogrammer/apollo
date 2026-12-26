@@ -1,0 +1,48 @@
+{
+  "schema": "apollo.model-data/1",
+  "version": 1,
+  "parent": null,
+  "ancestors": [],
+  "sources": [
+    {
+      "type": "reviewed_local_gameplay",
+      "name": "Reviewed MLB practice pitches",
+      "project": "C:\\Users\\Peter\\Documents\\Apollo recordings",
+      "classes": [
+        "ball"
+      ],
+      "original_classes": [
+        "enemy"
+      ],
+      "videos": [
+        {
+          "id": "84040a8aaca07bd6a9da",
+          "path": "C:\\Users\\Peter\\Downloads\\YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p.mp4",
+          "sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+          "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+          "split": "train",
+          "fps": 59.94005994005994,
+          "frame_count": 17976,
+          "interval": 0.25,
+          "imported": "2026-09-22T14:32:54.712453+00:00",
+          "complete": true
+        }
+      ],
+      "preprocessing": "letterbox",
+      "selected": [
+        "ball"
+      ],
+      "role": "added",
+      "data": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\data.yaml",
+      "images": {
+        "train": 45,
+        "val": 5,
+        "test": 10
+      }
+    }
+  ],
+  "inventory_sha256": "c751331a050bfca22a687c5dae53f9c7015fcd3deab266a327df0192e39b46b3",
+  "duplicates_removed": 0,
+  "overlap_removed": 0,
+  "exposure_sha256": "c751331a050bfca22a687c5dae53f9c7015fcd3deab266a327df0192e39b46b3"
+}

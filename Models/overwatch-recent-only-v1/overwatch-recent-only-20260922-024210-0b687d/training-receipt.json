@@ -1,0 +1,345 @@
+{
+  "dataset": "C:\\Users\\Peter\\Desktop\\models\\overwatch-recent-only-v1\\dataset\\data.yaml",
+  "classes": [
+    "ally",
+    "enemy"
+  ],
+  "target_classes": [
+    "enemy"
+  ],
+  "images": {
+    "train": 354,
+    "val": 412,
+    "test": 44
+  },
+  "dataset_sources": [
+    {
+      "workspace": "ow2",
+      "project": "ow-models",
+      "version": 4,
+      "url": "https://universe.roboflow.com/ow2/ow-models/dataset/4",
+      "license": "CC BY 4.0"
+    },
+    {
+      "workspace": "tnteon",
+      "project": "overwatch-s4otv",
+      "version": 2,
+      "url": "https://universe.roboflow.com/tnteon/overwatch-s4otv/dataset/2",
+      "license": "CC BY 4.0"
+    },
+    {
+      "workspace": "overwatch2-xbudr",
+      "project": "overwatch-bot",
+      "version": 5,
+      "url": "https://universe.roboflow.com/overwatch2-xbudr/overwatch-bot/dataset/5",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "dataset_url": "",
+  "epochs": 100,
+  "input_size": 640,
+  "batch": 16,
+  "seed": 0,
+  "mosaic": 0.0,
+  "preprocessing": "letterbox",
+  "patience": 20,
+  "optimizer": "auto",
+  "learning_rate": 0.01,
+  "initial_weights": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\ApolloTraining\\models\\yolo11n.pt",
+  "initial_weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "model_name": "overwatch-recent-only",
+  "workers": 2,
+  "reset_classifier": false,
+  "preserve_team_colors": true,
+  "color_augmentation_overrides": {
+    "hsv_h": 0.0,
+    "hsv_s": 0.2,
+    "hsv_v": 0.2,
+    "bgr": 0.0
+  },
+  "model_data": {
+    "schema": "apollo.model-data/1",
+    "version": 1,
+    "parent": null,
+    "ancestors": [],
+    "sources": [
+      {
+        "data": "C:\\Users\\Peter\\Desktop\\models\\overwatch-recent-only-v1\\dataset\\data.yaml",
+        "name": "Overwatch recent red-enemy / blue-ally datasets (reviewed)",
+        "classes": [
+          "ally",
+          "enemy"
+        ],
+        "source_classes": [
+          "ally",
+          "enemy"
+        ],
+        "images": {
+          "train": 354,
+          "val": 412,
+          "test": 44
+        },
+        "provenance": [
+          {
+            "workspace": "ow2",
+            "project": "ow-models",
+            "version": 4,
+            "url": "https://universe.roboflow.com/ow2/ow-models/dataset/4",
+            "license": "CC BY 4.0"
+          },
+          {
+            "workspace": "tnteon",
+            "project": "overwatch-s4otv",
+            "version": 2,
+            "url": "https://universe.roboflow.com/tnteon/overwatch-s4otv/dataset/2",
+            "license": "CC BY 4.0"
+          },
+          {
+            "workspace": "overwatch2-xbudr",
+            "project": "overwatch-bot",
+            "version": 5,
+            "url": "https://universe.roboflow.com/overwatch2-xbudr/overwatch-bot/dataset/5",
+            "license": "CC BY 4.0"
+          }
+        ],
+        "imported_from": "C:\\Users\\Peter\\Desktop\\codex\\artifacts\\overwatch-red-blue-refresh\\queue\\data-reviewed\\prepare-125b996199a34b358f50cd61ecc9a33b\\new-data\\data.yaml",
+        "components": [
+          {
+            "id": "ow-models-v4",
+            "name": "ow models v4 (already downloaded)",
+            "data": "C:\\Users\\Peter\\Desktop\\models\\overwatch-recent-only-v1\\dataset\\data.yaml",
+            "images": {
+              "train": 151,
+              "val": 66,
+              "test": 44
+            },
+            "classes": [
+              "ally",
+              "enemy"
+            ],
+            "source_classes": [
+              "BodyE",
+              "BodyT",
+              "HeadE",
+              "HeadT",
+              "NickE",
+              "NickT"
+            ],
+            "provenance": [
+              {
+                "workspace": "ow2",
+                "project": "ow-models",
+                "version": 4,
+                "url": "https://universe.roboflow.com/ow2/ow-models/dataset/4",
+                "license": "CC BY 4.0"
+              }
+            ],
+            "imported_from": "C:\\Users\\Peter\\Downloads\\ow models.v4i.yolov8-obb.zip",
+            "archive_sha256": "5310b70aa20db7f53798bf84a9de8b25bec8910fe3c6d5e90a3d18d710df688b",
+            "raw_images": 1951,
+            "reviewed_images": 261,
+            "class_map": {
+              "BodyE": "enemy",
+              "BodyT": "ally",
+              "HeadE": null,
+              "HeadT": null,
+              "NickE": null,
+              "NickT": null
+            },
+            "review_source": "C:\\Users\\Peter\\Desktop\\codex\\artifacts\\overwatch-red-blue-refresh\\queue\\data-reviewed\\prepare-125b996199a34b358f50cd61ecc9a33b\\imported\\dataset-3b4a9754cc194323aaac3beea344213f\\data.yaml",
+            "review_policy": "Exact-image orientation/content review; color/annotation checks still required.",
+            "split_overrides": []
+          },
+          {
+            "id": "tnteon-overwatch-v2",
+            "name": "TNTeon Overwatch v2",
+            "data": "C:\\Users\\Peter\\Desktop\\models\\overwatch-recent-only-v1\\dataset\\data.yaml",
+            "images": {
+              "val": 346,
+              "train": 138
+            },
+            "classes": [
+              "ally",
+              "enemy"
+            ],
+            "source_classes": [
+              "enemy",
+              "friend"
+            ],
+            "provenance": [
+              {
+                "workspace": "tnteon",
+                "project": "overwatch-s4otv",
+                "version": 2,
+                "url": "https://universe.roboflow.com/tnteon/overwatch-s4otv/dataset/2",
+                "license": "CC BY 4.0"
+              }
+            ],
+            "imported_from": "C:\\Users\\Peter\\Downloads\\Overwatch.v2i.yolov8-obb.zip",
+            "archive_sha256": "1211286a0fd54bfd659807a092e5d4adf80dc63b206f2528c907b9756243f561",
+            "raw_images": 742,
+            "reviewed_images": 484,
+            "class_map": {
+              "enemy": "enemy",
+              "friend": "ally"
+            },
+            "review_source": "C:\\Users\\Peter\\Desktop\\codex\\artifacts\\overwatch-red-blue-refresh\\queue\\data-reviewed\\prepare-125b996199a34b358f50cd61ecc9a33b\\imported\\dataset-ac0c78bd63634082a815ca12a6608f10\\data.yaml",
+            "review_policy": "Public sample colors reviewed. ZIP labels require automated checks; full annotation accuracy is not certified.",
+            "split_overrides": [
+              {
+                "pattern": "2024-01-12-20-41-00",
+                "split": "train"
+              },
+              {
+                "pattern": "2024-01-12-16-14-48",
+                "split": "val"
+              }
+            ]
+          },
+          {
+            "id": "overwatch-bot-v5",
+            "name": "Overwatch Bot v5",
+            "data": "C:\\Users\\Peter\\Desktop\\models\\overwatch-recent-only-v1\\dataset\\data.yaml",
+            "images": {
+              "train": 65
+            },
+            "classes": [
+              "ally",
+              "enemy"
+            ],
+            "source_classes": [
+              "dead-friendly",
+              "Enemy",
+              "enemy-behind-object",
+              "enemy-shield",
+              "enemy-trap",
+              "fade",
+              "fade-not-ready",
+              "fade-ready",
+              "Friendly",
+              "friendly-behind-object",
+              "friendly-low-health",
+              "health",
+              "health-pack",
+              "health-pack-not-ready",
+              "health-pack-ready",
+              "obj-locked",
+              "obj-unlocked",
+              "objective",
+              "orb",
+              "orb-not-ready",
+              "orb-ready",
+              "piss",
+              "piss-full",
+              "piss-low",
+              "respawning",
+              "score",
+              "ult-notready",
+              "ult-ready",
+              "ultimate"
+            ],
+            "provenance": [
+              {
+                "workspace": "overwatch2-xbudr",
+                "project": "overwatch-bot",
+                "version": 5,
+                "url": "https://universe.roboflow.com/overwatch2-xbudr/overwatch-bot/dataset/5",
+                "license": "CC BY 4.0"
+              }
+            ],
+            "imported_from": "C:\\Users\\Peter\\Downloads\\overwatch bot.v5i.yolov8-obb.zip",
+            "archive_sha256": "f5d126fabdaea4d1634b2fd7d341dcb945088a05d6ddc5d4b3f371b3cbf63a09",
+            "raw_images": 533,
+            "reviewed_images": 65,
+            "class_map": {
+              "dead-friendly": null,
+              "Enemy": "enemy",
+              "enemy-behind-object": null,
+              "enemy-shield": null,
+              "enemy-trap": null,
+              "fade": null,
+              "fade-not-ready": null,
+              "fade-ready": null,
+              "Friendly": "ally",
+              "friendly-behind-object": null,
+              "friendly-low-health": null,
+              "health": null,
+              "health-pack": null,
+              "health-pack-not-ready": null,
+              "health-pack-ready": null,
+              "obj-locked": null,
+              "obj-unlocked": null,
+              "objective": null,
+              "orb": null,
+              "orb-not-ready": null,
+              "orb-ready": null,
+              "piss": null,
+              "piss-full": null,
+              "piss-low": null,
+              "respawning": null,
+              "score": null,
+              "ult-notready": null,
+              "ult-ready": null,
+              "ultimate": null
+            },
+            "review_source": "C:\\Users\\Peter\\Desktop\\codex\\artifacts\\overwatch-red-blue-refresh\\queue\\data-reviewed\\prepare-125b996199a34b358f50cd61ecc9a33b\\imported\\dataset-0f694fd277de465a8e378706fd3343af\\data.yaml",
+            "review_policy": "ZIP samples verify Enemy/Friendly full-body geometry. friendly-low-health labels critical icons/healthbars and is ignored as UI. Exclude frames with corpse or uncertain occlusion labels. Sample review and color filtering do not certify all annotations.",
+            "split_overrides": [
+              {
+                "pattern": ".*",
+                "split": "train"
+              }
+            ]
+          }
+        ],
+        "role": "added"
+      }
+    ],
+    "inventory_sha256": "61940b0175af27fc9186ab0128204e117a139c9c30c4424665b93263726f552e",
+    "duplicates_removed": 0,
+    "overlap_removed": 0,
+    "exposure_sha256": "61940b0175af27fc9186ab0128204e117a139c9c30c4424665b93263726f552e"
+  },
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "augmentation_settings": {
+    "hsv_h": 0.0,
+    "hsv_s": 0.2,
+    "hsv_v": 0.2,
+    "bgr": 0.0,
+    "degrees": 0.0,
+    "translate": 0.1,
+    "scale": 0.5,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "flipud": 0.0,
+    "fliplr": 0.5,
+    "mosaic": 0.0,
+    "close_mosaic": 10,
+    "mixup": 0.0,
+    "cutmix": 0.0,
+    "copy_paste": 0.0,
+    "copy_paste_mode": "flip"
+  },
+  "output_shape": [
+    1,
+    6,
+    8400
+  ],
+  "torch": "2.7.1+cu128",
+  "ultralytics": "8.3.221",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "metrics": {
+    "metrics/precision(B)": 0.3113396076870199,
+    "metrics/recall(B)": 0.41333333333333333,
+    "metrics/mAP50(B)": 0.2600325132813436,
+    "metrics/mAP50-95(B)": 0.09003722209640405,
+    "fitness": 0.09003722209640405
+  },
+  "model_sha256": "019808567a51b18d79423f513cb0a4bfbc7f8079202186bd09cef3423661595d",
+  "checkpoint_hashes": {
+    "best.pt": "7dea495735ec79357d5470b6c183133ccbd84efed37b13b98f67dcac0299c4fe",
+    "last.pt": "f347c7357a108355c73aad052ba188120d40db356ff8ad2f2e184073d18b7383"
+  }
+}

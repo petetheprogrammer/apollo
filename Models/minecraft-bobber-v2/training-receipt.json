@@ -1,0 +1,125 @@
+{
+  "dataset": "C:\\Users\\Peter\\Desktop\\codex\\artifacts\\minecraft-bobber-v2\\dataset\\data.yaml",
+  "classes": [
+    "bobber"
+  ],
+  "target_classes": [
+    "bobber"
+  ],
+  "images": {
+    "train": 116,
+    "val": 35,
+    "test": 31
+  },
+  "dataset_sources": [
+    {
+      "name": "Minecraft.v1i.yolov8-obb.zip",
+      "sha256": "6a23fc0739de88935c3c1cef1177e562470508676e6a1baac2cddf0d135311d7",
+      "classes": [
+        "bobber"
+      ]
+    }
+  ],
+  "dataset_url": "",
+  "epochs": 100,
+  "input_size": 640,
+  "batch": 16,
+  "seed": 0,
+  "mosaic": 0.0,
+  "preprocessing": "letterbox",
+  "patience": 20,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "initial_weights": "C:\\Users\\Peter\\Desktop\\codex\\yolo11n.pt",
+  "initial_weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "model_name": "minecraft-bobber",
+  "workers": 2,
+  "reset_classifier": false,
+  "preserve_team_colors": true,
+  "color_augmentation_overrides": {
+    "hsv_h": 0.0,
+    "hsv_s": 0.2,
+    "hsv_v": 0.2,
+    "bgr": 0.0
+  },
+  "model_data": {
+    "schema": "apollo.model-data/1",
+    "version": 1,
+    "parent": null,
+    "ancestors": [],
+    "sources": [
+      {
+        "data": "C:\\Users\\Peter\\Desktop\\codex\\artifacts\\minecraft-bobber-v2\\dataset\\data.yaml",
+        "name": "dataset",
+        "classes": [
+          "bobber"
+        ],
+        "source_classes": [
+          "bobber"
+        ],
+        "images": {
+          "train": 116,
+          "val": 35,
+          "test": 31
+        },
+        "provenance": [
+          {
+            "name": "Minecraft.v1i.yolov8-obb.zip",
+            "sha256": "6a23fc0739de88935c3c1cef1177e562470508676e6a1baac2cddf0d135311d7",
+            "classes": [
+              "bobber"
+            ]
+          }
+        ],
+        "imported_from": "",
+        "components": []
+      }
+    ],
+    "inventory_sha256": "0bd3408801eb2f5d2cba68ba9e376385e5ae03cd425285306c83a34c6ce56ef0",
+    "duplicates_removed": 0,
+    "overlap_removed": 0,
+    "exposure_sha256": "0bd3408801eb2f5d2cba68ba9e376385e5ae03cd425285306c83a34c6ce56ef0"
+  },
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "augmentation_settings": {
+    "hsv_h": 0.0,
+    "hsv_s": 0.2,
+    "hsv_v": 0.2,
+    "bgr": 0.0,
+    "degrees": 0.0,
+    "translate": 0.1,
+    "scale": 0.5,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "flipud": 0.0,
+    "fliplr": 0.5,
+    "mosaic": 0.0,
+    "close_mosaic": 10,
+    "mixup": 0.0,
+    "cutmix": 0.0,
+    "copy_paste": 0.0,
+    "copy_paste_mode": "flip"
+  },
+  "output_shape": [
+    1,
+    5,
+    8400
+  ],
+  "torch": "2.7.1+cu128",
+  "ultralytics": "8.3.221",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "metrics": {
+    "metrics/precision(B)": 0.9086359036627748,
+    "metrics/recall(B)": 0.9625754222353782,
+    "metrics/mAP50(B)": 0.9473517614260953,
+    "metrics/mAP50-95(B)": 0.48447146606180186,
+    "fitness": 0.48447146606180186
+  },
+  "model_sha256": "bb33c17926dff4a07590d63bd8b024b0d638ae7327386cabacf6ea0ab1b07613",
+  "checkpoint_hashes": {
+    "best.pt": "a2f0cc2748c27ef716cbf2edd10f1fb8ecdfae26b5eb56cefc6831a0fb63e667",
+    "last.pt": "9d5f54365423c1320132ad69365182dd539240e1798a27b56107722247297057"
+  }
+}

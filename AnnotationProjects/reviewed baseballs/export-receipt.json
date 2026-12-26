@@ -1,0 +1,2872 @@
+{
+  "schema": "apollo.annotation-export/1",
+  "created": "2026-09-22T15:02:08.132113+00:00",
+  "counts": {
+    "train": 60,
+    "valid": 0,
+    "test": 0
+  },
+  "duplicate_frames_removed": 0,
+  "standalone_training_ready": false,
+  "classes": [
+    "enemy"
+  ],
+  "excluded_unreviewed": 1140,
+  "preprocessing": "letterbox",
+  "frames": [
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000001618",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 1618,
+      "time_seconds": 26.993633333333335,
+      "pixels_sha256": "aa47d91c1fccdffc8434be0616702dc26b00cc54691b7dda383fea43171d494a",
+      "review": {
+        "boxes": [
+          [
+            904.5970458984375,
+            337.30657958984375,
+            917.7696533203125,
+            349.7314453125
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:35:50.488934+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:46:44.426Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.62109375
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000001633",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 1633,
+      "time_seconds": 27.243883333333333,
+      "pixels_sha256": "aead5f466a9abcf438f60192bf42bcd213769b21b177fe5badaf6f96c3e2052c",
+      "review": {
+        "boxes": [
+          [
+            978.9999999999998,
+            378.99999999999994,
+            1006,
+            414.99999999999994
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:35:50.850553+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:46:49.807Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [],
+        "seconds": 0.3600000000005821,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000001648",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 1648,
+      "time_seconds": 27.494133333333334,
+      "pixels_sha256": "b19bdffd934a9c0eeb6f30a9a9a8f5a388bd1b140af5dea2c9095a4e1e262b4a",
+      "review": {
+        "boxes": [
+          [
+            1129.3104248046875,
+            589.0269775390625,
+            1198.7139892578125,
+            657.8987426757812
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:35:51.227138+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:46:53.459Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.5703125
+        ],
+        "seconds": 0.3600000000005821,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000002278",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 2278,
+      "time_seconds": 38.00463333333333,
+      "pixels_sha256": "a9974ad2f2cd0b8a7e186e56a296a9d279e228f525be0e5b6668d054299ed372",
+      "review": {
+        "boxes": [
+          [
+            874.3494873046875,
+            347.03839111328125,
+            887.3635864257812,
+            359.8888854980469
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:36:06.704784+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:47:21.909Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.5234375
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000002293",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 2293,
+      "time_seconds": 38.25488333333333,
+      "pixels_sha256": "658172f3b91a4db5d70146bd2c8dcfa0497ae3b64f0b5ce0814377354d878389",
+      "review": {
+        "boxes": [
+          [
+            875.2015380859375,
+            414.7677917480469,
+            898.0401611328125,
+            437.5758056640625
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:36:07.066786+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:47:22.956Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.76171875
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000002997",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 2997,
+      "time_seconds": 49.99995,
+      "pixels_sha256": "9ada98f09b10ed51dfca7ab618f8fde3a5355e535de7e65388b2d9d2bf907204",
+      "review": {
+        "boxes": [
+          [
+            877.0401611328125,
+            338.8417053222656,
+            892.4077758789062,
+            353.3495178222656
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:36:24.325771+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:48:18.215Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.765625
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000003012",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 3012,
+      "time_seconds": 50.2502,
+      "pixels_sha256": "5ce24df7ebc0e7be540a4084b777441a9d9252e194b3ef3d0f8df876c9e938e7",
+      "review": {
+        "boxes": [
+          [
+            808.8386840820312,
+            416.00054931640625,
+            850.1094360351562,
+            456.0904235839844
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:36:24.693769+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:48:19.437Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.5
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000003701",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 3701,
+      "time_seconds": 61.745016666666665,
+      "pixels_sha256": "901faf200ba4291fc004d66d6bbdc8fd7f4147736cbd74680bf0df08270ade2a",
+      "review": {
+        "boxes": [
+          [
+            882.0385131835938,
+            352.7721252441406,
+            892.7452392578125,
+            363.5954284667969
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:36:41.675439+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:54:22.418Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.609375
+        ],
+        "seconds": 0.3600000000005821,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000003716",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 3716,
+      "time_seconds": 61.995266666666666,
+      "pixels_sha256": "30e5d58b1caa84d761558a10d4971c16244042170228045ad6f6f6fc09db8b26",
+      "review": {
+        "boxes": [
+          [
+            887.0247802734375,
+            411.4468688964844,
+            905.674560546875,
+            429.5603942871094
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:36:42.047440+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:54:23.606Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.80078125
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000004421",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 4421,
+      "time_seconds": 73.75701666666667,
+      "pixels_sha256": "2c2d9627de494e0152694f5c08a0d29cf7d67baca4129dbabce60c60db5c44ad",
+      "review": {
+        "boxes": [
+          [
+            881.2406616210938,
+            347.8185119628906,
+            890.8294677734375,
+            357.8637390136719
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:36:59.332302+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:54:54.918Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.3515625
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000004436",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 4436,
+      "time_seconds": 74.00726666666667,
+      "pixels_sha256": "9f42a5c7ede93ac5aa150f55b62b5924a3fd4689882a4da341dcc4e76fc56b1c",
+      "review": {
+        "boxes": [
+          [
+            879.814697265625,
+            343.73046875,
+            894.7203979492188,
+            358.252197265625
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:36:59.710302+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:54:56.016Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.7890625
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000004451",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 4451,
+      "time_seconds": 74.25751666666667,
+      "pixels_sha256": "ec88fe9619f8227591b77ba31d2757469fbb5fdf1e7cbb160d6e6ddf670c07a0",
+      "review": {
+        "boxes": [
+          [
+            835.8914184570312,
+            479.1694641113281,
+            874.0960083007812,
+            516.9568481445312
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:37:00.085814+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:54:57.227Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.8515625
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000005080",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 5080,
+      "time_seconds": 84.75133333333333,
+      "pixels_sha256": "e452b3a0d2abb60997eede5f6865c7a1639273d160e7f5ed25bdb2afd40e82fd",
+      "review": {
+        "boxes": [
+          [
+            882.0000000000001,
+            345.8,
+            889.2,
+            354.20000000000005
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:37:15.508655+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:55:10.546Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000005095",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 5095,
+      "time_seconds": 85.00158333333333,
+      "pixels_sha256": "081e2e2e38baf58fd6075cb2676c0259a4eae2d77d2abf184e52aa1187fe13f7",
+      "review": {
+        "boxes": [
+          [
+            892.0317993164062,
+            332.0227966308594,
+            908.4664306640625,
+            347.81427001953125
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:37:15.887655+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:55:11.610Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.2890625
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000005110",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 5110,
+      "time_seconds": 85.25183333333334,
+      "pixels_sha256": "dec6f16d65ecb6cb3f9213cb4691638166949f51026b47e346cb4c585bba48a4",
+      "review": {
+        "boxes": [
+          [
+            906.052001953125,
+            452.021728515625,
+            952.0488891601562,
+            496.2681884765625
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:37:16.263655+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:55:13.275Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.330078125
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000005724",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 5724,
+      "time_seconds": 95.4954,
+      "pixels_sha256": "bf98c4e4f3126f55f5e81d4c596aca530951b73a74e20206a44bdf531b9ad2be",
+      "review": {
+        "boxes": [
+          [
+            902.3510131835938,
+            304.30340576171875,
+            915.3321533203125,
+            316.87548828125
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:37:31.372016+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:55:32.757Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.376953125
+        ],
+        "seconds": 0.3600000000005821,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000005739",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 5739,
+      "time_seconds": 95.74565,
+      "pixels_sha256": "9ad9bcf008535a363afd95946fcb9e3cb8e626489dcdbb35174726c537fc74b5",
+      "review": {
+        "boxes": [
+          [
+            973.21826171875,
+            253.26698303222656,
+            995.7645263671875,
+            275.6970520019531
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:37:31.733658+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:55:36.077Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.8828125
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000006429",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 6429,
+      "time_seconds": 107.25715,
+      "pixels_sha256": "877457e92a06961b1927422ca217c997b1898917342340a9b57900b2a2eeafbd",
+      "review": {
+        "boxes": [
+          [
+            882.5060240963857,
+            326.766265060241,
+            901.8795180722893,
+            350.01445783132533
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:37:48.687058+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:56:09.942Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000006444",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 6444,
+      "time_seconds": 107.5074,
+      "pixels_sha256": "b6605ffbbbc244848b44a50f89ada29e4ff8a584defd6e3cf6061f0fe0017be1",
+      "review": {
+        "boxes": [
+          [
+            911.390869140625,
+            310.7308349609375,
+            928.6608276367188,
+            327.5660095214844
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:37:49.050833+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:56:11.180Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.75390625
+        ],
+        "seconds": 0.3600000000005821,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000006459",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 6459,
+      "time_seconds": 107.75765,
+      "pixels_sha256": "e836834445da6b63e0a176678f70934fa4df23dc42c45ed299c70140b7ff9f72",
+      "review": {
+        "boxes": [
+          [
+            1065.380615234375,
+            471.83648681640625,
+            1115.074951171875,
+            519.8124389648438
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:37:49.416215+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:56:12.258Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.88671875
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000006474",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 6474,
+      "time_seconds": 108.0079,
+      "pixels_sha256": "37a8f9857fd365d7679804caef4da2677d619847f5ac5c2c9670912a97b40171",
+      "review": {
+        "boxes": [
+          [
+            1173.260498046875,
+            620.5346069335938,
+            1246.2259521484375,
+            692.0753173828125
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:37:49.779232+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:56:14.286Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.33203125
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000007088",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 7088,
+      "time_seconds": 118.25146666666667,
+      "pixels_sha256": "0daf8931263224785d4a56860c60dff4f00792bc3ccda555250ec7fc50b88495",
+      "review": {
+        "boxes": [
+          [
+            874.470703125,
+            354.2668151855469,
+            895.5287475585938,
+            375.2820129394531
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:38:04.942872+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:56:28.742Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.87109375
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000007747",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 7747,
+      "time_seconds": 129.24578333333335,
+      "pixels_sha256": "4cec0711887c91eb979083f9e2094d9cb633187a4f375d9c667ca8d7ed26eb8b",
+      "review": {
+        "boxes": [
+          [
+            886.3807228915664,
+            319.01686746987957,
+            901.8795180722893,
+            350.01445783132533
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:38:21.259411+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:56:53.847Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000007762",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 7762,
+      "time_seconds": 129.49603333333334,
+      "pixels_sha256": "767714c1a65e868a4edda7024e24a80d46fbc7fd54326cf599f3a153caafdb2b",
+      "review": {
+        "boxes": [
+          [
+            922.9362182617188,
+            331.6197814941406,
+            943.90625,
+            352.7331237792969
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:38:21.635407+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:56:55.208Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.875
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000007777",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 7777,
+      "time_seconds": 129.74628333333334,
+      "pixels_sha256": "ad1d23973f5fb193fb43120d4d8c9f2ce13eba6b1b3f067e1133e50c694c202d",
+      "review": {
+        "boxes": [],
+        "edited": true,
+        "generated_at": "2026-09-22T14:38:21.999406+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:56:59.323Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [],
+        "seconds": 0.3600000000005821,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000008347",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 8347,
+      "time_seconds": 139.25578333333334,
+      "pixels_sha256": "8c668a568141dd17851f81df33e0db6d84501b79bf7b89592c38e6ed508c7fdd",
+      "review": {
+        "boxes": [
+          [
+            866.8143920898438,
+            351.449951171875,
+            879.269287109375,
+            363.4512939453125
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:38:36.115392+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:57:15.493Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.66015625
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000008362",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 8362,
+      "time_seconds": 139.50603333333333,
+      "pixels_sha256": "cfdd70f043fb17c75b2a466d3ad94a3f62d018d563d252fc4e2d43e5d76199cb",
+      "review": {
+        "boxes": [
+          [
+            839.9119262695312,
+            422.3796691894531,
+            865.4868774414062,
+            444.6190490722656
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:38:36.480447+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:57:16.045Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.271484375
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000008976",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 8976,
+      "time_seconds": 149.74960000000002,
+      "pixels_sha256": "405e0380c1d91422323ca0d1c1776a51a1722957b5bab6fa18e3423a5338be41",
+      "review": {
+        "boxes": [
+          [
+            884.0944213867188,
+            359.9115905761719,
+            899.15625,
+            374.3673400878906
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:38:51.626173+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:57:28.480Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.8125
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000008991",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 8991,
+      "time_seconds": 149.99985,
+      "pixels_sha256": "bec446a247b12fd9426d0864d2a964411570ff93dfeeec6fe6af3a338f9a19b4",
+      "review": {
+        "boxes": [
+          [
+            866.0665283203125,
+            555.8541259765625,
+            902.6610717773438,
+            591.1735229492188
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:38:52.002171+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:57:29.601Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.90234375
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000009665",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 9665,
+      "time_seconds": 161.24441666666667,
+      "pixels_sha256": "f2051f190fae6c9ef89086c87881f41a50abf56d6393e09cc75d174273befad8",
+      "review": {
+        "boxes": [
+          [
+            882.169921875,
+            349.3601989746094,
+            891.4744262695312,
+            358.7712707519531
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:39:08.563060+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:57:42.934Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.546875
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000009680",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 9680,
+      "time_seconds": 161.49466666666666,
+      "pixels_sha256": "3ad1dbc41e6913f96fdca2ef3f025cb813cefb3bc31232de34488232b082a854",
+      "review": {
+        "boxes": [
+          [
+            896.4259643554688,
+            364.0895080566406,
+            912.078369140625,
+            378.7087707519531
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:39:08.941060+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:57:44.178Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.7734375
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000009695",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 9695,
+      "time_seconds": 161.74491666666668,
+      "pixels_sha256": "072e724203eef6306b7d7173fe8a522eab4813a1a3abeb7812667f67d532b1b2",
+      "review": {
+        "boxes": [
+          [
+            983.146484375,
+            573.1117553710938,
+            1032.2158203125,
+            620.6614990234375
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:39:09.303060+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:57:45.148Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.76171875
+        ],
+        "seconds": 0.3600000000005821,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000009710",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 9710,
+      "time_seconds": 161.99516666666668,
+      "pixels_sha256": "52069a5d4c91e8043ea616083841f89674470b7b96a7d83aba270fff6e6a5efb",
+      "review": {
+        "boxes": [
+          [
+            1671.8162841796875,
+            0,
+            1747.5185546875,
+            32.22877502441406
+          ],
+          [
+            1047.8260498046875,
+            744.7421875,
+            1120.8707275390625,
+            816.475830078125
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:39:09.667063+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:57:47.019Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.365234375,
+          0.6796875
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000010325",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 10325,
+      "time_seconds": 172.25541666666666,
+      "pixels_sha256": "2d8a3b6adcbb18c15a90476094bb17eb31cc577a12b82fe1c4d88c1f2ddb7c35",
+      "review": {
+        "boxes": [
+          [
+            882.4319030060822,
+            349.76323329902544,
+            893.9046369424501,
+            360.1929914229962
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:39:24.842677+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:58:08.206Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [],
+        "seconds": 0.3600000000005821,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000010340",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 10340,
+      "time_seconds": 172.50566666666666,
+      "pixels_sha256": "001d05ca8211e8219846efae087cea8872cffe5c141d2770af345697852f4531",
+      "review": {
+        "boxes": [
+          [
+            859.4869384765625,
+            320.2938537597656,
+            873.4437255859375,
+            334.469482421875
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:39:25.208677+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:58:11.572Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.326171875
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000010355",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 10355,
+      "time_seconds": 172.75591666666668,
+      "pixels_sha256": "e54a0ee7e7dd7884ece4a0ccff88c162c21056ab21079b8dff9dd2153bac1e9c",
+      "review": {
+        "boxes": [
+          [
+            801.9420166015625,
+            309.0021667480469,
+            836.2969970703125,
+            342.8975830078125
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:39:25.586713+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:58:12.589Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.91796875
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000010370",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 10370,
+      "time_seconds": 173.00616666666667,
+      "pixels_sha256": "0fe9df3adf6da74925f14d8c6420e317a79aeb13026cdc6ae2c1939fc6778c50",
+      "review": {
+        "boxes": [
+          [
+            706.65478515625,
+            346.6397705078125,
+            778.983642578125,
+            419.36639404296875
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:39:25.950717+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:58:13.543Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.455078125
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000010954",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 10954,
+      "time_seconds": 182.74923333333334,
+      "pixels_sha256": "ec18763ef698c84806c1ac19d8403f120cff7a9b3b03388bb385706085b88055",
+      "review": {
+        "boxes": [
+          [
+            886.6926687219766,
+            340.1989674838084,
+            896.1084225838946,
+            351.7875876215537
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:39:40.368169+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:58:31.603Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000010969",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 10969,
+      "time_seconds": 182.99948333333333,
+      "pixels_sha256": "ce2e48c25bed07b031133f73f19730bb668033dfa1bc3aaeffb385102a10dfd4",
+      "review": {
+        "boxes": [
+          [
+            906.858642578125,
+            338.61871337890625,
+            923.91259765625,
+            355.2668762207031
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:39:40.734213+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:58:33.725Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.84765625
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000010984",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 10984,
+      "time_seconds": 183.24973333333332,
+      "pixels_sha256": "53beeee71f3a389f60c9a9d1cd870600419f4accedfa68cd7116e9d30531c135",
+      "review": {
+        "boxes": [
+          [
+            987.00634765625,
+            560.1218872070312,
+            1046.55126953125,
+            618.2650146484375
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:39:41.106222+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:58:34.870Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.9140625
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000011568",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 11568,
+      "time_seconds": 192.99280000000002,
+      "pixels_sha256": "114fcdb5ccf1c5d5f42f8086c7bffce23a2f2535bdd8baf07e8ac5e8f5dae5c6",
+      "review": {
+        "boxes": [
+          [
+            879.9447144143558,
+            344.9505943297654,
+            894.2126235279478,
+            357.7166182735056
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:39:55.519396+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:58:58.769Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000011583",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 11583,
+      "time_seconds": 193.24305,
+      "pixels_sha256": "d385df781eb5a73566c67c969959fcba7550fd1b9c4a9da7959cf197f7055b1a",
+      "review": {
+        "boxes": [
+          [
+            893.5967407226562,
+            350.23992919921875,
+            911.2665405273438,
+            367.2567138671875
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:39:55.884485+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:59:02.217Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.8515625
+        ],
+        "seconds": 0.3600000000005821,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000011598",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 11598,
+      "time_seconds": 193.4933,
+      "pixels_sha256": "ceffa1844db6249320f306556a10637ada1d7a09cc02214be41e1b34e1360129",
+      "review": {
+        "boxes": [
+          [
+            1011.9454345703125,
+            623.712646484375,
+            1102.246337890625,
+            711.556884765625
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:39:56.249484+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:59:03.482Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.94140625
+        ],
+        "seconds": 0.3600000000005821,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000012213",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 12213,
+      "time_seconds": 203.75355,
+      "pixels_sha256": "4ba88f6122f3c78373eda83a3b99d5970e83245f50ddb72b8dad6682432a0630",
+      "review": {
+        "boxes": [
+          [
+            880.9375606373059,
+            339.25120043694034,
+            900.4019924385851,
+            356.55291759363297
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:40:11.393300+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:59:18.298Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [],
+        "seconds": 0.35899999999674037,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000012228",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 12228,
+      "time_seconds": 204.0038,
+      "pixels_sha256": "924e27b4157450b88834bcd05b3aad6b11e4db4fd1e17fb9dfdc15ff07dc1633",
+      "review": {
+        "boxes": [
+          [
+            887.5114135742188,
+            360.18304443359375,
+            908.651611328125,
+            379.8406982421875
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:40:11.765300+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:59:20.537Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.86328125
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000012902",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 12902,
+      "time_seconds": 215.24836666666667,
+      "pixels_sha256": "5e6d3b9702825066aadac470bbae8dddb2ebbf6addd503e83a0ac912addc4570",
+      "review": {
+        "boxes": [
+          [
+            874.0537200241293,
+            347.0178419439073,
+            883.785935924769,
+            362.1568444560133
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:40:28.356543+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:59:40.814Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000012917",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 12917,
+      "time_seconds": 215.49861666666666,
+      "pixels_sha256": "43ba54a70bbef5cb8be719e61477bb12f8609857a609d24d694d7901bf381a8e",
+      "review": {
+        "boxes": [
+          [
+            846.0677490234375,
+            380.76385498046875,
+            865.2435913085938,
+            398.75177001953125
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:40:28.727107+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T14:59:41.919Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.86328125
+        ],
+        "seconds": 0.3600000000005821,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000013561",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 13561,
+      "time_seconds": 226.24268333333333,
+      "pixels_sha256": "43444613ed8c07d501612e48232047f734bc838ef9c36cbfcde7d3cee49398a1",
+      "review": {
+        "boxes": [
+          [
+            886.5681762695312,
+            341.2260437011719,
+            900.2030029296875,
+            354.1127014160156
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:40:44.572625+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T15:00:02.358Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.55859375
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000013576",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 13576,
+      "time_seconds": 226.49293333333333,
+      "pixels_sha256": "c0fdc95d06e1e3fc72374817834e6a8dd03a316e09794d6790ebaebf0a2efcd0",
+      "review": {
+        "boxes": [
+          [
+            885.2565818830878,
+            399.5932619366354,
+            915.1539491298528,
+            436.9649709950914
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:40:44.942630+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T15:00:06.558Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000014161",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 14161,
+      "time_seconds": 236.25268333333335,
+      "pixels_sha256": "655322777e38d349550039871ba1792e93a8b6d1df055264f51235b60939b22f",
+      "review": {
+        "boxes": [
+          [
+            921.9497680664062,
+            410.5298156738281,
+            957.7823486328125,
+            446.7735900878906
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:40:59.247204+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T15:00:25.551Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.26171875
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000014820",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 14820,
+      "time_seconds": 247.247,
+      "pixels_sha256": "04052ddb6ec36204e6bf5b495d7597dbee5d9ebf55542ac056be38f2728fd452",
+      "review": {
+        "boxes": [
+          [
+            882.3762878274067,
+            348.4611478219288,
+            892.2845580451789,
+            357.32644222730397
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:41:15.551575+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T15:00:44.350Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [],
+        "seconds": 0.3600000000005821,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000014835",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 14835,
+      "time_seconds": 247.49725,
+      "pixels_sha256": "9558b0f810e67b6049a68e93074b3e84e76453c3de322d18564325a8017d55e5",
+      "review": {
+        "boxes": [
+          [
+            872.1661376953125,
+            336.9585266113281,
+            886.7660522460938,
+            351.0536804199219
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:41:15.916577+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T15:00:46.720Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.291015625
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000014850",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 14850,
+      "time_seconds": 247.7475,
+      "pixels_sha256": "031e2049b54575502fde13083eebacde8c166d4b7fe1d062ae58e0663e102ce8",
+      "review": {
+        "boxes": [
+          [
+            812.5108032226562,
+            408.4864807128906,
+            845.4888916015625,
+            441.1618347167969
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:41:16.282574+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T15:00:48.001Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.7734375
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000015554",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 15554,
+      "time_seconds": 259.4925666666667,
+      "pixels_sha256": "ce912ffc2ffe3815d45e4f3298b834d69ae22c891f05157b90bb2c0ea9c5eeaf",
+      "review": {
+        "boxes": [
+          [
+            874.7038026760927,
+            341.97208903614097,
+            885.655048706262,
+            353.4448229725088
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:41:33.742616+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T15:01:04.012Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000015569",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 15569,
+      "time_seconds": 259.74281666666667,
+      "pixels_sha256": "5b25b961d535d2775a84845a8bd514c06d9e9b02065253cca23d024c8248df9a",
+      "review": {
+        "boxes": [
+          [
+            866.5655517578125,
+            377.11669921875,
+            889.8068237304688,
+            399.410888671875
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:41:34.112618+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T15:01:07.937Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.8671875
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000016274",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 16274,
+      "time_seconds": 271.5045666666667,
+      "pixels_sha256": "ed38bca9548430315a2dd81987bc3c6b4c01cc41aa5e26463f9db046d205aefa",
+      "review": {
+        "boxes": [
+          [
+            844.3678588867188,
+            314.5030212402344,
+            857.741455078125,
+            327.0805358886719
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:41:51.529910+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T15:01:22.431Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.294921875
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000016289",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 16289,
+      "time_seconds": 271.75481666666667,
+      "pixels_sha256": "6a839fddd3292c840d7f5c6e6a4d906207213a18fa57e03fc9cb817ed8f7f58b",
+      "review": {
+        "boxes": [
+          [
+            731.0604248046875,
+            324.524169921875,
+            754.844482421875,
+            347.1419372558594
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:41:51.896909+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T15:01:23.401Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.87109375
+        ],
+        "seconds": 0.35899999999674037,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000016933",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 16933,
+      "time_seconds": 282.4988833333333,
+      "pixels_sha256": "f48f7135b31e34cb60b3dfd985ce80945323938df55d61816eb9292d90b57ee9",
+      "review": {
+        "boxes": [
+          [
+            882.2734985351562,
+            348.9356689453125,
+            891.5267333984375,
+            358.6220703125
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:42:07.866095+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T15:01:33.010Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.51171875
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000016948",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 16948,
+      "time_seconds": 282.74913333333336,
+      "pixels_sha256": "24c540e6d6adba1ce5670b9e31b24173bc669851176659501fbcd4b26e616a12",
+      "review": {
+        "boxes": [
+          [
+            889.5546875,
+            358.31927490234375,
+            904.5181884765625,
+            372.1056213378906
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:42:08.235095+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T15:01:34.073Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.7734375
+        ],
+        "seconds": 0.35900000000037835,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000016963",
+      "split": "train",
+      "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+      "video_sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+      "source_frame": 16963,
+      "time_seconds": 282.99938333333336,
+      "pixels_sha256": "489f4c1961f7da49e56f0bf5e06478beb158c401a09780f42c0a4cfc92939c27",
+      "review": {
+        "boxes": [
+          [
+            902.93115234375,
+            534.2349243164062,
+            938.0032958984375,
+            569.082763671875
+          ]
+        ],
+        "edited": true,
+        "generated_at": "2026-09-22T14:42:08.606095+00:00",
+        "ignore_region": [
+          0,
+          0,
+          0.18058733791,
+          1
+        ],
+        "ignore_top_right": true,
+        "ignored_boxes": 0,
+        "model": {
+          "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+          "dtype": "torch.bfloat16",
+          "gpu": "NVIDIA GeForce RTX 3070",
+          "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+          "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+          "torch": "2.7.1+cu128",
+          "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+        },
+        "prompt": "white baseball",
+        "review": "approved",
+        "reviewed_at": "2026-09-22T15:01:34.896Z",
+        "run_id": "9d0d4e47761f496987051f5b11402769",
+        "scores": [
+          0.8125
+        ],
+        "seconds": 0.375,
+        "signature": "cf3906f366ac974b644f4f343b734447a23a146d2ca9bba0c30021a1e9ab1751",
+        "threshold": 0.25
+      }
+    }
+  ]
+}

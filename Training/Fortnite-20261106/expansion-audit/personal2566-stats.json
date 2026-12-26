@@ -1,0 +1,28 @@
+{
+  "archive": "C:\\Users\\proxs\\Downloads\\Fortnite.v1-v1.yolov8.zip",
+  "sha256": "3f56d139140ed6901fd7d286e96cda6f859ddaa460444bea1c729dbad9a5f2e5",
+  "source": {
+    "workspace": "personal-ai-projects",
+    "project": "fortnite-xbw2i",
+    "version": 1,
+    "license": "CC BY 4.0",
+    "url": "https://universe.roboflow.com/personal-ai-projects/fortnite-xbw2i/dataset/1"
+  },
+  "classes": [
+    "Player"
+  ],
+  "images": 2566,
+  "class_boxes": {
+    "0": 1426
+  },
+  "negative_images": 1497,
+  "invalid_images": 0,
+  "unique_base_names": 2566,
+  "unique_pixel_hashes": 2566,
+  "prefixes": [
+    [
+      "screenshot",
+      2566
+    ]
+  ]
+}

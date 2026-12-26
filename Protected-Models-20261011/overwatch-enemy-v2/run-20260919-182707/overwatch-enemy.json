@@ -1,0 +1,28 @@
+{
+  "schema": "apollo.aim-model/1",
+  "model": "overwatch-enemy.onnx",
+  "sha256": "ad96126b47896a28893848ecb74d5d451cdd31527b389d087ff9c80192c1423b",
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "input_size": 640,
+  "classes": [
+    "enemy_nameplate",
+    "enemy"
+  ],
+  "preprocessing": "letterbox",
+  "target_classes": [
+    "enemy"
+  ],
+  "dataset_url": "https://universe.roboflow.com/flow-hvtm7/overwatch-2-uhji2/dataset/3",
+  "dataset_sources": [
+    {
+      "workspace": "flow-hvtm7",
+      "project": "overwatch-2-uhji2",
+      "version": 3,
+      "license": "CC BY 4.0",
+      "url": "https://universe.roboflow.com/flow-hvtm7/overwatch-2-uhji2/dataset/3"
+    }
+  ],
+  "training_receipt": "training-receipt.json",
+  "model_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "state": "complete",
+  "pid": 19784,
+  "epochs": 100,
+  "started_unix": 1790065402.678786,
+  "elapsed_seconds": 2418.3924021720886,
+  "model": "C:\\Users\\Peter\\Desktop\\models\\mlb-ball-v1\\run-20260922-042322\\mlb-ball.onnx",
+  "manifest": "C:\\Users\\Peter\\Desktop\\models\\mlb-ball-v1\\run-20260922-042322\\mlb-ball.json",
+  "metrics": {
+    "metrics/precision(B)": 0.9998249148660723,
+    "metrics/recall(B)": 0.5,
+    "metrics/mAP50(B)": 0.4975,
+    "metrics/mAP50-95(B)": 0.44618934633971163,
+    "fitness": 0.44618934633971163
+  }
+}

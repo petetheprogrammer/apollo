@@ -1,0 +1,70 @@
+{
+  "schema": "apollo.team-model-comparison/2",
+  "images": 201,
+  "confidence": 0.29,
+  "nms_iou": 0.45,
+  "match_iou": 0.5,
+  "dataset": "C:\\Users\\Peter\\AppData\\Local\\ApolloProject\\Apollo\\datasets\\combined-54040cd6203a44c38b07170f9cbd4a85\\data.yaml",
+  "dataset_classes": [
+    "ally",
+    "enemy"
+  ],
+  "preprocessing": "Explicit INTER_LINEAR stretch to each verified model input size before prediction; normalized labels mapped to that canvas.",
+  "matching": "Confidence-ordered one-to-one IoU matching; duplicate enemy predictions are false positives, never extra unique hits.",
+  "protection": "Exact bytes, decoded pixels and Roboflow frame identity checked against both models' verified train/validation exposure; test duplicates excluded.",
+  "audit": {
+    "source_images": 201,
+    "eligible_images": 201,
+    "exclusions": [],
+    "duplicate_labels": []
+  },
+  "results": {
+    "previous": {
+      "checkpoint": "C:\\Users\\Peter\\Desktop\\models\\overwatch-teams-v3\\run-20260920-095707\\training\\weights\\best.pt",
+      "sha256": "21cccba0fdeed1be39aebb915ef55e252f91ed01328696a9d8056e1564da893e",
+      "classes": [
+        "ally",
+        "enemy"
+      ],
+      "preprocessing": "stretch",
+      "input_size": 640,
+      "enemy_predictions": 171,
+      "ally_predictions": 125,
+      "matched_enemy": 158,
+      "matched_ally": 0,
+      "unmatched": 13,
+      "duplicate_predictions": 0,
+      "unique_enemies_found": 158,
+      "unique_allies_called_enemy": 0,
+      "false_positive_enemy_predictions": 13,
+      "total_enemies": 179,
+      "total_allies": 117,
+      "enemy_recall_at_iou_50": 0.88268156424581,
+      "ally_false_target_rate": 0.0
+    },
+    "new": {
+      "checkpoint": "C:\\Users\\Peter\\Desktop\\models\\overwatch-red-blue-v4\\run-20260921-121253\\training\\weights\\best.pt",
+      "sha256": "470f40170e6f109aa4e01656f09c9e9565481c0c9d3f7c49029885ce8640edea",
+      "classes": [
+        "ally",
+        "enemy"
+      ],
+      "preprocessing": "stretch",
+      "input_size": 640,
+      "enemy_predictions": 178,
+      "ally_predictions": 125,
+      "matched_enemy": 158,
+      "matched_ally": 2,
+      "unmatched": 18,
+      "duplicate_predictions": 0,
+      "unique_enemies_found": 158,
+      "unique_allies_called_enemy": 2,
+      "false_positive_enemy_predictions": 20,
+      "total_enemies": 179,
+      "total_allies": 117,
+      "enemy_recall_at_iou_50": 0.88268156424581,
+      "ally_false_target_rate": 0.017094017094017096
+    }
+  },
+  "limitations": "Raw detector predictions only; no color filter, tracking, Apollo settings, or Titan output. Excludes malformed examples separately. Unknown annotation mistakes and related video frames can remain; this is not a gameplay accuracy guarantee."
+}

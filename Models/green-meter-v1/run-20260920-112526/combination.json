@@ -1,0 +1,54 @@
+{
+  "schema": "apollo.dataset-combination/1",
+  "data": "C:\\Users\\Peter\\AppData\\Local\\ApolloProject\\Apollo\\datasets\\combined-37df80f70eb543ffb8b1ba7077c18070\\data.yaml",
+  "parent": {},
+  "sources": [
+    {
+      "data": "C:\\Users\\Peter\\Desktop\\codex\\artifacts\\meter-model-addition\\clip-separated\\data.yaml",
+      "name": "Green Meter v1 (clip-separated, background crops)",
+      "classes": [
+        "meter"
+      ],
+      "source_classes": [
+        "meter"
+      ],
+      "images": {
+        "train": 177,
+        "val": 53,
+        "test": 52
+      },
+      "provenance": [
+        {
+          "workspace": "peter-nguyen",
+          "project": "vision-ngrbq-3ynmn",
+          "version": 1,
+          "license": "CC BY 4.0",
+          "url": "https://universe.roboflow.com/peter-nguyen/vision-ngrbq-3ynmn/dataset/1"
+        }
+      ],
+      "imported_from": "",
+      "components": [],
+      "role": "added"
+    }
+  ],
+  "classes": [
+    "meter"
+  ],
+  "images": {
+    "train": 177,
+    "val": 53,
+    "test": 52
+  },
+  "duplicates_removed": 0,
+  "overlap_removed": 0,
+  "inventory_sha256": "ba7dd0332795b1434906df6b8b198509fa62f626f4916f878157f514417caa3e",
+  "excluded": [],
+  "prior_exposure_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "input_images": 282,
+  "new_classes": [],
+  "class_maps": [
+    {
+      "meter": 0
+    }
+  ]
+}

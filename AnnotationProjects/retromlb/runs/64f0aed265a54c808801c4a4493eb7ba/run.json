@@ -1,0 +1,30 @@
+{
+  "run_id": "64f0aed265a54c808801c4a4493eb7ba",
+  "state": "cancelled",
+  "started": "2026-09-22T22:19:04.740915+00:00",
+  "prompt": "white baseball",
+  "threshold": 0.27,
+  "include_skipped": false,
+  "ignore_top_right": true,
+  "ignore_region": [
+    0.0,
+    0.0,
+    0.328878012048,
+    1.0
+  ],
+  "speed": 100.0,
+  "model": {
+    "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+    "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+    "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774",
+    "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411"
+  },
+  "total": 53821,
+  "done": 16076,
+  "boxes": 4205,
+  "ignored_boxes": 0,
+  "frames_with_boxes": 3605,
+  "elapsed_seconds": 4739.515,
+  "message": "SAM 3 cancelled; completed frames are saved",
+  "finished": "2026-09-22T23:38:04.272778+00:00"
+}

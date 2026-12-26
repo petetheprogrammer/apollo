@@ -1,0 +1,38 @@
+{
+  "schema": "apollo.model-data/1",
+  "version": 1,
+  "parent": null,
+  "ancestors": [],
+  "sources": [
+    {
+      "data": "C:\\Users\\Peter\\Desktop\\codex\\artifacts\\minecraft-bobber-v2\\dataset\\data.yaml",
+      "name": "dataset",
+      "classes": [
+        "bobber"
+      ],
+      "source_classes": [
+        "bobber"
+      ],
+      "images": {
+        "train": 116,
+        "val": 35,
+        "test": 31
+      },
+      "provenance": [
+        {
+          "name": "Minecraft.v1i.yolov8-obb.zip",
+          "sha256": "6a23fc0739de88935c3c1cef1177e562470508676e6a1baac2cddf0d135311d7",
+          "classes": [
+            "bobber"
+          ]
+        }
+      ],
+      "imported_from": "",
+      "components": []
+    }
+  ],
+  "inventory_sha256": "0bd3408801eb2f5d2cba68ba9e376385e5ae03cd425285306c83a34c6ce56ef0",
+  "duplicates_removed": 0,
+  "overlap_removed": 0,
+  "exposure_sha256": "0bd3408801eb2f5d2cba68ba9e376385e5ae03cd425285306c83a34c6ce56ef0"
+}

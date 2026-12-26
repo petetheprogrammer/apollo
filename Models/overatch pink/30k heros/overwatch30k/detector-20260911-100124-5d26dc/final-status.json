@@ -1,0 +1,16 @@
+{
+  "state": "complete",
+  "pid": 26260,
+  "epochs": 60,
+  "started_unix": 1789135284.3408866,
+  "elapsed_seconds": 10454.955475330353,
+  "model": "C:\\Users\\Peter\\Desktop\\models\\overatch pink\\30k heros\\overwatch30k\\detector-20260911-100124-5d26dc\\detector.onnx",
+  "manifest": "C:\\Users\\Peter\\Desktop\\models\\overatch pink\\30k heros\\overwatch30k\\detector-20260911-100124-5d26dc\\detector.json",
+  "metrics": {
+    "metrics/precision(B)": 0.8148275361411605,
+    "metrics/recall(B)": 0.6152486236057562,
+    "metrics/mAP50(B)": 0.6666421364768652,
+    "metrics/mAP50-95(B)": 0.33641585507810073,
+    "fitness": 0.33641585507810073
+  }
+}

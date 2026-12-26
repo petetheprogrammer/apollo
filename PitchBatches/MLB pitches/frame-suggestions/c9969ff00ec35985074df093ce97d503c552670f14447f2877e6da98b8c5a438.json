@@ -1,0 +1,45 @@
+{
+  "key": "c9969ff00ec35985074df093ce97d503c552670f14447f2877e6da98b8c5a438",
+  "candidates": [
+    {
+      "box": [
+        870.1673736572266,
+        611.497802734375,
+        999.1458740234375,
+        793.0028991699219
+      ],
+      "score": 0.0220947265625,
+      "label": 0
+    },
+    {
+      "box": [
+        868.2133560180664,
+        711.3787841796875,
+        901.7446517944336,
+        745.4512786865234
+      ],
+      "score": 0.02099609375,
+      "label": 0
+    },
+    {
+      "box": [
+        1110.9541931152344,
+        541.9986972808838,
+        1122.0,
+        580.4821472167969
+      ],
+      "score": 0.0155029296875,
+      "label": 0
+    }
+  ],
+  "backend": {
+    "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+    "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+    "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774",
+    "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+    "torch": "2.7.1+cu128",
+    "gpu": "NVIDIA GeForce RTX 3070",
+    "dtype": "torch.bfloat16",
+    "pipeline": "boxes-cached-text/1"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "input_images": 1324,
+  "retained": 892,
+  "splits": {
+    "train": 759,
+    "test": 57,
+    "valid": 76
+  },
+  "source_images": {
+    "enemy": 781,
+    "v2": 111
+  },
+  "boxes": 1020,
+  "negative_images": 93,
+  "excluded": {
+    "menu_or_promotional_art": 28,
+    "ambiguous_self_or_inconsistent_boxes": 80,
+    "menus_respawn_or_transition": 81,
+    "duplicate_source_frame_or_pixels": 145,
+    "cap_repetitive_background_frames": 98
+  },
+  "split_groups": 246,
+  "cross_split_exact_or_group_overlap": 0,
+  "near_duplicate_group_hamming_threshold": 5,
+  "preprocessing": "stretch",
+  "class_mapping": {
+    "fortnite-enemy-foc13:player": "player",
+    "fortnite-v2:Enemy": "player",
+    "fortnite-v2:Player": "ignore local player"
+  },
+  "limits": "All 1324 candidate images screened in contact sheets; no exhaustive bounding-box relabeling. Unknown original video ancestry and unlabelled teammate distinctions remain. Fresh gameplay validation required."
+}

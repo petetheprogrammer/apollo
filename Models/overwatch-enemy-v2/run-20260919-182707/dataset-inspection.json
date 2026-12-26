@@ -1,0 +1,132 @@
+{
+  "dataset": "C:\\Users\\Peter\\AppData\\Local\\ApolloProject\\Apollo\\datasets\\combined-e3a7c99d1845434fba64fae58334291b\\data.yaml",
+  "classes": [
+    "enemy_nameplate",
+    "enemy"
+  ],
+  "target_classes": [
+    "enemy"
+  ],
+  "images": {
+    "train": 4040,
+    "val": 322,
+    "test": 286
+  },
+  "dataset_sources": [
+    {
+      "workspace": "flow-hvtm7",
+      "project": "overwatch-2-uhji2",
+      "version": 3,
+      "license": "CC BY 4.0",
+      "url": "https://universe.roboflow.com/flow-hvtm7/overwatch-2-uhji2/dataset/3"
+    }
+  ],
+  "dataset_url": "https://universe.roboflow.com/flow-hvtm7/overwatch-2-uhji2/dataset/3",
+  "epochs": 60,
+  "input_size": 640,
+  "batch": 16,
+  "seed": 0,
+  "mosaic": 0.0,
+  "preprocessing": "letterbox",
+  "patience": 0,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "initial_weights": "C:\\Users\\Peter\\Desktop\\models\\overatch pink\\30k heros\\overwatch30k\\detector-20260911-100124-5d26dc\\training\\weights\\best.pt",
+  "initial_weights_sha256": "25ea41478dfd9a6803e58344b2adc92c6c2580028ecf20acf9a2d27203c4271c",
+  "model_name": "overwatch-enemy",
+  "workers": 2,
+  "model_data": {
+    "schema": "apollo.model-data/1",
+    "version": 2,
+    "parent": {
+      "checkpoint": "C:\\Users\\Peter\\Desktop\\models\\overatch pink\\30k heros\\overwatch30k\\detector-20260911-100124-5d26dc\\training\\weights\\best.pt",
+      "sha256": "25ea41478dfd9a6803e58344b2adc92c6c2580028ecf20acf9a2d27203c4271c",
+      "name": "detector",
+      "version": 1,
+      "history": "verified"
+    },
+    "ancestors": [
+      {
+        "checkpoint": "C:\\Users\\Peter\\Desktop\\models\\overatch pink\\30k heros\\overwatch30k\\detector-20260911-100124-5d26dc\\training\\weights\\best.pt",
+        "sha256": "25ea41478dfd9a6803e58344b2adc92c6c2580028ecf20acf9a2d27203c4271c",
+        "name": "detector",
+        "version": 1,
+        "history": "verified",
+        "images": {
+          "train": 23867,
+          "val": 2156,
+          "test": 1096
+        },
+        "sources": [
+          {
+            "data": "C:\\Users\\Peter\\AppData\\Local\\ApolloProject\\Apollo\\datasets\\dataset-f278bda1e1664b79b17f1a5233d0074d\\data.yaml",
+            "name": "overwatch-9b1j2 \u00b7 v2",
+            "classes": [
+              "Hero",
+              "Mega",
+              "Pack"
+            ],
+            "source_classes": [
+              "Hero",
+              "Mega",
+              "Pack"
+            ],
+            "images": {
+              "train": 23867,
+              "val": 2156,
+              "test": 1096
+            },
+            "provenance": [
+              {
+                "workspace": "diyworld-wmwku",
+                "project": "overwatch-9b1j2",
+                "version": 2,
+                "license": "BY-NC-SA 4.0",
+                "url": "https://universe.roboflow.com/diyworld-wmwku/overwatch-9b1j2/dataset/2"
+              }
+            ],
+            "imported_from": "C:\\Users\\Peter\\Desktop\\models\\overatch pink\\30k heros\\overwatch30k\\overwatch.v2i.yolov8 (1).zip",
+            "components": []
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "data": "C:\\Users\\Peter\\AppData\\Local\\ApolloProject\\Apollo\\datasets\\dataset-6ec26f06e7194e3080c58e776f8eb8e6\\data.yaml",
+        "name": "Overwatch enemies v3 (red and pink, body + nameplate)",
+        "classes": [
+          "enemy_nameplate",
+          "enemy"
+        ],
+        "source_classes": [
+          "enemy_nameplate",
+          "enemy"
+        ],
+        "images": {
+          "train": 5516,
+          "val": 1323,
+          "test": 542
+        },
+        "provenance": [
+          {
+            "workspace": "flow-hvtm7",
+            "project": "overwatch-2-uhji2",
+            "version": 3,
+            "license": "CC BY 4.0",
+            "url": "https://universe.roboflow.com/flow-hvtm7/overwatch-2-uhji2/dataset/3"
+          }
+        ],
+        "imported_from": "C:\\Users\\Peter\\Downloads\\redenemy-yolo-detection.zip",
+        "components": [],
+        "role": "added"
+      }
+    ],
+    "inventory_sha256": "e86e0e6d4b78595174233ccffcfdec7fc106fe8e3fa5da22ef7cd7f9e1804143",
+    "duplicates_removed": 0,
+    "overlap_removed": 2733,
+    "exposure_sha256": "7de511e63d55d041efc278ec8cd0b1f71119b0729e23786bf29d531a7dd6941b"
+  },
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml"
+}

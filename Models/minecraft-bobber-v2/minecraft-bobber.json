@@ -1,0 +1,27 @@
+{
+  "schema": "apollo.aim-model/1",
+  "model": "minecraft-bobber.onnx",
+  "sha256": "bb33c17926dff4a07590d63bd8b024b0d638ae7327386cabacf6ea0ab1b07613",
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "input_size": 640,
+  "classes": [
+    "bobber"
+  ],
+  "preprocessing": "letterbox",
+  "target_classes": [
+    "bobber"
+  ],
+  "dataset_url": "",
+  "dataset_sources": [
+    {
+      "name": "Minecraft.v1i.yolov8-obb.zip",
+      "sha256": "6a23fc0739de88935c3c1cef1177e562470508676e6a1baac2cddf0d135311d7",
+      "classes": [
+        "bobber"
+      ]
+    }
+  ],
+  "training_receipt": "training-receipt.json",
+  "model_version": 1
+}

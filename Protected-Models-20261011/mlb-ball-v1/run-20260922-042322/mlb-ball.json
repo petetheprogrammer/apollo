@@ -1,0 +1,37 @@
+{
+  "schema": "apollo.aim-model/1",
+  "model": "mlb-ball.onnx",
+  "sha256": "f837ecc08ecc0d54f87d942ddc6f30af85d25c568335a35877933a49635b06be",
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "input_size": 960,
+  "classes": [
+    "ball",
+    "pitch_marker"
+  ],
+  "preprocessing": "letterbox",
+  "target_classes": [
+    "ball"
+  ],
+  "dataset_url": "",
+  "dataset_sources": [
+    {
+      "workspace": "bss-pgdc4",
+      "project": "the-show",
+      "version": 3,
+      "license": "CC BY 4.0",
+      "url": "https://universe.roboflow.com/bss-pgdc4/the-show/dataset/3",
+      "archive_sha256": "ec389b5daf6db6db925c64673dad43ba5ed71b97d8eb04cfc673f90852f073fe"
+    },
+    {
+      "workspace": "mlb-rrbwp",
+      "project": "mlb-25",
+      "version": 2,
+      "license": "CC BY 4.0",
+      "url": "https://universe.roboflow.com/mlb-rrbwp/mlb-25/dataset/2",
+      "archive_sha256": "53d2d86239acdd4061ecb011de7613d2a89c0f1719793672790e7321791841ea"
+    }
+  ],
+  "training_receipt": "training-receipt.json",
+  "model_version": 1
+}

@@ -1,0 +1,39 @@
+{
+  "images": 18485,
+  "splits": {
+    "test": 957,
+    "train": 13795,
+    "valid": 3733
+  },
+  "groups": {
+    "test": 607,
+    "train": 4297,
+    "valid": 704
+  },
+  "sources": {
+    "baseline": 892,
+    "trainer3891": 3891,
+    "lord25k": 12647,
+    "frames9933": 1055
+  },
+  "boxes": 22009,
+  "negative_images": 490,
+  "excluded": {
+    "isolated_skin_catalog": 18661,
+    "inconsistent_self_body_head_labels": 1462,
+    "known_menu_source": 356,
+    "invalid_or_unsupported_annotations": 25,
+    "promotional_source_name": 13,
+    "additional_export_variant_same_source_frame": 26551,
+    "exclude_mixed_promotional_rotated_sources": 7709,
+    "reviewed_inherited_upside_down_view": 8,
+    "reviewed_ambiguous_target_view": 1,
+    "reviewed_heavily_corrupted_dark_view": 1,
+    "reviewed_extreme_rotation_black_dropout": 1,
+    "reviewed_montage_inset_gameplay": 1
+  },
+  "near_neighbor_pairs_grouped": 708,
+  "cross_split_group_or_exact_overlap": 0,
+  "limits": "Source-file and pixel duplicates removed; perceptual neighbors grouped, not all removed. Sampled visual review only; unknown ancestry and mislabeled/omitted targets can remain. No reliable team classification claim. Non-square source views may include prior preprocessing. Fresh gameplay evaluation required.",
+  "rejected_source": "personal2566: sampled inconsistent local-avatar annotations; originals retained"
+}

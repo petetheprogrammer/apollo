@@ -1,0 +1,16 @@
+{
+  "state": "complete",
+  "pid": 6452,
+  "epochs": 70,
+  "started_unix": 1790462072.8946354,
+  "elapsed_seconds": 2760.174633741379,
+  "model": "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-v5-20260926-183432-22e12a\\mlb-retro-reviewed-v3.onnx",
+  "manifest": "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-v5-20260926-183432-22e12a\\mlb-retro-reviewed-v3.json",
+  "metrics": {
+    "metrics/precision(B)": 1.0,
+    "metrics/recall(B)": 0.7137741485544626,
+    "metrics/mAP50(B)": 0.9175163406080631,
+    "metrics/mAP50-95(B)": 0.7284528544960198,
+    "fitness": 0.7284528544960198
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "schema": "apollo.dataset-combination/1",
+  "data": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\data.yaml",
+  "parent": {},
+  "sources": [
+    {
+      "type": "reviewed_local_gameplay",
+      "name": "Reviewed MLB practice pitches",
+      "project": "C:\\Users\\Peter\\Documents\\Apollo recordings",
+      "classes": [
+        "ball"
+      ],
+      "original_classes": [
+        "enemy"
+      ],
+      "videos": [
+        {
+          "id": "84040a8aaca07bd6a9da",
+          "path": "C:\\Users\\Peter\\Downloads\\YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p.mp4",
+          "sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+          "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+          "split": "train",
+          "fps": 59.94005994005994,
+          "frame_count": 17976,
+          "interval": 0.25,
+          "imported": "2026-09-22T14:32:54.712453+00:00",
+          "complete": true
+        }
+      ],
+      "preprocessing": "letterbox",
+      "selected": [
+        "ball"
+      ],
+      "role": "added",
+      "data": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\data.yaml",
+      "images": {
+        "train": 45,
+        "val": 5,
+        "test": 10
+      }
+    }
+  ],
+  "classes": [
+    "ball"
+  ],
+  "images": {
+    "train": 45,
+    "val": 5,
+    "test": 10
+  },
+  "input_images": 60,
+  "inventory_sha256": "c751331a050bfca22a687c5dae53f9c7015fcd3deab266a327df0192e39b46b3",
+  "duplicates_removed": 0,
+  "overlap_removed": 0,
+  "new_classes": [],
+  "split_policy": "Group approved frames by video and gaps >2 seconds (24 reviewed pitches). Zero-based group index modulo 8: 3 validation, 7 test, otherwise training. All frames of each pitch stay together. Same recording across splits, not independent sessions.",
+  "corrections": [
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000001648",
+      "time_seconds": 27.494133333333334,
+      "removed_boxes": [
+        [
+          1129.3104248046875,
+          589.0269775390625,
+          1198.7139892578125,
+          657.8987426757812
+        ]
+      ],
+      "reason": "Result marker / batter arm, not a flight ball",
+      "action": "Retain frame as a reviewed negative; original annotation unchanged"
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000006474",
+      "time_seconds": 108.0079,
+      "removed_boxes": [
+        [
+          1173.260498046875,
+          620.5346069335938,
+          1246.2259521484375,
+          692.0753173828125
+        ]
+      ],
+      "reason": "Result marker / batter arm, not a flight ball",
+      "action": "Retain frame as a reviewed negative; original annotation unchanged"
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000009710",
+      "time_seconds": 161.99516666666668,
+      "removed_boxes": [
+        [
+          1671.8162841796875,
+          0,
+          1747.5185546875,
+          32.22877502441406
+        ],
+        [
+          1047.8260498046875,
+          744.7421875,
+          1120.8707275390625,
+          816.475830078125
+        ]
+      ],
+      "reason": "Result marker / batter arm, not a flight ball",
+      "action": "Retain frame as a reviewed negative; original annotation unchanged"
+    },
+    {
+      "frame_id": "84040a8aaca07bd6a9da_000010370",
+      "time_seconds": 173.00616666666667,
+      "removed_boxes": [
+        [
+          706.65478515625,
+          346.6397705078125,
+          778.983642578125,
+          419.36639404296875
+        ]
+      ],
+      "reason": "Result marker / batter arm, not a flight ball",
+      "action": "Retain frame as a reviewed negative; original annotation unchanged"
+    }
+  ],
+  "limitations": [
+    "Only 60 frames / 24 pitches from one recording.",
+    "Held-out pitches do not establish accuracy on other cameras, games or sessions."
+  ]
+}

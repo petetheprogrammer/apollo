@@ -1,0 +1,28 @@
+{
+  "schema": "apollo.reviewed-training-recipe/1",
+  "name": "Overwatch recent datasets only",
+  "model_name": "overwatch-recent-only",
+  "data": "C:\\Users\\Peter\\Desktop\\models\\overwatch-recent-only-v1\\dataset\\data.yaml",
+  "combination": "C:\\Users\\Peter\\Desktop\\models\\overwatch-recent-only-v1\\dataset\\combination.json",
+  "weights": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\ApolloTraining\\models\\yolo11n.pt",
+  "weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "parent": {},
+  "ancestors": [],
+  "target_classes": [
+    "enemy"
+  ],
+  "epochs": 100,
+  "patience": 20,
+  "input_size": 640,
+  "batch": 16,
+  "workers": 2,
+  "optimizer": "auto",
+  "learning_rate": 0.01,
+  "seed": 0,
+  "mosaic": 0.0,
+  "preserve_team_colors": true,
+  "preprocessing": "letterbox",
+  "device": "cuda:0",
+  "output_root": "C:\\Users\\Peter\\Desktop\\models\\overwatch-recent-only-v1",
+  "note": "Prepared for Apollo GPU training. Optimizer auto may resolve a different learning rate; actual trainer settings are recorded in the run."
+}

@@ -1,0 +1,22 @@
+{
+    "adaptive_recovery": true,
+    "destination": "",
+    "discard_outside": true,
+    "frame_index": 559,
+    "gap_ms": 40,
+    "model": "C:/Users/Peter/Desktop/codex/.deps/models/sam3",
+    "parent": "C:/Users/Peter/Desktop/models/mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v4-20260925-180715-a73fab/mlb-retro-reviewed-v3.json",
+    "pitch_id": "87e795993ec042baa074cf5bdd50b6a1",
+    "prompt": "baseball in flight",
+    "range_preroll": 4,
+    "recovery_confidence": 0.15,
+    "recovery_floor": 0.01,
+    "recovery_mode": "range",
+    "require_ranges": true,
+    "sequence": 96630,
+    "streak": 3,
+    "suggestion_confidence": 0.08,
+    "suggestion_engine": "sam3",
+    "suggestion_id": "job-7f698841fdfc44d4b636d9431f0aa062.json",
+    "threshold": 0.25
+}

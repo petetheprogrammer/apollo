@@ -1,0 +1,43 @@
+{
+  "schema": "apollo.aim-model/1",
+  "model": "overwatch-red-blue.onnx",
+  "sha256": "b66f67513b87b02efff0e8b5f0793afa747d1be10e1d4fe17d6fed4680778b7f",
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "input_size": 640,
+  "classes": [
+    "ally",
+    "enemy"
+  ],
+  "preprocessing": "stretch",
+  "target_classes": [
+    "enemy"
+  ],
+  "dataset_url": "",
+  "dataset_sources": [
+    {
+      "workspace": "objecttt",
+      "project": "merge-ow",
+      "version": 3,
+      "license": "CC BY 4.0",
+      "url": "https://universe.roboflow.com/objecttt/merge-ow/dataset/3"
+    },
+    {
+      "workspace": "ow2",
+      "project": "ow-models",
+      "version": 4
+    },
+    {
+      "workspace": "tnteon",
+      "project": "overwatch-s4otv",
+      "version": 2
+    },
+    {
+      "workspace": "overwatch2-xbudr",
+      "project": "overwatch-bot",
+      "version": 5
+    }
+  ],
+  "training_receipt": "training-receipt.json",
+  "model_version": 4
+}

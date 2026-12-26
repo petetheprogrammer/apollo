@@ -1,0 +1,37 @@
+{
+  "review": "pending",
+  "boxes": [
+    [
+      1714.987060546875,
+      248.0817413330078,
+      1890.508544921875,
+      285.8348083496094
+    ],
+    [
+      1513.60791015625,
+      207.6486053466797,
+      1709.720947265625,
+      245.88983154296875
+    ]
+  ],
+  "scores": [
+    0.5859375,
+    0.79296875
+  ],
+  "prompt": "pink healthbars",
+  "threshold": 0.35,
+  "signature": "b27126796ab1b8e24e76460e3fd07b58fa1b0ebb798297b5f38700e25aa26ddb",
+  "model": {
+    "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+    "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+    "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774",
+    "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+    "torch": "2.7.1+cu128",
+    "gpu": "NVIDIA GeForce RTX 3070",
+    "dtype": "torch.bfloat16"
+  },
+  "generated_at": "2026-09-10T15:35:20.308269+00:00",
+  "seconds": 0.4059999999990396,
+  "edited": false,
+  "run_id": "99454bd32e3944ca9c8438e67db3e0b2"
+}

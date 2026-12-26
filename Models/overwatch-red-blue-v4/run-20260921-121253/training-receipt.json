@@ -1,0 +1,332 @@
+{
+  "dataset": "C:\\Users\\Peter\\Desktop\\codex\\artifacts\\overwatch-red-blue-refresh\\queue\\data-reviewed\\prepare-125b996199a34b358f50cd61ecc9a33b\\combined\\combined-871e59c103c54b21bf2d1f0d581995ef\\data.yaml",
+  "classes": [
+    "ally",
+    "enemy"
+  ],
+  "target_classes": [
+    "enemy"
+  ],
+  "images": {
+    "train": 9637,
+    "val": 992,
+    "test": 245
+  },
+  "dataset_sources": [
+    {
+      "workspace": "objecttt",
+      "project": "merge-ow",
+      "version": 3,
+      "license": "CC BY 4.0",
+      "url": "https://universe.roboflow.com/objecttt/merge-ow/dataset/3"
+    },
+    {
+      "workspace": "ow2",
+      "project": "ow-models",
+      "version": 4
+    },
+    {
+      "workspace": "tnteon",
+      "project": "overwatch-s4otv",
+      "version": 2
+    },
+    {
+      "workspace": "overwatch2-xbudr",
+      "project": "overwatch-bot",
+      "version": 5
+    }
+  ],
+  "dataset_url": "",
+  "epochs": 100,
+  "input_size": 640,
+  "batch": 16,
+  "seed": 0,
+  "mosaic": 0.0,
+  "preprocessing": "stretch",
+  "patience": 20,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0005,
+  "initial_weights": "C:\\Users\\Peter\\Desktop\\models\\overwatch-teams-v3\\run-20260920-095707\\training\\weights\\best.pt",
+  "initial_weights_sha256": "21cccba0fdeed1be39aebb915ef55e252f91ed01328696a9d8056e1564da893e",
+  "model_name": "overwatch-red-blue",
+  "workers": 2,
+  "reset_classifier": false,
+  "preserve_team_colors": true,
+  "color_augmentation_overrides": {
+    "hsv_h": 0.0,
+    "hsv_s": 0.2,
+    "hsv_v": 0.2,
+    "bgr": 0.0
+  },
+  "model_data": {
+    "schema": "apollo.model-data/1",
+    "version": 4,
+    "parent": {
+      "checkpoint": "C:\\Users\\Peter\\Desktop\\models\\overwatch-teams-v3\\run-20260920-095707\\training\\weights\\best.pt",
+      "sha256": "21cccba0fdeed1be39aebb915ef55e252f91ed01328696a9d8056e1564da893e",
+      "name": "overwatch-teams",
+      "version": 3,
+      "history": "verified"
+    },
+    "ancestors": [
+      {
+        "checkpoint": "C:\\Users\\Peter\\Desktop\\models\\overatch pink\\30k heros\\overwatch30k\\detector-20260911-100124-5d26dc\\training\\weights\\best.pt",
+        "sha256": "25ea41478dfd9a6803e58344b2adc92c6c2580028ecf20acf9a2d27203c4271c",
+        "name": "detector",
+        "version": 1,
+        "history": "verified",
+        "images": {
+          "train": 23867,
+          "val": 2156,
+          "test": 1096
+        },
+        "sources": [
+          {
+            "data": "C:\\Users\\Peter\\AppData\\Local\\ApolloProject\\Apollo\\datasets\\dataset-f278bda1e1664b79b17f1a5233d0074d\\data.yaml",
+            "name": "overwatch-9b1j2 \u00b7 v2",
+            "classes": [
+              "Hero",
+              "Mega",
+              "Pack"
+            ],
+            "source_classes": [
+              "Hero",
+              "Mega",
+              "Pack"
+            ],
+            "images": {
+              "train": 23867,
+              "val": 2156,
+              "test": 1096
+            },
+            "provenance": [
+              {
+                "workspace": "diyworld-wmwku",
+                "project": "overwatch-9b1j2",
+                "version": 2,
+                "license": "BY-NC-SA 4.0",
+                "url": "https://universe.roboflow.com/diyworld-wmwku/overwatch-9b1j2/dataset/2"
+              }
+            ],
+            "imported_from": "C:\\Users\\Peter\\Desktop\\models\\overatch pink\\30k heros\\overwatch30k\\overwatch.v2i.yolov8 (1).zip",
+            "components": []
+          }
+        ]
+      },
+      {
+        "checkpoint": "C:\\Users\\Peter\\Desktop\\models\\overwatch-enemy-v2\\run-20260919-182707\\training\\weights\\best.pt",
+        "sha256": "e6536fa92a26d886176e9d3ca8fc5d38eb4e7e216543b41b55b840e136532147",
+        "name": "overwatch-enemy",
+        "version": 2,
+        "history": "verified",
+        "images": {
+          "train": 4040,
+          "val": 322,
+          "test": 286
+        },
+        "sources": [
+          {
+            "data": "C:\\Users\\Peter\\AppData\\Local\\ApolloProject\\Apollo\\datasets\\dataset-6ec26f06e7194e3080c58e776f8eb8e6\\data.yaml",
+            "name": "Overwatch enemies v3 (red and pink, body + nameplate)",
+            "classes": [
+              "enemy_nameplate",
+              "enemy"
+            ],
+            "source_classes": [
+              "enemy_nameplate",
+              "enemy"
+            ],
+            "images": {
+              "train": 5516,
+              "val": 1323,
+              "test": 542
+            },
+            "provenance": [
+              {
+                "workspace": "flow-hvtm7",
+                "project": "overwatch-2-uhji2",
+                "version": 3,
+                "license": "CC BY 4.0",
+                "url": "https://universe.roboflow.com/flow-hvtm7/overwatch-2-uhji2/dataset/3"
+              }
+            ],
+            "imported_from": "C:\\Users\\Peter\\Downloads\\redenemy-yolo-detection.zip",
+            "components": [],
+            "role": "added"
+          }
+        ]
+      },
+      {
+        "checkpoint": "C:\\Users\\Peter\\Desktop\\models\\overwatch-teams-v3\\run-20260920-095707\\training\\weights\\best.pt",
+        "sha256": "21cccba0fdeed1be39aebb915ef55e252f91ed01328696a9d8056e1564da893e",
+        "name": "overwatch-teams",
+        "version": 3,
+        "history": "verified",
+        "images": {
+          "train": 9283,
+          "val": 580,
+          "test": 201
+        },
+        "sources": [
+          {
+            "data": "C:\\Users\\Peter\\AppData\\Local\\ApolloProject\\Apollo\\datasets\\dataset-e87c9bddf74145be8ca9734c5621e191\\data.yaml",
+            "name": "Overwatch teams v3 (Ally + Enemy)",
+            "classes": [
+              "ally",
+              "enemy"
+            ],
+            "source_classes": [
+              "ally",
+              "enemy"
+            ],
+            "images": {
+              "train": 9901,
+              "val": 619,
+              "test": 206
+            },
+            "provenance": [
+              {
+                "workspace": "objecttt",
+                "project": "merge-ow",
+                "version": 3,
+                "license": "CC BY 4.0",
+                "url": "https://universe.roboflow.com/objecttt/merge-ow/dataset/3"
+              }
+            ],
+            "imported_from": "C:\\Users\\Peter\\Downloads\\Merge OW.v3-ally-enemy-detection.zip",
+            "components": [],
+            "role": "added"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "data": "C:\\Users\\Peter\\AppData\\Local\\ApolloProject\\Apollo\\datasets\\combined-54040cd6203a44c38b07170f9cbd4a85\\data.yaml",
+        "name": "Overwatch ally + enemy v3 (new labels, transferred enemy-v2 features)",
+        "classes": [
+          "ally",
+          "enemy"
+        ],
+        "source_classes": [
+          "ally",
+          "enemy"
+        ],
+        "images": {
+          "train": 9283,
+          "val": 580,
+          "test": 201
+        },
+        "provenance": [
+          {
+            "workspace": "objecttt",
+            "project": "merge-ow",
+            "version": 3,
+            "license": "CC BY 4.0",
+            "url": "https://universe.roboflow.com/objecttt/merge-ow/dataset/3"
+          }
+        ],
+        "imported_from": "",
+        "components": [
+          {
+            "name": "Overwatch teams v3 (Ally + Enemy)",
+            "data": "C:\\Users\\Peter\\AppData\\Local\\ApolloProject\\Apollo\\datasets\\dataset-e87c9bddf74145be8ca9734c5621e191\\data.yaml",
+            "images": {
+              "train": 9901,
+              "val": 619,
+              "test": 206
+            },
+            "classes": [
+              "ally",
+              "enemy"
+            ]
+          }
+        ],
+        "role": "original"
+      },
+      {
+        "data": "C:\\Users\\Peter\\Desktop\\codex\\artifacts\\overwatch-red-blue-refresh\\queue\\data-reviewed\\prepare-125b996199a34b358f50cd61ecc9a33b\\new-data\\data.yaml",
+        "name": "Reviewed new red-enemy blue-ally additions",
+        "classes": [
+          "ally",
+          "enemy"
+        ],
+        "source_classes": [
+          "ally",
+          "enemy"
+        ],
+        "images": {
+          "train": 354,
+          "val": 412,
+          "test": 44
+        },
+        "provenance": [
+          {
+            "workspace": "ow2",
+            "project": "ow-models",
+            "version": 4
+          },
+          {
+            "workspace": "tnteon",
+            "project": "overwatch-s4otv",
+            "version": 2
+          },
+          {
+            "workspace": "overwatch2-xbudr",
+            "project": "overwatch-bot",
+            "version": 5
+          }
+        ],
+        "imported_from": "",
+        "components": [],
+        "role": "added"
+      }
+    ],
+    "inventory_sha256": "7f4ef6c1f6725a6ea2e27dff960461b7692cfaacdbd88443fb1cf08f7373bcfe",
+    "duplicates_removed": 0,
+    "overlap_removed": 0,
+    "exposure_sha256": "4be5fe69fde20cff8e3417b4a1007f83ff48b660b9bee155cbd0fa0f1220aac7"
+  },
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "augmentation_settings": {
+    "hsv_h": 0.0,
+    "hsv_s": 0.2,
+    "hsv_v": 0.2,
+    "bgr": 0.0,
+    "degrees": 0.0,
+    "translate": 0.1,
+    "scale": 0.5,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "flipud": 0.0,
+    "fliplr": 0.5,
+    "mosaic": 0.0,
+    "close_mosaic": 10,
+    "mixup": 0.0,
+    "cutmix": 0.0,
+    "copy_paste": 0.0,
+    "copy_paste_mode": "flip"
+  },
+  "output_shape": [
+    1,
+    6,
+    8400
+  ],
+  "torch": "2.7.1+cu128",
+  "ultralytics": "8.3.221",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "metrics": {
+    "metrics/precision(B)": 0.783243740450342,
+    "metrics/recall(B)": 0.7660055347273729,
+    "metrics/mAP50(B)": 0.7577477201415561,
+    "metrics/mAP50-95(B)": 0.39800130428163116,
+    "fitness": 0.39800130428163116
+  },
+  "model_sha256": "b66f67513b87b02efff0e8b5f0793afa747d1be10e1d4fe17d6fed4680778b7f",
+  "checkpoint_hashes": {
+    "best.pt": "470f40170e6f109aa4e01656f09c9e9565481c0c9d3f7c49029885ce8640edea",
+    "last.pt": "968a037676a3801514dce97bb7b5109d48a03c78cc5f74af15da427c53066992"
+  }
+}

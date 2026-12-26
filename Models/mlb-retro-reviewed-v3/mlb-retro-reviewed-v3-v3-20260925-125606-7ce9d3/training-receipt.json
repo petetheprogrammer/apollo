@@ -1,0 +1,547 @@
+{
+  "dataset": "C:\\Users\\Peter\\AppData\\Local\\ApolloProject\\Apollo\\datasets\\combined-237b798b674e43648a4bea98932f1112\\data.yaml",
+  "classes": [
+    "ball"
+  ],
+  "target_classes": [
+    "ball"
+  ],
+  "images": {
+    "train": 1946,
+    "val": 60
+  },
+  "dataset_sources": [
+    {
+      "type": "reviewed_local_gameplay",
+      "project": "C:\\Users\\Peter\\Documents\\3minretro",
+      "name": "3minretro",
+      "classes": [
+        "ball"
+      ],
+      "original_classes": [
+        "enemy"
+      ],
+      "class_map": {
+        "enemy": "ball"
+      },
+      "videos": [
+        {
+          "id": "07518fd0afa3d6b3f890",
+          "path": "C:\\Users\\Peter\\Downloads\\Video Project 3.mp4",
+          "sha256": "07518fd0afa3d6b3f890928143bcf7e2c6c7b0543386afb696dec384c2ece135",
+          "match": "Video Project 3",
+          "split": "train",
+          "fps": 30.0,
+          "frame_count": 952,
+          "interval": 0.03333333333333333,
+          "sampling": "every_frame",
+          "imported": "2026-09-23T15:43:15.295944+00:00",
+          "complete": true
+        }
+      ],
+      "preprocessing": "letterbox",
+      "split_policy": "Training: approved source frames 0-811; validation: approved source frames 812-951. Frame 812 is a visually checked edit between pitches. The final three pitches are held out together; no random adjacent-frame splitting. Validation is from the same recording and is not an independent-session evaluation.",
+      "review_policy": "Only the 436 explicitly approved frames. Excluded and pending frames are not training inputs.",
+      "source_export": "C:\\Users\\Peter\\Documents\\revballs",
+      "images": {
+        "train": 376,
+        "val": 60,
+        "test": 0
+      }
+    },
+    {
+      "type": "reviewed_local_gameplay",
+      "project": "C:\\Users\\Peter\\Documents\\additional v2",
+      "classes": [
+        "ball"
+      ],
+      "videos": [
+        {
+          "id": "924f06ebde0c552ad978",
+          "path": "C:\\Users\\Peter\\Downloads\\YTDown.com_YouTube_MLB-The-Show-26-20260924192807_Media_J_wkIhYUSb0_001_1080p.mp4",
+          "sha256": "924f06ebde0c552ad9788815cda729a03dc8170589e7829caf81c982b3d4f2f5",
+          "match": "YTDown.com_YouTube_MLB-The-Show-26-20260924192807_Media_J_wkIhYUSb0_001_1080p",
+          "split": "train",
+          "fps": 59.94005994005994,
+          "frame_count": 53944,
+          "interval": 0.016683333333333335,
+          "sampling": "every_frame",
+          "imported": "2026-09-25T00:56:10.184035+00:00",
+          "complete": false
+        },
+        {
+          "id": "e89907655e3d3c7ee2e3",
+          "path": "C:\\Users\\Peter\\Downloads\\Video Project 4.mp4",
+          "sha256": "e89907655e3d3c7ee2e347e1835c827ac4b39957a1c6fad84ff8813c071c7005",
+          "match": "Video Project 4",
+          "split": "train",
+          "fps": 30.0,
+          "frame_count": 3840,
+          "interval": 0.03333333333333333,
+          "sampling": "every_frame",
+          "imported": "2026-09-25T00:56:19.273442+00:00",
+          "complete": true
+        }
+      ],
+      "preprocessing": "letterbox",
+      "name": "additional v2",
+      "original_classes": [
+        "enemy"
+      ],
+      "class_map": {
+        "enemy": "ball"
+      },
+      "review_policy": "Only the 1,534 explicitly approved frames; source reviews and box coordinates unchanged.",
+      "split_policy": "New footage stays in training. Improvement reuses the parent model held-out validation pitches."
+    },
+    {
+      "type": "reviewed_pitch_batches",
+      "project": "C:\\Users\\Peter\\Desktop\\Apollo pitch batches\\MLB pitches",
+      "sessions": {
+        "session-20260925-115148": "train"
+      },
+      "classes": [
+        "ball"
+      ],
+      "preprocessing": "letterbox"
+    }
+  ],
+  "dataset_url": "",
+  "epochs": 100,
+  "input_size": 960,
+  "batch": 16,
+  "seed": 0,
+  "mosaic": 0.0,
+  "preprocessing": "letterbox",
+  "patience": 20,
+  "optimizer": "auto",
+  "learning_rate": 0.01,
+  "initial_weights": "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-v2-20260924-215508-075a4d\\training\\weights\\best.pt",
+  "initial_weights_sha256": "7ad6f34c49c6f74e9f6ecacc7b913ee190a215e94427371fb317b2003023a607",
+  "model_name": "mlb-retro-reviewed-v3",
+  "workers": 2,
+  "reset_classifier": false,
+  "preserve_team_colors": true,
+  "color_augmentation_overrides": {
+    "hsv_h": 0.0,
+    "hsv_s": 0.2,
+    "hsv_v": 0.2,
+    "bgr": 0.0
+  },
+  "model_data": {
+    "schema": "apollo.model-data/1",
+    "version": 3,
+    "parent": {
+      "checkpoint": "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-v2-20260924-215508-075a4d\\training\\weights\\best.pt",
+      "sha256": "7ad6f34c49c6f74e9f6ecacc7b913ee190a215e94427371fb317b2003023a607",
+      "name": "mlb-retro-reviewed-v3",
+      "version": 2,
+      "history": "verified"
+    },
+    "ancestors": [
+      {
+        "checkpoint": "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-20260923-124315-b27a5b\\training\\weights\\best.pt",
+        "history": "verified",
+        "images": {
+          "train": 376,
+          "val": 60
+        },
+        "name": "mlb-retro-reviewed-v3",
+        "sha256": "fb3a8f074b06cf2f1f8323b4e8414d58975b9b7421d53d024d9270807d7dd79e",
+        "sources": [
+          {
+            "classes": [
+              "ball"
+            ],
+            "components": [],
+            "data": "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-reviewed-v3\\dataset\\data.yaml",
+            "images": {
+              "train": 376,
+              "val": 60
+            },
+            "imported_from": "",
+            "name": "3minretro - reviewed baseball frames",
+            "provenance": [
+              {
+                "class_map": {
+                  "enemy": "ball"
+                },
+                "classes": [
+                  "ball"
+                ],
+                "images": {
+                  "test": 0,
+                  "train": 376,
+                  "val": 60
+                },
+                "name": "3minretro",
+                "original_classes": [
+                  "enemy"
+                ],
+                "preprocessing": "letterbox",
+                "project": "C:\\Users\\Peter\\Documents\\3minretro",
+                "review_policy": "Only the 436 explicitly approved frames. Excluded and pending frames are not training inputs.",
+                "source_export": "C:\\Users\\Peter\\Documents\\revballs",
+                "split_policy": "Training: approved source frames 0-811; validation: approved source frames 812-951. Frame 812 is a visually checked edit between pitches. The final three pitches are held out together; no random adjacent-frame splitting. Validation is from the same recording and is not an independent-session evaluation.",
+                "type": "reviewed_local_gameplay",
+                "videos": [
+                  {
+                    "complete": true,
+                    "fps": 30,
+                    "frame_count": 952,
+                    "id": "07518fd0afa3d6b3f890",
+                    "imported": "2026-09-23T15:43:15.295944+00:00",
+                    "interval": 0.03333333333333333,
+                    "match": "Video Project 3",
+                    "path": "C:\\Users\\Peter\\Downloads\\Video Project 3.mp4",
+                    "sampling": "every_frame",
+                    "sha256": "07518fd0afa3d6b3f890928143bcf7e2c6c7b0543386afb696dec384c2ece135",
+                    "split": "train"
+                  }
+                ]
+              }
+            ],
+            "source_classes": [
+              "ball"
+            ]
+          }
+        ],
+        "version": 1
+      },
+      {
+        "checkpoint": "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-reviewed-v3\\mlb-retro-reviewed-v3-v2-20260924-215508-075a4d\\training\\weights\\best.pt",
+        "sha256": "7ad6f34c49c6f74e9f6ecacc7b913ee190a215e94427371fb317b2003023a607",
+        "name": "mlb-retro-reviewed-v3",
+        "version": 2,
+        "history": "verified",
+        "images": {
+          "train": 1910,
+          "val": 60
+        },
+        "sources": [
+          {
+            "classes": [
+              "ball"
+            ],
+            "components": [],
+            "data": "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-reviewed-v3\\dataset\\data.yaml",
+            "images": {
+              "train": 376,
+              "val": 60
+            },
+            "imported_from": "",
+            "name": "3minretro - reviewed baseball frames",
+            "provenance": [
+              {
+                "class_map": {
+                  "enemy": "ball"
+                },
+                "classes": [
+                  "ball"
+                ],
+                "images": {
+                  "test": 0,
+                  "train": 376,
+                  "val": 60
+                },
+                "name": "3minretro",
+                "original_classes": [
+                  "enemy"
+                ],
+                "preprocessing": "letterbox",
+                "project": "C:\\Users\\Peter\\Documents\\3minretro",
+                "review_policy": "Only the 436 explicitly approved frames. Excluded and pending frames are not training inputs.",
+                "source_export": "C:\\Users\\Peter\\Documents\\revballs",
+                "split_policy": "Training: approved source frames 0-811; validation: approved source frames 812-951. Frame 812 is a visually checked edit between pitches. The final three pitches are held out together; no random adjacent-frame splitting. Validation is from the same recording and is not an independent-session evaluation.",
+                "type": "reviewed_local_gameplay",
+                "videos": [
+                  {
+                    "complete": true,
+                    "fps": 30,
+                    "frame_count": 952,
+                    "id": "07518fd0afa3d6b3f890",
+                    "imported": "2026-09-23T15:43:15.295944+00:00",
+                    "interval": 0.03333333333333333,
+                    "match": "Video Project 3",
+                    "path": "C:\\Users\\Peter\\Downloads\\Video Project 3.mp4",
+                    "sampling": "every_frame",
+                    "sha256": "07518fd0afa3d6b3f890928143bcf7e2c6c7b0543386afb696dec384c2ece135",
+                    "split": "train"
+                  }
+                ]
+              }
+            ],
+            "role": "original",
+            "source_classes": [
+              "ball"
+            ]
+          },
+          {
+            "classes": [
+              "ball"
+            ],
+            "components": [],
+            "data": "C:\\Users\\Peter\\Documents\\retromlb\\annotations\\mlbv3\\data.yaml",
+            "images": {
+              "train": 1534
+            },
+            "imported_from": "",
+            "name": "additional v2 - 1,534 reviewed baseball frames",
+            "provenance": [
+              {
+                "class_map": {
+                  "enemy": "ball"
+                },
+                "classes": [
+                  "ball"
+                ],
+                "name": "additional v2",
+                "original_classes": [
+                  "enemy"
+                ],
+                "preprocessing": "letterbox",
+                "project": "C:\\Users\\Peter\\Documents\\additional v2",
+                "review_policy": "Only the 1,534 explicitly approved frames; source reviews and box coordinates unchanged.",
+                "split_policy": "New footage stays in training. Improvement reuses the parent model held-out validation pitches.",
+                "type": "reviewed_local_gameplay",
+                "videos": [
+                  {
+                    "complete": false,
+                    "fps": 59.94005994005994,
+                    "frame_count": 53944,
+                    "id": "924f06ebde0c552ad978",
+                    "imported": "2026-09-25T00:56:10.184035+00:00",
+                    "interval": 0.016683333333333335,
+                    "match": "YTDown.com_YouTube_MLB-The-Show-26-20260924192807_Media_J_wkIhYUSb0_001_1080p",
+                    "path": "C:\\Users\\Peter\\Downloads\\YTDown.com_YouTube_MLB-The-Show-26-20260924192807_Media_J_wkIhYUSb0_001_1080p.mp4",
+                    "sampling": "every_frame",
+                    "sha256": "924f06ebde0c552ad9788815cda729a03dc8170589e7829caf81c982b3d4f2f5",
+                    "split": "train"
+                  },
+                  {
+                    "complete": true,
+                    "fps": 30,
+                    "frame_count": 3840,
+                    "id": "e89907655e3d3c7ee2e3",
+                    "imported": "2026-09-25T00:56:19.273442+00:00",
+                    "interval": 0.03333333333333333,
+                    "match": "Video Project 4",
+                    "path": "C:\\Users\\Peter\\Downloads\\Video Project 4.mp4",
+                    "sampling": "every_frame",
+                    "sha256": "e89907655e3d3c7ee2e347e1835c827ac4b39957a1c6fad84ff8813c071c7005",
+                    "split": "train"
+                  }
+                ]
+              }
+            ],
+            "role": "added",
+            "source_classes": [
+              "ball"
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "data": "C:\\Users\\Peter\\AppData\\Local\\ApolloProject\\Apollo\\datasets\\combined-fa98508e2bf745a9b971768ee09b06db\\data.yaml",
+        "name": "3minretro - reviewed baseball frames + additional v2 - 1,534 reviewed baseball frames",
+        "classes": [
+          "ball"
+        ],
+        "source_classes": [
+          "ball"
+        ],
+        "images": {
+          "train": 1910,
+          "val": 60
+        },
+        "provenance": [
+          {
+            "type": "reviewed_local_gameplay",
+            "project": "C:\\Users\\Peter\\Documents\\3minretro",
+            "name": "3minretro",
+            "classes": [
+              "ball"
+            ],
+            "original_classes": [
+              "enemy"
+            ],
+            "class_map": {
+              "enemy": "ball"
+            },
+            "videos": [
+              {
+                "id": "07518fd0afa3d6b3f890",
+                "path": "C:\\Users\\Peter\\Downloads\\Video Project 3.mp4",
+                "sha256": "07518fd0afa3d6b3f890928143bcf7e2c6c7b0543386afb696dec384c2ece135",
+                "match": "Video Project 3",
+                "split": "train",
+                "fps": 30.0,
+                "frame_count": 952,
+                "interval": 0.03333333333333333,
+                "sampling": "every_frame",
+                "imported": "2026-09-23T15:43:15.295944+00:00",
+                "complete": true
+              }
+            ],
+            "preprocessing": "letterbox",
+            "split_policy": "Training: approved source frames 0-811; validation: approved source frames 812-951. Frame 812 is a visually checked edit between pitches. The final three pitches are held out together; no random adjacent-frame splitting. Validation is from the same recording and is not an independent-session evaluation.",
+            "review_policy": "Only the 436 explicitly approved frames. Excluded and pending frames are not training inputs.",
+            "source_export": "C:\\Users\\Peter\\Documents\\revballs",
+            "images": {
+              "train": 376,
+              "val": 60,
+              "test": 0
+            }
+          },
+          {
+            "type": "reviewed_local_gameplay",
+            "project": "C:\\Users\\Peter\\Documents\\additional v2",
+            "classes": [
+              "ball"
+            ],
+            "videos": [
+              {
+                "id": "924f06ebde0c552ad978",
+                "path": "C:\\Users\\Peter\\Downloads\\YTDown.com_YouTube_MLB-The-Show-26-20260924192807_Media_J_wkIhYUSb0_001_1080p.mp4",
+                "sha256": "924f06ebde0c552ad9788815cda729a03dc8170589e7829caf81c982b3d4f2f5",
+                "match": "YTDown.com_YouTube_MLB-The-Show-26-20260924192807_Media_J_wkIhYUSb0_001_1080p",
+                "split": "train",
+                "fps": 59.94005994005994,
+                "frame_count": 53944,
+                "interval": 0.016683333333333335,
+                "sampling": "every_frame",
+                "imported": "2026-09-25T00:56:10.184035+00:00",
+                "complete": false
+              },
+              {
+                "id": "e89907655e3d3c7ee2e3",
+                "path": "C:\\Users\\Peter\\Downloads\\Video Project 4.mp4",
+                "sha256": "e89907655e3d3c7ee2e347e1835c827ac4b39957a1c6fad84ff8813c071c7005",
+                "match": "Video Project 4",
+                "split": "train",
+                "fps": 30.0,
+                "frame_count": 3840,
+                "interval": 0.03333333333333333,
+                "sampling": "every_frame",
+                "imported": "2026-09-25T00:56:19.273442+00:00",
+                "complete": true
+              }
+            ],
+            "preprocessing": "letterbox",
+            "name": "additional v2",
+            "original_classes": [
+              "enemy"
+            ],
+            "class_map": {
+              "enemy": "ball"
+            },
+            "review_policy": "Only the 1,534 explicitly approved frames; source reviews and box coordinates unchanged.",
+            "split_policy": "New footage stays in training. Improvement reuses the parent model held-out validation pitches."
+          }
+        ],
+        "imported_from": "",
+        "components": [
+          {
+            "name": "3minretro - reviewed baseball frames",
+            "data": "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-reviewed-v3\\dataset\\data.yaml",
+            "images": {
+              "train": 376,
+              "val": 60
+            },
+            "classes": [
+              "ball"
+            ]
+          },
+          {
+            "name": "additional v2 - 1,534 reviewed baseball frames",
+            "data": "C:\\Users\\Peter\\Documents\\retromlb\\annotations\\mlbv3\\data.yaml",
+            "images": {
+              "train": 1534
+            },
+            "classes": [
+              "ball"
+            ]
+          }
+        ],
+        "role": "original"
+      },
+      {
+        "data": "C:\\Users\\Peter\\Desktop\\Apollo pitch batches\\MLB pitches\\exports\\batch-20260925-125435-576f6e\\data.yaml",
+        "name": "C:\\Users\\Peter\\Desktop\\Apollo pitch batches\\MLB pitches",
+        "classes": [
+          "ball"
+        ],
+        "source_classes": [
+          "ball"
+        ],
+        "images": {
+          "train": 36
+        },
+        "provenance": [
+          {
+            "type": "reviewed_pitch_batches",
+            "project": "C:\\Users\\Peter\\Desktop\\Apollo pitch batches\\MLB pitches",
+            "sessions": {
+              "session-20260925-115148": "train"
+            },
+            "classes": [
+              "ball"
+            ],
+            "preprocessing": "letterbox"
+          }
+        ],
+        "imported_from": "",
+        "components": [],
+        "role": "added"
+      }
+    ],
+    "inventory_sha256": "ede5c9749d13393aa304f7725878daa7107a00a8f30cab941cf8648016f6fe0e",
+    "duplicates_removed": 0,
+    "overlap_removed": 0,
+    "exposure_sha256": "f7e044585fa7195f298d68ca1639f1ae7211883915afc22c41a0950e9ddbed1f"
+  },
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "augmentation_settings": {
+    "hsv_h": 0.0,
+    "hsv_s": 0.2,
+    "hsv_v": 0.2,
+    "bgr": 0.0,
+    "degrees": 0.0,
+    "translate": 0.1,
+    "scale": 0.5,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "flipud": 0.0,
+    "fliplr": 0.5,
+    "mosaic": 0.0,
+    "close_mosaic": 10,
+    "mixup": 0.0,
+    "cutmix": 0.0,
+    "copy_paste": 0.0,
+    "copy_paste_mode": "flip"
+  },
+  "output_shape": [
+    1,
+    5,
+    18900
+  ],
+  "torch": "2.7.1+cu128",
+  "ultralytics": "8.3.221",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "metrics": {
+    "metrics/precision(B)": 1.0,
+    "metrics/recall(B)": 0.700065070818532,
+    "metrics/mAP50(B)": 0.8770009463026351,
+    "metrics/mAP50-95(B)": 0.7001452225603114,
+    "fitness": 0.7001452225603114
+  },
+  "model_sha256": "a922e7c39d8f773f305b3a28729729cd1107af471ed04cf2463e81e874d6e1e9",
+  "checkpoint_hashes": {
+    "best.pt": "9d707f03f77ec46d2a2c3b4c219e1c884741bcb932604322fbfcbee4474080ab",
+    "last.pt": "11936cc1b6a2586103fef5b19577f92456cb5e732359b5f5e5500e1beeffdf29"
+  }
+}

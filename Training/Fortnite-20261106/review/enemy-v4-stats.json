@@ -1,0 +1,121 @@
+{
+  "images": 920,
+  "splits": {
+    "test": 27,
+    "train": 839,
+    "valid": 54
+  },
+  "prefixes": [
+    [
+      "frame",
+      240
+    ],
+    [
+      "VID1",
+      192
+    ],
+    [
+      "fortnite",
+      41
+    ],
+    [
+      "screenshot",
+      31
+    ],
+    [
+      "Fortnite03",
+      18
+    ],
+    [
+      "image",
+      11
+    ],
+    [
+      "2022-12-11-23-36-47",
+      9
+    ],
+    [
+      "2022-12-12-00-06-06",
+      7
+    ],
+    [
+      "2022-12-12-00-35-19",
+      7
+    ],
+    [
+      "2022-12-12-01-38-02",
+      7
+    ],
+    [
+      "2022-12-12-09-26-22",
+      6
+    ],
+    [
+      "Fortnite01",
+      5
+    ],
+    [
+      "2022-12-12-00-41-06",
+      4
+    ],
+    [
+      "50-Elimination-Solo-vs-Squads-WORLD-RECORD-Fortnite-Chapter-3-Full-Gameplay-",
+      4
+    ],
+    [
+      "2022-12-12-02-13-49",
+      3
+    ],
+    [
+      "2022-12-14-13-03-00",
+      3
+    ],
+    [
+      "2022-12-14-13-23-41",
+      3
+    ],
+    [
+      "2022-12-14-14-24-24",
+      3
+    ],
+    [
+      "2022-12-15-18-16-50",
+      3
+    ],
+    [
+      "2022-12-15-18-37-06",
+      3
+    ],
+    [
+      "The-Rarest-Fortnite-Skins",
+      2
+    ],
+    [
+      "02aaa9f8-9b94-466e-8977-63ed6895c364",
+      2
+    ],
+    [
+      "04340338-4ddf-4086-9758-1419eca535ba",
+      2
+    ],
+    [
+      "18241081-4dae-4863-8897-ef413141add2",
+      2
+    ],
+    [
+      "2022-12-12-16-31-17",
+      2
+    ]
+  ],
+  "source": {
+    "workspace": "fortnite-kzf4e",
+    "project": "fortnite-enemy-foc13",
+    "version": 4,
+    "license": "CC BY 4.0",
+    "url": "https://universe.roboflow.com/fortnite-kzf4e/fortnite-enemy-foc13/dataset/4"
+  },
+  "classes": [
+    "player"
+  ],
+  "archive_sha256": "e1e2e2f5f140b9bc5e101daa1aa4565543f2af0ef9f8cabe986eb0ebaca2edc2"
+}

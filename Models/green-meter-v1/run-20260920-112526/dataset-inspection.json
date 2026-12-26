@@ -1,0 +1,79 @@
+{
+  "dataset": "C:\\Users\\Peter\\AppData\\Local\\ApolloProject\\Apollo\\datasets\\combined-37df80f70eb543ffb8b1ba7077c18070\\data.yaml",
+  "classes": [
+    "meter"
+  ],
+  "target_classes": [
+    "meter"
+  ],
+  "images": {
+    "train": 177,
+    "val": 53,
+    "test": 52
+  },
+  "dataset_sources": [
+    {
+      "workspace": "peter-nguyen",
+      "project": "vision-ngrbq-3ynmn",
+      "version": 1,
+      "license": "CC BY 4.0",
+      "url": "https://universe.roboflow.com/peter-nguyen/vision-ngrbq-3ynmn/dataset/1"
+    }
+  ],
+  "dataset_url": "https://universe.roboflow.com/peter-nguyen/vision-ngrbq-3ynmn/dataset/1",
+  "epochs": 100,
+  "input_size": 640,
+  "batch": 16,
+  "seed": 0,
+  "mosaic": 0.0,
+  "preprocessing": "letterbox",
+  "patience": 25,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "initial_weights": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\ApolloTraining\\models\\yolo11n.pt",
+  "initial_weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "model_name": "green-meter-locator",
+  "workers": 2,
+  "reset_classifier": false,
+  "model_data": {
+    "schema": "apollo.model-data/1",
+    "version": 1,
+    "parent": null,
+    "ancestors": [],
+    "sources": [
+      {
+        "data": "C:\\Users\\Peter\\Desktop\\codex\\artifacts\\meter-model-addition\\clip-separated\\data.yaml",
+        "name": "Green Meter v1 (clip-separated, background crops)",
+        "classes": [
+          "meter"
+        ],
+        "source_classes": [
+          "meter"
+        ],
+        "images": {
+          "train": 177,
+          "val": 53,
+          "test": 52
+        },
+        "provenance": [
+          {
+            "workspace": "peter-nguyen",
+            "project": "vision-ngrbq-3ynmn",
+            "version": 1,
+            "license": "CC BY 4.0",
+            "url": "https://universe.roboflow.com/peter-nguyen/vision-ngrbq-3ynmn/dataset/1"
+          }
+        ],
+        "imported_from": "",
+        "components": [],
+        "role": "added"
+      }
+    ],
+    "inventory_sha256": "67cbe3f4304480f8dac123401928fc78e3425e56df8d7e65deca546b66269cc4",
+    "duplicates_removed": 0,
+    "overlap_removed": 0,
+    "exposure_sha256": "67cbe3f4304480f8dac123401928fc78e3425e56df8d7e65deca546b66269cc4"
+  },
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml"
+}

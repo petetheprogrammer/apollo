@@ -1,0 +1,47 @@
+{
+    "boxes": [
+        [
+            904.7257080078125,
+            816.4161376953125,
+            934.8401489257812,
+            846.2334594726562
+        ],
+        [
+            953.2481689453125,
+            34.12166976928711,
+            971.2919921875,
+            53.2999267578125
+        ]
+    ],
+    "edited": true,
+    "generated_at": "2026-09-22T22:07:44.611923+00:00",
+    "ignore_region": [
+        0,
+        0,
+        0.328878012048,
+        1
+    ],
+    "ignore_top_right": true,
+    "ignored_boxes": 0,
+    "model": {
+        "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+        "dtype": "torch.bfloat16",
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+        "pipeline": "boxes-cached-text/1",
+        "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+        "torch": "2.7.1+cu128",
+        "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+    },
+    "prompt": "white baseball",
+    "review": "skipped",
+    "reviewed_at": "2026-09-23T01:29:16.383Z",
+    "run_id": "a72e1cc999f8415e832d693c6962f6fa",
+    "scores": [
+        0.546875,
+        0.45703125
+    ],
+    "seconds": 0.2970000000004802,
+    "signature": "fb698527336054725a50fd811277891eb15c2bba0042de58fedf0f5d2edc10c2",
+    "threshold": 0.15
+}

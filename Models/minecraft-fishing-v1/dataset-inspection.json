@@ -1,0 +1,91 @@
+{
+  "dataset": "C:\\Users\\Peter\\Desktop\\codex\\artifacts\\minecraft-fishing\\bobber-dataset\\data.yaml",
+  "classes": [
+    "on_water",
+    "under_water"
+  ],
+  "target_classes": [
+    "on_water",
+    "under_water"
+  ],
+  "images": {
+    "train": 176,
+    "val": 50,
+    "test": 31
+  },
+  "dataset_sources": [
+    {}
+  ],
+  "dataset_url": "",
+  "epochs": 100,
+  "input_size": 640,
+  "batch": 16,
+  "seed": 0,
+  "mosaic": 0.0,
+  "preprocessing": "stretch",
+  "patience": 20,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "initial_weights": "C:\\Users\\Peter\\Desktop\\codex\\yolo11n.pt",
+  "initial_weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "model_name": "minecraft-fishing",
+  "workers": 2,
+  "reset_classifier": false,
+  "preserve_team_colors": false,
+  "color_augmentation_overrides": {},
+  "model_data": {
+    "schema": "apollo.model-data/1",
+    "version": 1,
+    "parent": null,
+    "ancestors": [],
+    "sources": [
+      {
+        "data": "C:\\Users\\Peter\\Desktop\\codex\\artifacts\\minecraft-fishing\\bobber-dataset\\data.yaml",
+        "name": "bobber-dataset",
+        "classes": [
+          "on_water",
+          "under_water"
+        ],
+        "source_classes": [
+          "on_water",
+          "under_water"
+        ],
+        "images": {
+          "train": 176,
+          "val": 50,
+          "test": 31
+        },
+        "provenance": [
+          {}
+        ],
+        "imported_from": "",
+        "components": []
+      }
+    ],
+    "inventory_sha256": "21b770a87880dd603f8f80878478b8f0e6660ffdf31a1a002546ce02b236e398",
+    "duplicates_removed": 0,
+    "overlap_removed": 0,
+    "exposure_sha256": "21b770a87880dd603f8f80878478b8f0e6660ffdf31a1a002546ce02b236e398"
+  },
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "augmentation_settings": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.7,
+    "hsv_v": 0.4,
+    "bgr": 0.0,
+    "degrees": 0.0,
+    "translate": 0.1,
+    "scale": 0.5,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "flipud": 0.0,
+    "fliplr": 0.5,
+    "mosaic": 0.0,
+    "close_mosaic": 10,
+    "mixup": 0.0,
+    "cutmix": 0.0,
+    "copy_paste": 0.0,
+    "copy_paste_mode": "flip"
+  }
+}

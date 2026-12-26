@@ -1,0 +1,22 @@
+path: C:\Users\Peter\Documents\reviewed baseballs
+train: train/images
+names:
+- enemy
+nc: 1
+apollo_sources:
+- type: reviewed_local_gameplay
+  project: C:\Users\Peter\Documents\Apollo recordings
+  classes:
+  - enemy
+  videos:
+  - id: 84040a8aaca07bd6a9da
+    path: C:\Users\Peter\Downloads\YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p.mp4
+    sha256: 84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a
+    match: YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p
+    split: train
+    fps: 59.94005994005994
+    frame_count: 17976
+    interval: 0.25
+    imported: '2026-09-22T14:32:54.712453+00:00'
+    complete: true
+  preprocessing: letterbox

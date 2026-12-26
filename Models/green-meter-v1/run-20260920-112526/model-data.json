@@ -1,0 +1,39 @@
+{
+  "schema": "apollo.model-data/1",
+  "version": 1,
+  "parent": null,
+  "ancestors": [],
+  "sources": [
+    {
+      "data": "C:\\Users\\Peter\\Desktop\\codex\\artifacts\\meter-model-addition\\clip-separated\\data.yaml",
+      "name": "Green Meter v1 (clip-separated, background crops)",
+      "classes": [
+        "meter"
+      ],
+      "source_classes": [
+        "meter"
+      ],
+      "images": {
+        "train": 177,
+        "val": 53,
+        "test": 52
+      },
+      "provenance": [
+        {
+          "workspace": "peter-nguyen",
+          "project": "vision-ngrbq-3ynmn",
+          "version": 1,
+          "license": "CC BY 4.0",
+          "url": "https://universe.roboflow.com/peter-nguyen/vision-ngrbq-3ynmn/dataset/1"
+        }
+      ],
+      "imported_from": "",
+      "components": [],
+      "role": "added"
+    }
+  ],
+  "inventory_sha256": "67cbe3f4304480f8dac123401928fc78e3425e56df8d7e65deca546b66269cc4",
+  "duplicates_removed": 0,
+  "overlap_removed": 0,
+  "exposure_sha256": "67cbe3f4304480f8dac123401928fc78e3425e56df8d7e65deca546b66269cc4"
+}

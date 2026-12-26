@@ -1,0 +1,100 @@
+{
+  "schema": "apollo.aim-model/1",
+  "model": "mlb-retro-ball-fp16.onnx",
+  "sha256": "616243a5d082bc0abe8c829f36678ede93454899cba74bbb74e479685d30b39f",
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "input_size": 960,
+  "classes": [
+    "ball"
+  ],
+  "preprocessing": "letterbox",
+  "target_classes": [
+    "ball"
+  ],
+  "dataset_url": "",
+  "dataset_sources": [
+    {
+      "type": "reviewed_local_gameplay",
+      "name": "Reviewed MLB practice pitches",
+      "project": "C:\\Users\\Peter\\Documents\\Apollo recordings",
+      "classes": [
+        "ball"
+      ],
+      "original_classes": [
+        "enemy"
+      ],
+      "videos": [
+        {
+          "id": "84040a8aaca07bd6a9da",
+          "path": "C:\\Users\\Peter\\Downloads\\YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p.mp4",
+          "sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+          "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+          "split": "train",
+          "fps": 59.94005994005994,
+          "frame_count": 17976,
+          "interval": 0.25,
+          "imported": "2026-09-22T14:32:54.712453+00:00",
+          "complete": true
+        }
+      ],
+      "preprocessing": "letterbox",
+      "selected": [
+        "ball"
+      ],
+      "role": "added",
+      "data": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\data.yaml",
+      "images": {
+        "train": 45,
+        "val": 5,
+        "test": 10
+      }
+    },
+    {
+      "type": "reviewed_local_gameplay",
+      "name": "MLB Retro camera - approved SAM baseball labels",
+      "project": "C:\\Users\\Peter\\Documents\\retromlb",
+      "classes": [
+        "ball"
+      ],
+      "original_classes": [
+        "enemy"
+      ],
+      "class_map": {
+        "enemy": "ball"
+      },
+      "videos": [
+        {
+          "id": "aa2ea28f003a95800581",
+          "path": "C:\\Users\\Peter\\Downloads\\YTDown.com_YouTube_MLB-The-Show-26-20260922165429_Media_wQW9n_lZW7s_001_1080p.mp4",
+          "sha256": "aa2ea28f003a95800581aca335c2183e0eb959d39af0fff2100b651954483d06",
+          "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922165429_Media_wQW9n_lZW7s_001_1080p",
+          "split": "train",
+          "fps": 59.94005994005994,
+          "frame_count": 53925,
+          "interval": 0.016683333333333335,
+          "sampling": "every_frame",
+          "imported": "2026-09-22T21:25:47.456640+00:00",
+          "complete": true
+        }
+      ],
+      "preprocessing": "letterbox",
+      "split_policy": "Approved frames grouped by video and gaps greater than four seconds; each complete temporal sequence stays in one split. Zero-based sequence index modulo 10: 4 validation, 9 test, otherwise training. Same-recording evaluation, not an independent session.",
+      "review_policy": "All previously approved frames plus user-directed approval of all exactly-one-box frames; no automatic label corrections.",
+      "snapshot": "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-ball-v2\\review-snapshot",
+      "images": {
+        "train": 7730,
+        "val": 1089,
+        "test": 738
+      }
+    }
+  ],
+  "training_receipt": "training-receipt.json",
+  "model_version": 2,
+  "runtime_variant": {
+    "precision": "float16_internal_float32_io",
+    "source_manifest": "mlb-retro-ball.json",
+    "source_sha256": "0a3bb1d6a3a4bbc4730044fe6c37b346ef1e96d8d28acaebc8dd570913ef6f8b",
+    "converter": "onnxruntime.transformers.float16.convert_float_to_float16"
+  }
+}

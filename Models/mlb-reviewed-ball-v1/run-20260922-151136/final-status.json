@@ -1,0 +1,16 @@
+{
+  "state": "complete",
+  "pid": 24364,
+  "epochs": 100,
+  "started_unix": 1790104296.791556,
+  "elapsed_seconds": 69.09561395645142,
+  "model": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\run-20260922-151136\\mlb-reviewed-ball.onnx",
+  "manifest": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\run-20260922-151136\\mlb-reviewed-ball.json",
+  "metrics": {
+    "metrics/precision(B)": 1.0,
+    "metrics/recall(B)": 0.8198785759498519,
+    "metrics/mAP50(B)": 0.8851584,
+    "metrics/mAP50-95(B)": 0.5448863503342827,
+    "fitness": 0.5448863503342827
+  }
+}

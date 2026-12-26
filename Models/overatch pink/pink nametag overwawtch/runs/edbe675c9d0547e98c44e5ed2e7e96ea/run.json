@@ -1,0 +1,24 @@
+{
+  "run_id": "edbe675c9d0547e98c44e5ed2e7e96ea",
+  "state": "complete",
+  "started": "2026-09-10T15:52:41.512880+00:00",
+  "prompt": "pink healthbars",
+  "threshold": 0.35,
+  "include_skipped": false,
+  "ignore_top_right": true,
+  "speed": 100.0,
+  "model": {
+    "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+    "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+    "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774",
+    "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411"
+  },
+  "total": 339,
+  "done": 339,
+  "boxes": 289,
+  "ignored_boxes": 1,
+  "frames_with_boxes": 161,
+  "elapsed_seconds": 144.0,
+  "finished": "2026-09-10T15:55:05.988151+00:00",
+  "message": "SAM 3 finished: 339 frames, 289 proposed boxes in 161 frames. Review the results before export."
+}

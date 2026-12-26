@@ -1,0 +1,182 @@
+{
+  "dataset": "C:\\Users\\Peter\\Desktop\\models\\mlb-ball-v1\\dataset\\data.yaml",
+  "classes": [
+    "ball",
+    "pitch_marker"
+  ],
+  "target_classes": [
+    "ball"
+  ],
+  "images": {
+    "train": 2432,
+    "val": 276,
+    "test": 179
+  },
+  "dataset_sources": [
+    {
+      "workspace": "bss-pgdc4",
+      "project": "the-show",
+      "version": 3,
+      "license": "CC BY 4.0",
+      "url": "https://universe.roboflow.com/bss-pgdc4/the-show/dataset/3",
+      "archive_sha256": "ec389b5daf6db6db925c64673dad43ba5ed71b97d8eb04cfc673f90852f073fe"
+    },
+    {
+      "workspace": "mlb-rrbwp",
+      "project": "mlb-25",
+      "version": 2,
+      "license": "CC BY 4.0",
+      "url": "https://universe.roboflow.com/mlb-rrbwp/mlb-25/dataset/2",
+      "archive_sha256": "53d2d86239acdd4061ecb011de7613d2a89c0f1719793672790e7321791841ea"
+    }
+  ],
+  "dataset_url": "",
+  "epochs": 100,
+  "input_size": 960,
+  "batch": 8,
+  "seed": 0,
+  "mosaic": 0.0,
+  "preprocessing": "letterbox",
+  "patience": 20,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "initial_weights": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\ApolloTraining\\models\\yolo11n.pt",
+  "initial_weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "model_name": "mlb-ball",
+  "workers": 2,
+  "reset_classifier": false,
+  "preserve_team_colors": false,
+  "color_augmentation_overrides": {},
+  "model_data": {
+    "schema": "apollo.model-data/1",
+    "version": 1,
+    "parent": null,
+    "ancestors": [],
+    "sources": [
+      {
+        "name": "the show.v3i.yolov8-obb",
+        "source": "C:\\Users\\Peter\\Downloads\\the show.v3i.yolov8-obb.zip",
+        "archive_sha256": "ec389b5daf6db6db925c64673dad43ba5ed71b97d8eb04cfc673f90852f073fe",
+        "source_classes": [
+          "end"
+        ],
+        "images": {
+          "test": 106,
+          "train": 2098,
+          "val": 205
+        },
+        "classes": [
+          "ball",
+          "pitch_marker"
+        ],
+        "class_map": {
+          "end": "pitch_marker"
+        },
+        "preprocessing": "512-square grayscale export restored to 16:9; original detail cannot be recovered",
+        "provenance": [
+          {
+            "workspace": "bss-pgdc4",
+            "project": "the-show",
+            "version": 3,
+            "license": "CC BY 4.0",
+            "url": "https://universe.roboflow.com/bss-pgdc4/the-show/dataset/3",
+            "archive_sha256": "ec389b5daf6db6db925c64673dad43ba5ed71b97d8eb04cfc673f90852f073fe"
+          }
+        ],
+        "data": "C:\\Users\\Peter\\Desktop\\models\\mlb-ball-v1\\dataset\\data.yaml",
+        "imported_from": "C:\\Users\\Peter\\Downloads\\the show.v3i.yolov8-obb.zip",
+        "role": "added",
+        "selected": [
+          "ball"
+        ],
+        "review_policy": "All 582 MLB25 baseball annotations visually inspected in numbered crop sheets; 94 small actual-ball/held-ball labels separated from 488 endpoint markers. Source1 end labels remain pitch_marker, never ball."
+      },
+      {
+        "name": "mlb 25.v2i.yolov8-obb",
+        "source": "C:\\Users\\Peter\\Downloads\\mlb 25.v2i.yolov8-obb.zip",
+        "archive_sha256": "53d2d86239acdd4061ecb011de7613d2a89c0f1719793672790e7321791841ea",
+        "source_classes": [
+          "Strikezone",
+          "baseball"
+        ],
+        "images": {
+          "train": 334,
+          "val": 71,
+          "test": 73
+        },
+        "classes": [
+          "ball",
+          "pitch_marker"
+        ],
+        "class_map": {
+          "Strikezone": null,
+          "baseball": "reviewed ball / pitch_marker"
+        },
+        "preprocessing": "Original 1364x768 preserved",
+        "provenance": [
+          {
+            "workspace": "mlb-rrbwp",
+            "project": "mlb-25",
+            "version": 2,
+            "license": "CC BY 4.0",
+            "url": "https://universe.roboflow.com/mlb-rrbwp/mlb-25/dataset/2",
+            "archive_sha256": "53d2d86239acdd4061ecb011de7613d2a89c0f1719793672790e7321791841ea"
+          }
+        ],
+        "data": "C:\\Users\\Peter\\Desktop\\models\\mlb-ball-v1\\dataset\\data.yaml",
+        "imported_from": "C:\\Users\\Peter\\Downloads\\mlb 25.v2i.yolov8-obb.zip",
+        "role": "added",
+        "selected": [
+          "ball"
+        ],
+        "review_policy": "All 582 MLB25 baseball annotations visually inspected in numbered crop sheets; 94 small actual-ball/held-ball labels separated from 488 endpoint markers. Source1 end labels remain pitch_marker, never ball."
+      }
+    ],
+    "inventory_sha256": "cad653384e32e8cbfdfa391fe5273aa1832ffd9210ea3d537189b1d62d99868b",
+    "duplicates_removed": 22,
+    "overlap_removed": 0,
+    "exposure_sha256": "cad653384e32e8cbfdfa391fe5273aa1832ffd9210ea3d537189b1d62d99868b"
+  },
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "augmentation_settings": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.7,
+    "hsv_v": 0.4,
+    "bgr": 0.0,
+    "degrees": 0.0,
+    "translate": 0.1,
+    "scale": 0.5,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "flipud": 0.0,
+    "fliplr": 0.5,
+    "mosaic": 0.0,
+    "close_mosaic": 10,
+    "mixup": 0.0,
+    "cutmix": 0.0,
+    "copy_paste": 0.0,
+    "copy_paste_mode": "flip"
+  },
+  "output_shape": [
+    1,
+    6,
+    18900
+  ],
+  "torch": "2.7.1+cu128",
+  "ultralytics": "8.3.221",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "metrics": {
+    "metrics/precision(B)": 0.9998249148660723,
+    "metrics/recall(B)": 0.5,
+    "metrics/mAP50(B)": 0.4975,
+    "metrics/mAP50-95(B)": 0.44618934633971163,
+    "fitness": 0.44618934633971163
+  },
+  "model_sha256": "f837ecc08ecc0d54f87d942ddc6f30af85d25c568335a35877933a49635b06be",
+  "checkpoint_hashes": {
+    "best.pt": "e92f3a52683a51cdc685d41c701b30a2d1d4bed58d648d7dd70bd9cc5073184b",
+    "last.pt": "c7cee988f9417cf4a1bc6a22872fa1856e9fceed151c432976ab3d31d1e21e01"
+  }
+}

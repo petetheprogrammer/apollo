@@ -1,0 +1,80 @@
+{
+  "schema": "apollo.team-model-comparison/2",
+  "images": 44,
+  "confidence": 0.44,
+  "nms_iou": 0.45,
+  "match_iou": 0.5,
+  "dataset": "C:\\Users\\Peter\\Desktop\\models\\overwatch-recent-only-v1\\dataset\\data.yaml",
+  "dataset_classes": [
+    "ally",
+    "enemy"
+  ],
+  "preprocessing": "Each verified model keeps its trained preprocessing: explicit INTER_LINEAR stretch, or explicitly allowed letterbox with rect=False. Labels and predictions share the returned box coordinate system.",
+  "matching": "Confidence-ordered one-to-one IoU matching; duplicate enemy predictions are false positives, never extra unique hits.",
+  "protection": "Exact bytes, decoded pixels and Roboflow frame identity checked against both models' verified train/validation exposure; test duplicates excluded.",
+  "audit": {
+    "source_images": 44,
+    "eligible_images": 44,
+    "exclusions": [],
+    "duplicate_labels": []
+  },
+  "results": {
+    "previous": {
+      "checkpoint": "C:\\Users\\Peter\\Desktop\\models\\overatch pink\\30k heros\\overwatch30k\\detector-20260911-100124-5d26dc\\training\\weights\\best.pt",
+      "sha256": "25ea41478dfd9a6803e58344b2adc92c6c2580028ecf20acf9a2d27203c4271c",
+      "classes": [
+        "Hero",
+        "Mega",
+        "Pack"
+      ],
+      "preprocessing": "letterbox",
+      "input_size": 640,
+      "baseline_target_class": "Hero",
+      "team_classification_supported": false,
+      "target_mapping": {
+        "Hero": "enemy_target_attempt",
+        "Mega": "ignored",
+        "Pack": "ignored"
+      },
+      "prediction_semantics": "Target-only baseline: every selected-class prediction is a target attempt. It cannot distinguish allies from enemies; ally predictions of other classes are not credited as team classification.",
+      "enemy_predictions": 56,
+      "ally_predictions": 0,
+      "matched_enemy": 8,
+      "matched_ally": 3,
+      "unmatched": 45,
+      "duplicate_predictions": 0,
+      "unique_enemies_found": 8,
+      "unique_allies_called_enemy": 3,
+      "false_positive_enemy_predictions": 48,
+      "total_enemies": 45,
+      "total_allies": 25,
+      "enemy_recall_at_iou_50": 0.17777777777777778,
+      "ally_false_target_rate": 0.12
+    },
+    "new": {
+      "checkpoint": "C:\\Users\\Peter\\Desktop\\models\\overwatch-recent-only-v1\\overwatch-recent-only-20260922-024210-0b687d\\training\\weights\\best.pt",
+      "sha256": "7dea495735ec79357d5470b6c183133ccbd84efed37b13b98f67dcac0299c4fe",
+      "classes": [
+        "ally",
+        "enemy"
+      ],
+      "preprocessing": "letterbox",
+      "input_size": 640,
+      "team_classification_supported": true,
+      "enemy_predictions": 17,
+      "ally_predictions": 8,
+      "matched_enemy": 7,
+      "matched_ally": 0,
+      "unmatched": 10,
+      "duplicate_predictions": 0,
+      "unique_enemies_found": 7,
+      "unique_allies_called_enemy": 0,
+      "false_positive_enemy_predictions": 10,
+      "total_enemies": 45,
+      "total_allies": 25,
+      "enemy_recall_at_iou_50": 0.15555555555555556,
+      "ally_false_target_rate": 0.0
+    }
+  },
+  "limitations": "Raw detector predictions only; no color filter, tracking, Apollo settings, or Titan output. An explicitly mapped baseline scores its selected-class target attempts, not enemy classification; ignored classes receive no ally-detection credit. Enemy recall and ally false-target rates compare target behavior on the same images, not equivalent team-classification heads. Excludes malformed examples separately. Unknown annotation mistakes and related video frames can remain; a small test split is not a gameplay accuracy guarantee."
+}

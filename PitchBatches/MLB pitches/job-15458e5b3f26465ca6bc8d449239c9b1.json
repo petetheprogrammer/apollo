@@ -1,0 +1,16 @@
+{
+    "adaptive_recovery": true,
+    "destination": "",
+    "discard_outside": true,
+    "gap_ms": 40,
+    "model": "C:/Users/Peter/Desktop/codex/.deps/models/sam3",
+    "parent": "C:/Users/Peter/Desktop/models/mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v4-20260925-180715-a73fab/mlb-retro-reviewed-v3.json",
+    "prompt": "baseball in flight",
+    "range_preroll": 4,
+    "recovery_confidence": 0.15,
+    "recovery_floor": 0.01,
+    "recovery_mode": "range",
+    "require_ranges": true,
+    "streak": 3,
+    "threshold": 0.25
+}

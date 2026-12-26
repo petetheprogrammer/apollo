@@ -1,0 +1,42 @@
+{
+  "schema": "apollo.model-data/1",
+  "version": 1,
+  "parent": null,
+  "ancestors": [],
+  "sources": [
+    {
+      "data": "C:\\Users\\Peter\\AppData\\Local\\ApolloProject\\Apollo\\datasets\\dataset-f278bda1e1664b79b17f1a5233d0074d\\data.yaml",
+      "name": "overwatch-9b1j2 \u00b7 v2",
+      "classes": [
+        "Hero",
+        "Mega",
+        "Pack"
+      ],
+      "source_classes": [
+        "Hero",
+        "Mega",
+        "Pack"
+      ],
+      "images": {
+        "train": 23867,
+        "val": 2156,
+        "test": 1096
+      },
+      "provenance": [
+        {
+          "workspace": "diyworld-wmwku",
+          "project": "overwatch-9b1j2",
+          "version": 2,
+          "license": "BY-NC-SA 4.0",
+          "url": "https://universe.roboflow.com/diyworld-wmwku/overwatch-9b1j2/dataset/2"
+        }
+      ],
+      "imported_from": "C:\\Users\\Peter\\Desktop\\models\\overatch pink\\30k heros\\overwatch30k\\overwatch.v2i.yolov8 (1).zip",
+      "components": []
+    }
+  ],
+  "inventory_sha256": "f3700be213bcb284149ed7c2cc92eb65a5e42b32d178d632d44c96391959e058",
+  "duplicates_removed": 0,
+  "overlap_removed": 0,
+  "exposure_sha256": "0d5d7f8e20109c0ed1022e4d6ce1a7bfd7fd58874cdda59510f14c87235dbddb"
+}

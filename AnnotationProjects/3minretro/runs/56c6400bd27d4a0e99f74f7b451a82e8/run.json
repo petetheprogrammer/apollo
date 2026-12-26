@@ -1,0 +1,38 @@
+{
+  "run_id": "56c6400bd27d4a0e99f74f7b451a82e8",
+  "state": "complete",
+  "started": "2026-09-23T15:53:29.402128+00:00",
+  "prompt": "white baseball",
+  "threshold": 0.37,
+  "include_skipped": false,
+  "ignore_top_right": true,
+  "ignore_region": [
+    0.0,
+    0.0,
+    0.328878012048,
+    1.0
+  ],
+  "speed": 100.0,
+  "model": {
+    "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+    "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+    "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774",
+    "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411"
+  },
+  "total": 931,
+  "done": 931,
+  "boxes": 415,
+  "ignored_boxes": 0,
+  "frames_with_boxes": 415,
+  "inferred": 931,
+  "auto_skipped": 0,
+  "downtime": {
+    "enabled": false,
+    "detected_frames": 30,
+    "empty_frames": 10,
+    "skip_frames": 300
+  },
+  "elapsed_seconds": 281.8129999999999,
+  "finished": "2026-09-23T15:58:11.217548+00:00",
+  "message": "SAM 3 finished: 931 frames analyzed, 0 auto-skipped for downtime, 415 proposed boxes in 415 frames. Review before export."
+}

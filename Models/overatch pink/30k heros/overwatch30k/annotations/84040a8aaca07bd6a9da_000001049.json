@@ -1,0 +1,32 @@
+{
+    "boxes": [
+    ],
+    "edited": true,
+    "generated_at": "2026-09-22T14:24:08.978398+00:00",
+    "ignore_region": [
+        0,
+        0,
+        1,
+        0.219679633867
+    ],
+    "ignore_top_right": true,
+    "ignored_boxes": 0,
+    "model": {
+        "config_sha256": "5390232745db56d2579e7a8938022daad7b3be4b0a6f17d76dab051d827c3411",
+        "dtype": "torch.bfloat16",
+        "gpu": "NVIDIA GeForce RTX 3070",
+        "path": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\models\\sam3",
+        "revision": "ea8e153c669a0284a496c0ec65a53b8e4f5ca7e7",
+        "torch": "2.7.1+cu128",
+        "weights_sha256": "fb88a9ae6053003f1b7e737170cf2b2158e5cad5ba29ec529c83f25393258774"
+    },
+    "prompt": "baseball",
+    "review": "skipped",
+    "reviewed_at": "2026-09-22T14:27:51.960Z",
+    "run_id": "fe114d191c2343ebb4da539c9fb35b95",
+    "scores": [
+    ],
+    "seconds": 0.4059999999990396,
+    "signature": "85914c45a85c040032ccb1a076c28c56d73b323fc640f169a9f6d47c0e3708a8",
+    "threshold": 0.35
+}

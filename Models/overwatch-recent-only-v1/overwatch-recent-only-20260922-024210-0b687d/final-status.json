@@ -1,0 +1,16 @@
+{
+  "state": "complete",
+  "pid": 13572,
+  "epochs": 100,
+  "started_unix": 1790059330.5127535,
+  "elapsed_seconds": 280.21907114982605,
+  "model": "C:\\Users\\Peter\\Desktop\\models\\overwatch-recent-only-v1\\overwatch-recent-only-20260922-024210-0b687d\\overwatch-recent-only.onnx",
+  "manifest": "C:\\Users\\Peter\\Desktop\\models\\overwatch-recent-only-v1\\overwatch-recent-only-20260922-024210-0b687d\\overwatch-recent-only.json",
+  "metrics": {
+    "metrics/precision(B)": 0.3113396076870199,
+    "metrics/recall(B)": 0.41333333333333333,
+    "metrics/mAP50(B)": 0.2600325132813436,
+    "metrics/mAP50-95(B)": 0.09003722209640405,
+    "fitness": 0.09003722209640405
+  }
+}

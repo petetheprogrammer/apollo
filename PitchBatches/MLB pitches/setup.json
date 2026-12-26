@@ -1,0 +1,34 @@
+{
+    "auto_label": false,
+    "auto_recover": true,
+    "confidence": 25,
+    "discard_outside": true,
+    "epochs": 70,
+    "flight": [
+        0.423316904362,
+        0.489932885906,
+        0.583997483221,
+        0.813157676692
+    ],
+    "gap_ms": 40,
+    "latest_recovery_model": true,
+    "latest_training_model": true,
+    "model": "C:/Users/Peter/Desktop/codex/.deps/models/sam3",
+    "parent": "C:/Users/Peter/Desktop/models/mlb-retro-reviewed-v3/mlb-retro-reviewed-v3-v5-20260926-183432-22e12a/mlb-retro-reviewed-v3.json",
+    "range_preroll": 4,
+    "recovery_confidence": 15,
+    "recovery_floor": 1,
+    "session": "session-20260925-115148",
+    "split": "train",
+    "storage_gb": 20,
+    "streak": 3,
+    "suggest_engine": "model",
+    "suggest_model_confidence": 1,
+    "suggest_sam_confidence": 8,
+    "zone": [
+        0.460509390042,
+        0.58141608766,
+        0.539736217768,
+        0.755878982778
+    ]
+}

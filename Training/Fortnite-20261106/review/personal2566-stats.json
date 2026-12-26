@@ -1,0 +1,25 @@
+{
+  "images": 2566,
+  "splits": {
+    "test": 64,
+    "train": 1796,
+    "valid": 706
+  },
+  "prefixes": [
+    [
+      "screenshot",
+      2566
+    ]
+  ],
+  "source": {
+    "workspace": "personal-ai-projects",
+    "project": "fortnite-xbw2i",
+    "version": 1,
+    "license": "CC BY 4.0",
+    "url": "https://universe.roboflow.com/personal-ai-projects/fortnite-xbw2i/dataset/1"
+  },
+  "classes": [
+    "Player"
+  ],
+  "archive_sha256": "3f56d139140ed6901fd7d286e96cda6f859ddaa460444bea1c729dbad9a5f2e5"
+}

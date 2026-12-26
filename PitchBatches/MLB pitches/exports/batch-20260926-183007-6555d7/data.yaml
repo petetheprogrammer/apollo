@@ -1,0 +1,21 @@
+{
+  "path": "C:\\Users\\Peter\\Desktop\\Apollo pitch batches\\MLB pitches\\exports\\batch-20260926-183007-6555d7",
+  "train": "train/images",
+  "names": [
+    "ball"
+  ],
+  "nc": 1,
+  "apollo_sources": [
+    {
+      "type": "reviewed_pitch_batches",
+      "project": "C:\\Users\\Peter\\Desktop\\Apollo pitch batches\\MLB pitches",
+      "sessions": {
+        "session-20260925-115148": "train"
+      },
+      "classes": [
+        "ball"
+      ],
+      "preprocessing": "letterbox"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+path: C:\Users\proxs\Documents\Apollo\Training\Fortnite-20261106\curated-v1
+train: train/images
+val: valid/images
+test: test/images
+nc: 1
+names:
+- player
+apollo_name: Fortnite curated gameplay baseline v1
+apollo_sources:
+- id: enemy
+  archive: C:\Users\proxs\Downloads\Fortnite enemy.v4i.yolov8.zip
+  author: Fortnite
+  url: https://universe.roboflow.com/fortnite-kzf4e/fortnite-enemy-foc13/dataset/4
+  project: fortnite-enemy-foc13
+  version: 4
+  license: CC BY 4.0
+  archive_sha256: e1e2e2f5f140b9bc5e101daa1aa4565543f2af0ef9f8cabe986eb0ebaca2edc2
+  attribution: Source dataset by Fortnite via Roboflow Universe; CC BY 4.0. Images
+    selected, duplicates removed, labels remapped; original archives retained.
+- id: v2
+  archive: C:\Users\proxs\Downloads\fortnite v2.v1i.yolov8.zip
+  author: Fortnite
+  url: https://universe.roboflow.com/fortnite-e1zay/fortnite-v2/dataset/1
+  project: fortnite-v2
+  version: 1
+  license: CC BY 4.0
+  archive_sha256: 59873cdc9cae243e33237bf07372f743134ffa5e3f97001e52e6d3e632fb2ebc
+  attribution: Source dataset by Fortnite via Roboflow Universe; CC BY 4.0. Images
+    selected, duplicates removed, labels remapped; original archives retained.

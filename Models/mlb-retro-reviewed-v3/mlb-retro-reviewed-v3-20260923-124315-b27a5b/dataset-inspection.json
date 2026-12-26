@@ -1,0 +1,164 @@
+{
+  "dataset": "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-reviewed-v3\\dataset\\data.yaml",
+  "classes": [
+    "ball"
+  ],
+  "target_classes": [
+    "ball"
+  ],
+  "images": {
+    "train": 376,
+    "val": 60
+  },
+  "dataset_sources": [
+    {
+      "type": "reviewed_local_gameplay",
+      "project": "C:\\Users\\Peter\\Documents\\3minretro",
+      "name": "3minretro",
+      "classes": [
+        "ball"
+      ],
+      "original_classes": [
+        "enemy"
+      ],
+      "class_map": {
+        "enemy": "ball"
+      },
+      "videos": [
+        {
+          "id": "07518fd0afa3d6b3f890",
+          "path": "C:\\Users\\Peter\\Downloads\\Video Project 3.mp4",
+          "sha256": "07518fd0afa3d6b3f890928143bcf7e2c6c7b0543386afb696dec384c2ece135",
+          "match": "Video Project 3",
+          "split": "train",
+          "fps": 30.0,
+          "frame_count": 952,
+          "interval": 0.03333333333333333,
+          "sampling": "every_frame",
+          "imported": "2026-09-23T15:43:15.295944+00:00",
+          "complete": true
+        }
+      ],
+      "preprocessing": "letterbox",
+      "split_policy": "Training: approved source frames 0-811; validation: approved source frames 812-951. Frame 812 is a visually checked edit between pitches. The final three pitches are held out together; no random adjacent-frame splitting. Validation is from the same recording and is not an independent-session evaluation.",
+      "review_policy": "Only the 436 explicitly approved frames. Excluded and pending frames are not training inputs.",
+      "source_export": "C:\\Users\\Peter\\Documents\\revballs",
+      "images": {
+        "train": 376,
+        "val": 60,
+        "test": 0
+      }
+    }
+  ],
+  "dataset_url": "",
+  "epochs": 100,
+  "input_size": 960,
+  "batch": 16,
+  "seed": 0,
+  "mosaic": 0.0,
+  "preprocessing": "letterbox",
+  "patience": 20,
+  "optimizer": "auto",
+  "learning_rate": 0.01,
+  "initial_weights": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\ApolloTraining\\models\\yolo11n.pt",
+  "initial_weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "model_name": "mlb-retro-reviewed-v3",
+  "workers": 2,
+  "reset_classifier": false,
+  "preserve_team_colors": true,
+  "color_augmentation_overrides": {
+    "hsv_h": 0.0,
+    "hsv_s": 0.2,
+    "hsv_v": 0.2,
+    "bgr": 0.0
+  },
+  "model_data": {
+    "schema": "apollo.model-data/1",
+    "version": 1,
+    "parent": null,
+    "ancestors": [],
+    "sources": [
+      {
+        "data": "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-reviewed-v3\\dataset\\data.yaml",
+        "name": "3minretro - reviewed baseball frames",
+        "classes": [
+          "ball"
+        ],
+        "source_classes": [
+          "ball"
+        ],
+        "images": {
+          "train": 376,
+          "val": 60
+        },
+        "provenance": [
+          {
+            "type": "reviewed_local_gameplay",
+            "project": "C:\\Users\\Peter\\Documents\\3minretro",
+            "name": "3minretro",
+            "classes": [
+              "ball"
+            ],
+            "original_classes": [
+              "enemy"
+            ],
+            "class_map": {
+              "enemy": "ball"
+            },
+            "videos": [
+              {
+                "id": "07518fd0afa3d6b3f890",
+                "path": "C:\\Users\\Peter\\Downloads\\Video Project 3.mp4",
+                "sha256": "07518fd0afa3d6b3f890928143bcf7e2c6c7b0543386afb696dec384c2ece135",
+                "match": "Video Project 3",
+                "split": "train",
+                "fps": 30.0,
+                "frame_count": 952,
+                "interval": 0.03333333333333333,
+                "sampling": "every_frame",
+                "imported": "2026-09-23T15:43:15.295944+00:00",
+                "complete": true
+              }
+            ],
+            "preprocessing": "letterbox",
+            "split_policy": "Training: approved source frames 0-811; validation: approved source frames 812-951. Frame 812 is a visually checked edit between pitches. The final three pitches are held out together; no random adjacent-frame splitting. Validation is from the same recording and is not an independent-session evaluation.",
+            "review_policy": "Only the 436 explicitly approved frames. Excluded and pending frames are not training inputs.",
+            "source_export": "C:\\Users\\Peter\\Documents\\revballs",
+            "images": {
+              "train": 376,
+              "val": 60,
+              "test": 0
+            }
+          }
+        ],
+        "imported_from": "",
+        "components": []
+      }
+    ],
+    "inventory_sha256": "ce0ecaa9b97071999a4720298e0c0cb1fdfa1c9f258d4dcf47410480b1a01bac",
+    "duplicates_removed": 0,
+    "overlap_removed": 0,
+    "exposure_sha256": "ce0ecaa9b97071999a4720298e0c0cb1fdfa1c9f258d4dcf47410480b1a01bac"
+  },
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "augmentation_settings": {
+    "hsv_h": 0.0,
+    "hsv_s": 0.2,
+    "hsv_v": 0.2,
+    "bgr": 0.0,
+    "degrees": 0.0,
+    "translate": 0.1,
+    "scale": 0.5,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "flipud": 0.0,
+    "fliplr": 0.5,
+    "mosaic": 0.0,
+    "close_mosaic": 10,
+    "mixup": 0.0,
+    "cutmix": 0.0,
+    "copy_paste": 0.0,
+    "copy_paste_mode": "flip"
+  }
+}

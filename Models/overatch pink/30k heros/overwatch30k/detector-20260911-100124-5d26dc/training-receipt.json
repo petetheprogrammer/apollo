@@ -1,0 +1,104 @@
+{
+  "dataset": "C:\\Users\\Peter\\AppData\\Local\\ApolloProject\\Apollo\\datasets\\dataset-f278bda1e1664b79b17f1a5233d0074d\\data.yaml",
+  "classes": [
+    "Hero",
+    "Mega",
+    "Pack"
+  ],
+  "target_classes": [
+    "Hero"
+  ],
+  "images": {
+    "train": 23867,
+    "val": 2156,
+    "test": 1096
+  },
+  "dataset_sources": [
+    {
+      "workspace": "diyworld-wmwku",
+      "project": "overwatch-9b1j2",
+      "version": 2,
+      "license": "BY-NC-SA 4.0",
+      "url": "https://universe.roboflow.com/diyworld-wmwku/overwatch-9b1j2/dataset/2"
+    }
+  ],
+  "dataset_url": "https://universe.roboflow.com/diyworld-wmwku/overwatch-9b1j2/dataset/2",
+  "epochs": 60,
+  "input_size": 640,
+  "batch": 32,
+  "seed": 0,
+  "mosaic": 0.0,
+  "preprocessing": "letterbox",
+  "patience": 0,
+  "optimizer": "auto",
+  "learning_rate": 0.01,
+  "initial_weights": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\ApolloTraining\\models\\yolo11n.pt",
+  "initial_weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "model_name": "detector",
+  "workers": 4,
+  "model_data": {
+    "schema": "apollo.model-data/1",
+    "version": 1,
+    "parent": null,
+    "ancestors": [],
+    "sources": [
+      {
+        "data": "C:\\Users\\Peter\\AppData\\Local\\ApolloProject\\Apollo\\datasets\\dataset-f278bda1e1664b79b17f1a5233d0074d\\data.yaml",
+        "name": "overwatch-9b1j2 \u00b7 v2",
+        "classes": [
+          "Hero",
+          "Mega",
+          "Pack"
+        ],
+        "source_classes": [
+          "Hero",
+          "Mega",
+          "Pack"
+        ],
+        "images": {
+          "train": 23867,
+          "val": 2156,
+          "test": 1096
+        },
+        "provenance": [
+          {
+            "workspace": "diyworld-wmwku",
+            "project": "overwatch-9b1j2",
+            "version": 2,
+            "license": "BY-NC-SA 4.0",
+            "url": "https://universe.roboflow.com/diyworld-wmwku/overwatch-9b1j2/dataset/2"
+          }
+        ],
+        "imported_from": "C:\\Users\\Peter\\Desktop\\models\\overatch pink\\30k heros\\overwatch30k\\overwatch.v2i.yolov8 (1).zip",
+        "components": []
+      }
+    ],
+    "inventory_sha256": "f3700be213bcb284149ed7c2cc92eb65a5e42b32d178d632d44c96391959e058",
+    "duplicates_removed": 0,
+    "overlap_removed": 0,
+    "exposure_sha256": "0d5d7f8e20109c0ed1022e4d6ce1a7bfd7fd58874cdda59510f14c87235dbddb"
+  },
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "output_shape": [
+    1,
+    7,
+    8400
+  ],
+  "torch": "2.7.1+cu128",
+  "ultralytics": "8.3.221",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "metrics": {
+    "metrics/precision(B)": 0.8148275361411605,
+    "metrics/recall(B)": 0.6152486236057562,
+    "metrics/mAP50(B)": 0.6666421364768652,
+    "metrics/mAP50-95(B)": 0.33641585507810073,
+    "fitness": 0.33641585507810073
+  },
+  "model_sha256": "56b5cc57e98f2a19c95c33390dc925ede8232577e095ba834b8a089b470496bd",
+  "checkpoint_hashes": {
+    "best.pt": "25ea41478dfd9a6803e58344b2adc92c6c2580028ecf20acf9a2d27203c4271c",
+    "last.pt": "de2e4ce9e9118a238ef64db8aad7ea0b1d000b54a2d26e0a0ad6ccc9ad2736e4"
+  }
+}

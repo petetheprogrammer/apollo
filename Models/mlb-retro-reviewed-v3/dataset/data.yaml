@@ -1,0 +1,41 @@
+path: C:\Users\Peter\Desktop\models\mlb-retro-reviewed-v3\dataset
+train: train/images
+val: valid/images
+names:
+- ball
+nc: 1
+apollo_name: 3minretro - reviewed baseball frames
+apollo_sources:
+- type: reviewed_local_gameplay
+  project: C:\Users\Peter\Documents\3minretro
+  name: 3minretro
+  classes:
+  - ball
+  original_classes:
+  - enemy
+  class_map:
+    enemy: ball
+  videos:
+  - id: 07518fd0afa3d6b3f890
+    path: C:\Users\Peter\Downloads\Video Project 3.mp4
+    sha256: 07518fd0afa3d6b3f890928143bcf7e2c6c7b0543386afb696dec384c2ece135
+    match: Video Project 3
+    split: train
+    fps: 30.0
+    frame_count: 952
+    interval: 0.03333333333333333
+    sampling: every_frame
+    imported: '2026-09-23T15:43:15.295944+00:00'
+    complete: true
+  preprocessing: letterbox
+  split_policy: 'Training: approved source frames 0-811; validation: approved source
+    frames 812-951. Frame 812 is a visually checked edit between pitches. The final
+    three pitches are held out together; no random adjacent-frame splitting. Validation
+    is from the same recording and is not an independent-session evaluation.'
+  review_policy: Only the 436 explicitly approved frames. Excluded and pending frames
+    are not training inputs.
+  source_export: C:\Users\Peter\Documents\revballs
+  images:
+    train: 376
+    val: 60
+    test: 0

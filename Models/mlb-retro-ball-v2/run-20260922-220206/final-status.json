@@ -1,0 +1,16 @@
+{
+  "state": "complete",
+  "pid": 2828,
+  "epochs": 100,
+  "started_unix": 1790128927.35817,
+  "elapsed_seconds": 10768.86306142807,
+  "model": "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-ball-v2\\run-20260922-220206\\mlb-retro-ball.onnx",
+  "manifest": "C:\\Users\\Peter\\Desktop\\models\\mlb-retro-ball-v2\\run-20260922-220206\\mlb-retro-ball.json",
+  "metrics": {
+    "metrics/precision(B)": 0.9891581578575304,
+    "metrics/recall(B)": 0.8549492511947163,
+    "metrics/mAP50(B)": 0.9533304338605799,
+    "metrics/mAP50-95(B)": 0.8434984658979241,
+    "fitness": 0.8434984658979241
+  }
+}

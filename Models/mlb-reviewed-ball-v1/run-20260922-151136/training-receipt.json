@@ -1,0 +1,159 @@
+{
+  "dataset": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\data.yaml",
+  "classes": [
+    "ball"
+  ],
+  "target_classes": [
+    "ball"
+  ],
+  "images": {
+    "train": 45,
+    "val": 5,
+    "test": 10
+  },
+  "dataset_sources": [
+    {
+      "type": "reviewed_local_gameplay",
+      "name": "Reviewed MLB practice pitches",
+      "project": "C:\\Users\\Peter\\Documents\\Apollo recordings",
+      "classes": [
+        "ball"
+      ],
+      "original_classes": [
+        "enemy"
+      ],
+      "videos": [
+        {
+          "id": "84040a8aaca07bd6a9da",
+          "path": "C:\\Users\\Peter\\Downloads\\YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p.mp4",
+          "sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+          "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+          "split": "train",
+          "fps": 59.94005994005994,
+          "frame_count": 17976,
+          "interval": 0.25,
+          "imported": "2026-09-22T14:32:54.712453+00:00",
+          "complete": true
+        }
+      ],
+      "preprocessing": "letterbox",
+      "selected": [
+        "ball"
+      ],
+      "role": "added",
+      "data": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\data.yaml",
+      "images": {
+        "train": 45,
+        "val": 5,
+        "test": 10
+      }
+    }
+  ],
+  "dataset_url": "",
+  "epochs": 100,
+  "input_size": 960,
+  "batch": 8,
+  "seed": 0,
+  "mosaic": 0.0,
+  "preprocessing": "letterbox",
+  "patience": 25,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "initial_weights": "C:\\Users\\Peter\\Desktop\\codex\\.deps\\ApolloTraining\\models\\yolo11n.pt",
+  "initial_weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "model_name": "mlb-reviewed-ball",
+  "workers": 2,
+  "reset_classifier": false,
+  "preserve_team_colors": false,
+  "color_augmentation_overrides": {},
+  "model_data": {
+    "schema": "apollo.model-data/1",
+    "version": 1,
+    "parent": null,
+    "ancestors": [],
+    "sources": [
+      {
+        "type": "reviewed_local_gameplay",
+        "name": "Reviewed MLB practice pitches",
+        "project": "C:\\Users\\Peter\\Documents\\Apollo recordings",
+        "classes": [
+          "ball"
+        ],
+        "original_classes": [
+          "enemy"
+        ],
+        "videos": [
+          {
+            "id": "84040a8aaca07bd6a9da",
+            "path": "C:\\Users\\Peter\\Downloads\\YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p.mp4",
+            "sha256": "84040a8aaca07bd6a9dac60ccf3890ee9c6549e531985cdcf32fd3390d7d411a",
+            "match": "YTDown.com_YouTube_MLB-The-Show-26-20260922101532_Media_HHGwOFTK0R4_001_1080p",
+            "split": "train",
+            "fps": 59.94005994005994,
+            "frame_count": 17976,
+            "interval": 0.25,
+            "imported": "2026-09-22T14:32:54.712453+00:00",
+            "complete": true
+          }
+        ],
+        "preprocessing": "letterbox",
+        "selected": [
+          "ball"
+        ],
+        "role": "added",
+        "data": "C:\\Users\\Peter\\Desktop\\models\\mlb-reviewed-ball-v1\\dataset\\data.yaml",
+        "images": {
+          "train": 45,
+          "val": 5,
+          "test": 10
+        }
+      }
+    ],
+    "inventory_sha256": "c751331a050bfca22a687c5dae53f9c7015fcd3deab266a327df0192e39b46b3",
+    "duplicates_removed": 0,
+    "overlap_removed": 0,
+    "exposure_sha256": "c751331a050bfca22a687c5dae53f9c7015fcd3deab266a327df0192e39b46b3"
+  },
+  "output": "yolov8",
+  "architecture": "yolo11n.yaml",
+  "augmentation_settings": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.7,
+    "hsv_v": 0.4,
+    "bgr": 0.0,
+    "degrees": 0.0,
+    "translate": 0.1,
+    "scale": 0.5,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "flipud": 0.0,
+    "fliplr": 0.5,
+    "mosaic": 0.0,
+    "close_mosaic": 10,
+    "mixup": 0.0,
+    "cutmix": 0.0,
+    "copy_paste": 0.0,
+    "copy_paste_mode": "flip"
+  },
+  "output_shape": [
+    1,
+    5,
+    18900
+  ],
+  "torch": "2.7.1+cu128",
+  "ultralytics": "8.3.221",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "metrics": {
+    "metrics/precision(B)": 1.0,
+    "metrics/recall(B)": 0.8198785759498519,
+    "metrics/mAP50(B)": 0.8851584,
+    "metrics/mAP50-95(B)": 0.5448863503342827,
+    "fitness": 0.5448863503342827
+  },
+  "model_sha256": "e196ff402bdeb67d1b7a044cfd8a7e7bfd0b4ae95a586d6d03bcdcc4cea78f65",
+  "checkpoint_hashes": {
+    "best.pt": "e5295cad2d0490cd5e844212865bc33e2779bfaed80fae83d957f2cf1722af9f",
+    "last.pt": "21cc413b291733d82b77037d649fe0ace8caf2d8cdadfa714f6e335ae6d585e1"
+  }
+}
